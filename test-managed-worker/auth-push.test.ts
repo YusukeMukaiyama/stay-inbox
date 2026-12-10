@@ -44,7 +44,7 @@ async function start(kind: 'login' | 'gmail' = 'gmail', runtime = cfg) {
           new Request(cfg.APP_ORIGIN + '/api/gmail/connect', {
             method: 'POST',
             headers: {
-              cookie: '__Host-managed_session=session-owner',
+              cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
               origin: cfg.APP_ORIGIN,
               'x-csrf-token': 'csrf-owner',
             },
@@ -69,7 +69,9 @@ async function start(kind: 'login' | 'gmail' = 'gmail', runtime = cfg) {
     nonce: saved!.nonce,
     request: () =>
       new Request(cfg.APP_ORIGIN + '/auth/callback?code=synthetic-code&state=' + state, {
-        headers: { cookie: '__Host-managed_session=session-owner; __Host-managed_oauth=' + browser },
+        headers: {
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000; __Host-managed_oauth=' + browser,
+        },
       }),
   }
 }
@@ -165,7 +167,7 @@ describe('OAuth code flow and current authorization', () => {
       new Request(cfg.APP_ORIGIN + '/api/sheets/connect', {
         method: 'POST',
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: cfg.APP_ORIGIN,
           'x-csrf-token': 'csrf-owner',
         },
@@ -187,7 +189,9 @@ describe('OAuth code flow and current authorization', () => {
     )
     const r = await worker.fetch(
       new Request(cfg.APP_ORIGIN + '/auth/callback?code=synthetic&state=' + state, {
-        headers: { cookie: '__Host-managed_session=session-owner; __Host-managed_oauth=' + browser },
+        headers: {
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000; __Host-managed_oauth=' + browser,
+        },
       }),
       cfg,
     )
@@ -261,7 +265,9 @@ describe('OAuth code flow and current authorization', () => {
     vi.stubGlobal('fetch', f)
     const r = await worker.fetch(
       new Request(s.request(), {
-        headers: { cookie: '__Host-managed_session=session-owner; __Host-managed_oauth=wrong' },
+        headers: {
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000; __Host-managed_oauth=wrong',
+        },
       }),
       cfg,
     )
@@ -508,12 +514,12 @@ describe('signed Pub/Sub trust boundary', () => {
 it('reissues only the remaining server-side session lifetime and never revives an expired session', async () => {
   const expiry = Date.now() + 23 * 86400000
   await env.DB.prepare('UPDATE sessions SET expires_at=? WHERE token_hash=?')
-    .bind(expiry, await hash('session-owner'))
+    .bind(expiry, await hash('session-owner-00000000000000000000000000000'))
     .run()
   const request = () =>
     worker.fetch(
       new Request(cfg.APP_ORIGIN + '/api/me', {
-        headers: { cookie: '__Host-managed_session=session-owner' },
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
       }),
       cfg,
     )
@@ -524,11 +530,11 @@ it('reissues only the remaining server-side session lifetime and never revives a
   expect(age).toBeLessThanOrEqual(23 * 86400)
   expect(
     (await env.DB.prepare('SELECT expires_at FROM sessions WHERE token_hash=?')
-      .bind(await hash('session-owner'))
+      .bind(await hash('session-owner-00000000000000000000000000000'))
       .first<{ expires_at: number }>())!.expires_at,
   ).toBe(expiry)
   await env.DB.prepare('UPDATE sessions SET expires_at=? WHERE token_hash=?')
-    .bind(Date.now() - 1, await hash('session-owner'))
+    .bind(Date.now() - 1, await hash('session-owner-00000000000000000000000000000'))
     .run()
   const expired = await request()
   expect(expired.status).toBe(401)

@@ -136,7 +136,7 @@ async function dto() {
   return (await (
     await worker.fetch(
       new Request('https://app.example.test/api/inbox/' + r.id, {
-        headers: { cookie: '__Host-managed_session=session-owner' },
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
       }),
       local,
     )
@@ -270,7 +270,7 @@ it('previews the confirmed FAQ portion of a non-urgent decision without claiming
   expect(view.brief?.decisions).toContain('早期入室の可否を判断')
   const preview = await worker.fetch(
     new Request(local.APP_ORIGIN + '/api/inbox/' + r.id + '/line-preview', {
-      headers: { cookie: '__Host-managed_session=session-owner' },
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
     }),
     local,
   )
@@ -284,7 +284,7 @@ it('previews the confirmed FAQ portion of a non-urgent decision without claiming
   await env.DB.prepare('UPDATE properties SET facts_revision=2 WHERE id=?').bind(ids.property).run()
   const stale = await worker.fetch(
     new Request(local.APP_ORIGIN + '/api/inbox/' + r.id + '/line-preview', {
-      headers: { cookie: '__Host-managed_session=session-owner' },
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
     }),
     local,
   )
@@ -441,7 +441,7 @@ it('stores the real confirmed map reply and previews its Japanese question witho
   const r = await row(),
     preview = await worker.fetch(
       new Request(local.APP_ORIGIN + '/api/inbox/' + r.id + '/line-preview', {
-        headers: { cookie: '__Host-managed_session=session-owner' },
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
       }),
       local,
     )

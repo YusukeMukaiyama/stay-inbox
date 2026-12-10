@@ -143,7 +143,7 @@ describe('property confirmation judges the stored message', () => {
       new Request(cfg.APP_ORIGIN + '/api/properties/' + ids.property + '/faqs', {
         method: 'PUT',
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: cfg.APP_ORIGIN,
           'x-csrf-token': 'csrf-owner',
           'content-type': 'application/json',
@@ -301,7 +301,9 @@ describe('the confirmation API', () => {
         new Request(cfg.APP_ORIGIN + '/api/inbox/' + item.id + '/property', {
           method: 'POST',
           headers: {
-            cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+            cookie:
+              '__Host-managed_session=' +
+              (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
             origin: cfg.APP_ORIGIN,
             'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner',
             'content-type': 'application/json',
@@ -316,7 +318,7 @@ describe('the confirmation API', () => {
     const shown = (await (
       await worker.fetch(
         new Request(cfg.APP_ORIGIN + '/api/inbox/' + item.id, {
-          headers: { cookie: '__Host-managed_session=session-owner' },
+          headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
         }),
         local,
       )
@@ -330,7 +332,9 @@ describe('what the inbox names for a person to decide', () => {
   const get = async <T>(path: string) =>
     (
       await worker.fetch(
-        new Request(cfg.APP_ORIGIN + path, { headers: { cookie: '__Host-managed_session=session-owner' } }),
+        new Request(cfg.APP_ORIGIN + path, {
+          headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+        }),
         local,
       )
     ).json() as Promise<T>

@@ -28,7 +28,7 @@ async function operator(path: string, method = 'GET', data?: unknown) {
     new Request(cfg.APP_ORIGIN + path, {
       method,
       headers: {
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': 'csrf-owner',
         'content-type': 'application/json',
@@ -124,7 +124,7 @@ async function seedAuth() {
     tenantId: ids.tenant,
     userId: ids.user,
     role: 'owner' as const,
-    sessionHash: await hash('session-owner'),
+    sessionHash: await hash('session-owner-00000000000000000000000000000'),
     csrf: 'csrf-owner',
   }
 }

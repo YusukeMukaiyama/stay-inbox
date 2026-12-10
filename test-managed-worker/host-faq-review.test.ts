@@ -46,7 +46,12 @@ function parsed(text: string, host = false): Content {
     airbnbThreadUrl: 'https://www.airbnb.com/hosting/thread/999',
   }
 }
-const request = (path: string, method = 'GET', body?: unknown, session = 'session-owner') =>
+const request = (
+  path: string,
+  method = 'GET',
+  body?: unknown,
+  session = 'session-owner-00000000000000000000000000000',
+) =>
   worker.fetch(
     new Request(cfg.APP_ORIGIN + path, {
       method,
@@ -55,7 +60,7 @@ const request = (path: string, method = 'GET', body?: unknown, session = 'sessio
         ...(method !== 'GET'
           ? {
               origin: cfg.APP_ORIGIN,
-              'x-csrf-token': session === 'session-viewer' ? 'csrf-viewer' : 'csrf-owner',
+              'x-csrf-token': session === 'session-viewer-0000000000000000000000000000' ? 'csrf-viewer' : 'csrf-owner',
               'content-type': 'application/json',
             }
           : {}),
@@ -97,7 +102,7 @@ afterEach(async () => {
   vi.unstubAllGlobals()
   await reset()
 })
-const review = async (session = 'session-owner') =>
+const review = async (session = 'session-owner-00000000000000000000000000000') =>
   (await (
     await request('/api/inbox/' + ids.item + '/faq-learning', 'GET', undefined, session)
   ).json()) as HostFaqLearningDto
@@ -173,7 +178,7 @@ it('only shows a verification candidate to the owner and requires confirmation t
     .run()
   const owner = await review()
   expect(owner.pending).toEqual([{ language: 'en', question, answer: rule, reason: 'verification' }])
-  expect((await review('session-viewer')).pending).toBeUndefined()
+  expect((await review('session-viewer-0000000000000000000000000000')).pending).toBeUndefined()
   const body = await publication(owner.source)
   body.faqs.at(-1)!.template = rule
   expect(
@@ -190,7 +195,16 @@ it('requires explicit owner confirmation and publishes through the existing FAQ 
     body = await publication(data.source)
   const noConfirm = { ...body, standingRuleConfirmed: undefined }
   expect((await request('/api/properties/' + ids.property + '/faqs', 'PUT', noConfirm)).status).toBe(409)
-  expect((await request('/api/properties/' + ids.property + '/faqs', 'PUT', body, 'session-viewer')).status).toBe(403)
+  expect(
+    (
+      await request(
+        '/api/properties/' + ids.property + '/faqs',
+        'PUT',
+        body,
+        'session-viewer-0000000000000000000000000000',
+      )
+    ).status,
+  ).toBe(403)
   expect((await request('/api/properties/' + ids.property + '/faqs', 'PUT', body)).status).toBe(200)
   const list = await faqs(cfg, await property(cfg, ids.tenant, ids.property))
   expect(list.find(f => f.id === 'reviewed_towels')).toMatchObject({ template: answer, autoSendOk: false })
@@ -327,7 +341,7 @@ it.each(['edit', 'append', 'listing'] as const)(
       new Request(cfg.APP_ORIGIN + '/api/properties/' + ids.property + '/faqs', {
         method: 'PUT',
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: cfg.APP_ORIGIN,
           'x-csrf-token': 'csrf-owner',
           'content-type': 'application/json',

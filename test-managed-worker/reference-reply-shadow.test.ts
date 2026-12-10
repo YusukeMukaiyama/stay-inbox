@@ -89,7 +89,9 @@ it('ends observation without enabling delivery and keeps management records out 
   const item = await row(),
     content = (await open(local, inboxAad(item), item.content_cipher!)) as Content
   const response = await worker.fetch(
-    new Request('https://app.example.test/api/audit', { headers: { cookie: '__Host-managed_session=session-owner' } }),
+    new Request('https://app.example.test/api/audit', {
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+    }),
     local,
   )
   expect(response.status).toBe(200)

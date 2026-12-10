@@ -30,7 +30,7 @@ afterEach(async () => {
 const status = async (local: ManagedEnv = cfg) => {
   const r = await worker.fetch(
     new Request('https://app.example.test/api/readiness', {
-      headers: { cookie: '__Host-managed_session=session-owner' },
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
     }),
     local,
   )
@@ -118,7 +118,7 @@ it('only shows a LINE quota stop when the official account month is stopped', as
   const snapshot = async () => {
     const response = await worker.fetch(
       new Request('https://app.example.test/api/status', {
-        headers: { cookie: '__Host-managed_session=session-owner' },
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
       }),
       local,
     )
@@ -184,7 +184,7 @@ it('agrees on partial intake when the earlier mailbox is expired and the other s
   const snapshot = async () => {
     const response = await worker.fetch(
       new Request(local.APP_ORIGIN + '/api/status', {
-        headers: { cookie: '__Host-managed_session=session-owner' },
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
       }),
       local,
     )

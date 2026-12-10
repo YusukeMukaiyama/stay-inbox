@@ -20,7 +20,9 @@ const call = (id: string, method = 'GET', body?: unknown, viewer = false) =>
     new Request(cfg.APP_ORIGIN + '/api/inbox/' + id + '/templates', {
       method,
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner',
         'content-type': 'application/json',
@@ -97,7 +99,7 @@ it('receives one synthetic message, binds its property and persists an approved 
     new Request(cfg.APP_ORIGIN + '/api/inbox/' + id + '/draft', {
       method: 'PUT',
       headers: {
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': 'csrf-owner',
         'content-type': 'application/json',
@@ -108,7 +110,9 @@ it('receives one synthetic message, binds its property and persists an approved 
   )
   expect(edited.status).toBe(200)
   const reopened = await worker.fetch(
-    new Request(cfg.APP_ORIGIN + '/api/inbox', { headers: { cookie: '__Host-managed_session=session-owner' } }),
+    new Request(cfg.APP_ORIGIN + '/api/inbox', {
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+    }),
     local,
   )
   expect(await reopened.json()).toMatchObject([{ content: { draft: 'Reviewed by the host' } }])
@@ -253,7 +257,9 @@ it.each(['unavailable', 'timeout', 'transport', 'interrupted body', 'invalid JSO
     expect(
       await (
         await worker.fetch(
-          new Request(cfg.APP_ORIGIN + '/api/inbox', { headers: { cookie: '__Host-managed_session=session-owner' } }),
+          new Request(cfg.APP_ORIGIN + '/api/inbox', {
+            headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+          }),
           local,
         )
       ).json(),

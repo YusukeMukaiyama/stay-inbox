@@ -12,7 +12,11 @@ function save(body: unknown, options: { viewer?: boolean; csrf?: boolean } = {})
     new Request(cfg.APP_ORIGIN + '/api/inbox/' + ids.item + '/draft', {
       method: 'PUT',
       headers: {
-        cookie: '__Host-managed_session=' + (options.viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (options.viewer
+            ? 'session-viewer-0000000000000000000000000000'
+            : 'session-owner-00000000000000000000000000000'),
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': options.csrf === false ? 'bad' : 'csrf-' + (options.viewer ? 'viewer' : 'owner'),
         'content-type': 'application/json',

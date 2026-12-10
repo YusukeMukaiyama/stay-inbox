@@ -69,7 +69,9 @@ async function request(path: string, method = 'GET', body?: unknown, viewer = fa
     new Request('https://app.example.test' + path, {
       method,
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         origin: 'https://app.example.test',
         'content-type': 'application/json',
         ...(csrf ? { 'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner' } : {}),
@@ -491,7 +493,7 @@ it('saves a tenant sender encrypted, returns only account metadata, and blocks v
 it('does not share one sending official account between tenants', async () => {
   await configure()
   await env.DB.prepare('UPDATE sessions SET tenant_id=? WHERE token_hash=?')
-    .bind(ids.other, await hash('session-viewer'))
+    .bind(ids.other, await hash('session-viewer-0000000000000000000000000000'))
     .run()
   const result = await request(
     '/api/notifications/line-account',
@@ -2001,7 +2003,7 @@ it('preserves shared inquiries and the original AAD when one Gmail disconnects, 
     tenantId: ids.tenant,
     userId: ids.user,
     role: 'owner' as const,
-    sessionHash: await hash('session-owner'),
+    sessionHash: await hash('session-owner-00000000000000000000000000000'),
     csrf: 'csrf-owner',
   }
   await seedInbox()

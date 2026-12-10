@@ -15,7 +15,7 @@ const local = () =>
     LINE_NOTIFICATIONS_ENABLED: 'false',
     LINE_CHANNEL_ACCESS_TOKEN: undefined,
   }) as typeof cfg
-const get = (session = 'session-owner') =>
+const get = (session = 'session-owner-00000000000000000000000000000') =>
   worker.fetch(
     new Request(cfg.APP_ORIGIN + '/api/inbox/' + ids.item + '/line-preview', {
       headers: { cookie: '__Host-managed_session=' + session },
@@ -62,7 +62,7 @@ it('requires authenticated tenant access and retained content', async () => {
   await seedInbox()
   expect((await get('invalid')).status).toBe(401)
   await env.DB.prepare('UPDATE sessions SET tenant_id=? WHERE user_id=?').bind(ids.other, ids.viewer).run()
-  expect((await get('session-viewer')).status).toBe(404)
+  expect((await get('session-viewer-0000000000000000000000000000')).status).toBe(404)
   await env.DB.prepare('UPDATE inbox SET expires_at=1 WHERE id=?').bind(ids.item).run()
   expect((await get()).status).toBe(404)
   expect(fetch).not.toHaveBeenCalled()

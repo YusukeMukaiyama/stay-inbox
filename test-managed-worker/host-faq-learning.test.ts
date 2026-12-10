@@ -564,7 +564,7 @@ it('keeps a Japanese location follow-up as one English approval candidate after 
       new Request(local.APP_ORIGIN + path, {
         method: 'PUT',
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: local.APP_ORIGIN,
           'x-csrf-token': 'csrf-owner',
           'content-type': 'application/json',
@@ -1368,7 +1368,7 @@ it('keeps a backfilled candidate for owner review and counts its next accepted c
       method: 'PUT',
       headers: {
         origin: local.APP_ORIGIN,
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         'x-csrf-token': 'csrf-owner',
         'content-type': 'application/json',
       },

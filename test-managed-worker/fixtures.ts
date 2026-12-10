@@ -91,9 +91,9 @@ export async function seed(mode = 'manual') {
     env.DB.prepare("INSERT INTO memberships(tenant_id,user_id,role) VALUES(?,?,'viewer')").bind(ids.tenant, ids.viewer),
     env.DB.prepare("INSERT INTO memberships(tenant_id,user_id,role) VALUES(?,?,'owner')").bind(ids.other, ids.viewer),
   ])
-  const token = 'session-owner',
+  const token = 'session-owner-00000000000000000000000000000',
     tokenHash = await hash(token),
-    viewerHash = await hash('session-viewer')
+    viewerHash = await hash('session-viewer-0000000000000000000000000000')
   await env.DB.batch([
     env.DB.prepare('INSERT INTO sessions(token_hash,user_id,tenant_id,csrf,expires_at) VALUES(?,?,?,?,?)').bind(
       tokenHash,
@@ -248,7 +248,9 @@ export async function req(
     new Request('https://app.example.test' + path, {
       method,
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         'content-type': 'application/json',
         origin,
         ...(csrf ? { 'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner' } : {}),

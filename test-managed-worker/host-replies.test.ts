@@ -640,7 +640,9 @@ it('requires authorization and CSRF for manual host matching, and performs no se
       new Request('https://app.example.test/api/inbox/' + ids.item + '/host-coverage', {
         method: 'POST',
         headers: {
-          cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+          cookie:
+            '__Host-managed_session=' +
+            (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
           origin: 'https://app.example.test',
           'content-type': 'application/json',
           ...(csrf ? { 'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner' } : {}),

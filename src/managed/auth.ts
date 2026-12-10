@@ -17,6 +17,7 @@ const SESSION = '__Host-managed_session'
 // Thirty days, so opening a LINE notification rarely needs a new sign-in. The session stays
 // server-side: logout, member removal and the access list end it at the next request.
 const SESSION_SECONDS = 30 * 86400
+const SESSION_TOKEN = /^[A-Za-z0-9_-]{43}$/
 const BROWSER = '__Host-managed_oauth'
 export const GMAIL_SCOPES = [
   'https://www.googleapis.com/auth/gmail.readonly',
@@ -66,7 +67,8 @@ export async function authenticate(
   allowDeleting = false,
 ): Promise<Auth> {
   const token = cookie(request, SESSION)
-  if (!token || token.length > 100) fail('authentication_required', 401)
+  // Only the shape this server issues (randomToken) reaches the database.
+  if (!token || !SESSION_TOKEN.test(token)) fail('authentication_required', 401)
   const sessionHash = await hash(token)
   const row = await db(env)
     .prepare(

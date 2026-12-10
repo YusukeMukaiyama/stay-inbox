@@ -45,7 +45,11 @@ const call = (path: string, options: { method?: string; body?: unknown; viewer?:
     new Request(cfg.APP_ORIGIN + path, {
       method: options.method ?? 'GET',
       headers: {
-        cookie: '__Host-managed_session=' + (options.viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (options.viewer
+            ? 'session-viewer-0000000000000000000000000000'
+            : 'session-owner-00000000000000000000000000000'),
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': options.viewer ? 'csrf-viewer' : 'csrf-owner',
         'content-type': 'application/json',
@@ -327,7 +331,7 @@ describe('marking an inquiry handled', () => {
       new Request(cfg.APP_ORIGIN + '/api/inbox/' + ids.item + '/handled', {
         method: 'POST',
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: cfg.APP_ORIGIN,
           'content-type': 'application/json',
         },

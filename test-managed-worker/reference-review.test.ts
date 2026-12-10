@@ -475,7 +475,12 @@ it('rejects changed source text, property versions, closed cases and unknown val
 
 it('authorizes the API for an acting tenant member, requires CSRF and refuses viewer access', async () => {
   const { row } = await ingest()
-  const request = (method: string, session = 'session-owner', csrf = 'csrf-owner', body?: unknown) =>
+  const request = (
+    method: string,
+    session = 'session-owner-00000000000000000000000000000',
+    csrf = 'csrf-owner',
+    body?: unknown,
+  ) =>
     worker.fetch(
       new Request(local.APP_ORIGIN + '/api/inbox/' + row.id + '/reference', {
         method,
@@ -489,15 +494,15 @@ it('authorizes the API for an acting tenant member, requires CSRF and refuses vi
       }),
       local,
     )
-  expect((await request('GET', 'session-viewer')).status).toBe(403)
+  expect((await request('GET', 'session-viewer-0000000000000000000000000000')).status).toBe(403)
   const review = (await referenceReview(local, row))!
   const body = {
     sourceKey: review.sourceKey,
     revisionKey: review.revisionKey,
     values: confirmedValues,
   }
-  expect((await request('PUT', 'session-owner', 'wrong', body)).status).toBe(403)
-  expect((await request('PUT', 'session-owner', 'csrf-owner', body)).status).toBe(200)
+  expect((await request('PUT', 'session-owner-00000000000000000000000000000', 'wrong', body)).status).toBe(403)
+  expect((await request('PUT', 'session-owner-00000000000000000000000000000', 'csrf-owner', body)).status).toBe(200)
   expect(await hash('not-a-cipher')).not.toBe(review.revisionKey)
 })
 

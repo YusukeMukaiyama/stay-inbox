@@ -55,7 +55,9 @@ async function request(path: string, method = 'GET', body?: unknown, config = ru
     new Request(runtime.APP_ORIGIN + path, {
       method,
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         origin: runtime.APP_ORIGIN,
         ...(csrf ? { 'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner' } : {}),
         'content-type': 'application/json',

@@ -23,7 +23,9 @@ const call = (url = path(), body?: unknown, viewer = false, csrf = true) =>
     new Request(cfg.APP_ORIGIN + url, {
       method: body === undefined ? 'GET' : 'PUT',
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         origin: cfg.APP_ORIGIN,
         'content-type': 'application/json',
         ...(csrf ? { 'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner' } : {}),

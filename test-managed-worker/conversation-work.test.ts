@@ -37,7 +37,9 @@ it('counts one pending conversation for two saved copies while preserving all re
     }),
   )
   const r = await worker.fetch(
-    new Request(cfg.APP_ORIGIN + '/api/status', { headers: { cookie: '__Host-managed_session=session-owner' } }),
+    new Request(cfg.APP_ORIGIN + '/api/status', {
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+    }),
     cfg,
   )
   expect(r.status).toBe(200)
@@ -47,7 +49,9 @@ it('counts one pending conversation for two saved copies while preserving all re
   // Expired evidence and a changed property binding must never collapse records.
   await env.DB.prepare('UPDATE airbnb_message_links SET expires_at=0 WHERE inbox_id=?').bind(ids.item).run()
   const expired = await worker.fetch(
-    new Request(cfg.APP_ORIGIN + '/api/status', { headers: { cookie: '__Host-managed_session=session-owner' } }),
+    new Request(cfg.APP_ORIGIN + '/api/status', {
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+    }),
     cfg,
   )
   expect(((await expired.json()) as { inbox: unknown }).inbox).toMatchObject({ open: 3, openConversations: 3 })
@@ -55,7 +59,9 @@ it('counts one pending conversation for two saved copies while preserving all re
     .bind(Date.now() + 86400000, 'different-listing', ids.item)
     .run()
   const mismatched = await worker.fetch(
-    new Request(cfg.APP_ORIGIN + '/api/status', { headers: { cookie: '__Host-managed_session=session-owner' } }),
+    new Request(cfg.APP_ORIGIN + '/api/status', {
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+    }),
     cfg,
   )
   expect(((await mismatched.json()) as { inbox: unknown }).inbox).toMatchObject({ open: 3, openConversations: 3 })

@@ -592,7 +592,9 @@ it('exposes only scoped usage and the linked item, and rejects a recipient suppl
   const row = (await env.DB.prepare('SELECT * FROM inbox').first<Inbox>())!
   const get = (path: string) =>
     worker.fetch(
-      new Request(cfg.APP_ORIGIN + path, { headers: { cookie: '__Host-managed_session=session-owner' } }),
+      new Request(cfg.APP_ORIGIN + path, {
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+      }),
       local,
     )
   const status = await (await get('/api/live-review')).json()
@@ -612,7 +614,7 @@ it('exposes only scoped usage and the linked item, and rejects a recipient suppl
     new Request(cfg.APP_ORIGIN + '/api/gmail/' + ids.connection + '/sync', {
       method: 'POST',
       headers: {
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': 'csrf-owner',
         'content-type': 'application/json',

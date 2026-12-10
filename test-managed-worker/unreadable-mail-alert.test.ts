@@ -38,7 +38,7 @@ async function request(path: string, method: string, body: unknown) {
     new Request('https://app.example.test' + path, {
       method,
       headers: {
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         origin: 'https://app.example.test',
         'content-type': 'application/json',
         'x-csrf-token': 'csrf-owner',

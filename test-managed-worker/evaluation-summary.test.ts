@@ -20,7 +20,9 @@ const call = (path: string, body?: unknown, viewer = false) =>
     new Request(cfg.APP_ORIGIN + path, {
       method: body === undefined ? 'GET' : 'PUT',
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         origin: cfg.APP_ORIGIN,
         'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner',
         'content-type': 'application/json',

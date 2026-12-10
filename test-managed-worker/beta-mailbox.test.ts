@@ -84,7 +84,9 @@ async function api(path: string, method = 'GET', body?: unknown, viewer = false,
     new Request('https://app.example.test' + path, {
       method,
       headers: {
-        cookie: '__Host-managed_session=' + (viewer ? 'session-viewer' : 'session-owner'),
+        cookie:
+          '__Host-managed_session=' +
+          (viewer ? 'session-viewer-0000000000000000000000000000' : 'session-owner-00000000000000000000000000000'),
         origin: local.APP_ORIGIN,
         'content-type': 'application/json',
         ...(csrf ? { 'x-csrf-token': viewer ? 'csrf-viewer' : 'csrf-owner' } : {}),
@@ -624,7 +626,7 @@ it('isolates settings, LINE recipients and run budgets across two real tenant ro
   await seedRoutedLine(local)
   await start()
   const second = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa',
-    otherSession = await hash('second-session')
+    otherSession = await hash('second-session-0000000000000000000000000000')
   await env.DB.batch([
     env.DB.prepare('INSERT INTO sessions(token_hash,user_id,tenant_id,csrf,expires_at) VALUES(?,?,?,?,?)').bind(
       otherSession,
@@ -701,7 +703,7 @@ it('isolates settings, LINE recipients and run budgets across two real tenant ro
   expect((await liveReviewStatus(local, ids.other)).usage.reads).toBe(0)
   const response = await worker.fetch(
       new Request('https://app.example.test/api/beta/mailboxes', {
-        headers: { cookie: '__Host-managed_session=second-session' },
+        headers: { cookie: '__Host-managed_session=second-session-0000000000000000000000000000' },
       }),
       local,
     ),

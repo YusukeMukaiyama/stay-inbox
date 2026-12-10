@@ -17,7 +17,7 @@ afterEach(async () => {
   vi.unstubAllGlobals()
   await reset()
 })
-const get = (search: string, session = 'session-owner') =>
+const get = (search: string, session = 'session-owner-00000000000000000000000000000') =>
   worker.fetch(
     new Request(cfg.APP_ORIGIN + '/api/inbox' + search, { headers: { cookie: '__Host-managed_session=' + session } }),
     cfg,

@@ -26,7 +26,9 @@ const sync = async () => {
 }
 const get = async (path: string) =>
   worker.fetch(
-    new Request(local.APP_ORIGIN + path, { headers: { cookie: '__Host-managed_session=session-owner' } }),
+    new Request(local.APP_ORIGIN + path, {
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
+    }),
     local,
   )
 async function addParking() {
@@ -99,7 +101,7 @@ async function seedAuth() {
     tenantId: ids.tenant,
     userId: ids.user,
     role: 'owner' as const,
-    sessionHash: await hash('session-owner'),
+    sessionHash: await hash('session-owner-00000000000000000000000000000'),
     csrf: 'csrf-owner',
   }
 }

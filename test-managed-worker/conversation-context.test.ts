@@ -20,7 +20,7 @@ afterEach(async () => {
   vi.unstubAllGlobals()
   await reset()
 })
-const get = (id = ids.item, session = 'session-owner') =>
+const get = (id = ids.item, session = 'session-owner-00000000000000000000000000000') =>
   worker.fetch(
     new Request(cfg.APP_ORIGIN + '/api/inbox/' + id + '/conversation', {
       headers: { cookie: '__Host-managed_session=' + session },
@@ -80,7 +80,7 @@ it('requires authentication, tenant ownership and a retained current item', asyn
   await seedInbox()
   expect((await get(ids.item, 'not-a-session')).status).toBe(401)
   await env.DB.prepare('UPDATE sessions SET tenant_id=? WHERE user_id=?').bind(ids.other, ids.viewer).run()
-  expect((await get(ids.item, 'session-viewer')).status).toBe(404)
+  expect((await get(ids.item, 'session-viewer-0000000000000000000000000000')).status).toBe(404)
   await env.DB.prepare('UPDATE inbox SET expires_at=1 WHERE id=?').bind(ids.item).run()
   expect((await get()).status).toBe(404)
   expect(fetch).not.toHaveBeenCalled()

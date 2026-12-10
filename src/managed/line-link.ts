@@ -19,6 +19,8 @@ const Event = z.object({
 // Verify the original bounded body before parsing it. Never log the signature,
 // message text, pairing token or recipient. Pairing makes no outgoing LINE call.
 export async function lineLinkWebhook(request: Request, env: ManagedEnv, tenantId?: string): Promise<Response> {
+  // Admission comes before any storage read or decryption for an unauthenticated request.
+  await admitIngress(request, env, 'push')
   let destination: string | undefined
   if (tenantId) {
     const account = await tenantLineAccount(env, tenantId)
@@ -27,7 +29,6 @@ export async function lineLinkWebhook(request: Request, env: ManagedEnv, tenantI
     env = { ...env, LINE_CHANNEL_SECRET: account.channelSecret, LINE_CHANNEL_ACCESS_TOKEN: account.accessToken }
   }
   if (!betaEnabled(env) || !env.LINE_CHANNEL_SECRET) fail('line_pairing_unavailable', 503)
-  await admitIngress(request, env, 'push')
   const signature = request.headers.get('x-line-signature') ?? ''
   if (!/^[A-Za-z0-9+/]{43}=$/.test(signature)) fail('line_signature_rejected', 401)
   const raw = await readTextLimited(request, 64000),

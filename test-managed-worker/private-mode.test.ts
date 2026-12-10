@@ -24,7 +24,7 @@ const request = (path = '/api/me', method = 'GET', body?: unknown) =>
   new Request(cfg.APP_ORIGIN + path, {
     method,
     headers: {
-      cookie: '__Host-managed_session=session-owner',
+      cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
       origin: cfg.APP_ORIGIN,
       'x-csrf-token': 'csrf-owner',
       'content-type': 'application/json',

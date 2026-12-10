@@ -35,7 +35,10 @@ describe('real D1 tenant and approval boundaries', () => {
   it('ignores spoofed tenant headers and returns only session organization data', async () => {
     const r = await worker.fetch(
       new Request('https://app.example.test/api/properties', {
-        headers: { cookie: '__Host-managed_session=session-owner', 'x-tenant-id': ids.other },
+        headers: {
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
+          'x-tenant-id': ids.other,
+        },
       }),
       cfg,
     )
@@ -109,7 +112,7 @@ describe('real D1 tenant and approval boundaries', () => {
       new Request('https://app.example.test/api/properties/' + ids.property + '/mode', {
         method: 'PUT',
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: cfg.APP_ORIGIN,
           'x-csrf-token': 'csrf-owner',
           'content-type': 'application/json',
@@ -127,7 +130,7 @@ describe('real D1 tenant and approval boundaries', () => {
       new Request(cfg.APP_ORIGIN + path, {
         method,
         headers: {
-          cookie: '__Host-managed_session=session-owner',
+          cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
           origin: cfg.APP_ORIGIN,
           'x-csrf-token': 'csrf-owner',
           'content-type': 'application/json',

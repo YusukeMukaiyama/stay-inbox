@@ -445,6 +445,13 @@ describe('anonymous ingress admission', () => {
     expect(
       (await worker.fetch(new Request(cfg.APP_ORIGIN + '/webhooks/gmail', { method: 'POST' }), local)).status,
     ).toBe(429)
+    // An organization's LINE webhook is admitted before its account is read or decrypted.
+    const prepare = vi.spyOn(env.DB, 'prepare')
+    expect(
+      (await worker.fetch(new Request(cfg.APP_ORIGIN + '/webhooks/line/' + ids.tenant, { method: 'POST' }), local))
+        .status,
+    ).toBe(429)
+    expect(prepare).not.toHaveBeenCalled()
     expect(fetch).not.toHaveBeenCalled()
   })
   it('fails closed with missing admission binding', async () => {

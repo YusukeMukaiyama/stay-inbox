@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { bearerToken, verifyPubSubJwt } from '../../src/google-oidc'
 
 function b64url(input: string | ArrayBuffer): string {
@@ -87,6 +87,46 @@ describe('Pub/Sub OIDC', () => {
         f.fetch,
       ),
     ).rejects.toThrow('jwt_expired')
+  })
+
+  const accepted = {
+    audience: 'https://worker.example/webhooks/gmail',
+    serviceAccount: 'push@example.iam.gserviceaccount.com',
+  }
+  afterEach(() => {
+    vi.useRealTimers()
+  })
+
+  it('Googleの鍵をメモリに保持し、通らない主張のトークンでは鍵を取りに行かない', async () => {
+    const f = await fixture()
+    const keys = vi.fn(f.fetch)
+    await verifyPubSubJwt(f.token, { ...accepted, nowSeconds: f.now }, keys)
+    await verifyPubSubJwt(f.token, { ...accepted, nowSeconds: f.now }, keys)
+    expect(keys).toHaveBeenCalledTimes(1)
+    const untouched = vi.fn(f.fetch)
+    await expect(
+      verifyPubSubJwt(f.token, { ...accepted, audience: 'https://other.example/', nowSeconds: f.now }, untouched),
+    ).rejects.toThrow('jwt_audience_invalid')
+    await expect(verifyPubSubJwt(f.token, { ...accepted, nowSeconds: f.now + 3600 }, untouched)).rejects.toThrow(
+      'jwt_expired',
+    )
+    expect(untouched).not.toHaveBeenCalled()
+  })
+
+  it('知らない鍵IDでは鍵を取り直すのを1分に1回までにする', async () => {
+    const f = await fixture()
+    vi.useFakeTimers({ toFake: ['Date'] })
+    const rotated = vi.fn((async () => Response.json({ keys: [{ kty: 'RSA', kid: 'other-key' }] })) as typeof fetch)
+    for (let i = 0; i < 3; i++)
+      await expect(verifyPubSubJwt(f.token, { ...accepted, nowSeconds: f.now }, rotated)).rejects.toThrow(
+        'jwt_key_not_found',
+      )
+    expect(rotated).toHaveBeenCalledTimes(1)
+    vi.setSystemTime(Date.now() + 61_000)
+    await expect(verifyPubSubJwt(f.token, { ...accepted, nowSeconds: f.now }, rotated)).rejects.toThrow(
+      'jwt_key_not_found',
+    )
+    expect(rotated).toHaveBeenCalledTimes(2)
   })
 
   it('Bearerヘッダーだけを受ける', () => {

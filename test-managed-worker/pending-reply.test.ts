@@ -154,7 +154,7 @@ it('saving a holding reply retains its provisional label and does not mark the i
     new Request(local.APP_ORIGIN + '/api/inbox/' + row.id + '/draft', {
       method: 'PUT',
       headers: {
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         origin: local.APP_ORIGIN,
         'x-csrf-token': 'csrf-owner',
         'content-type': 'application/json',
@@ -171,7 +171,7 @@ it('saving a holding reply retains its provisional label and does not mark the i
   const snapshot = (await (
     await worker.fetch(
       new Request(local.APP_ORIGIN + '/api/inbox/' + row.id + '/evaluation', {
-        headers: { cookie: '__Host-managed_session=session-owner' },
+        headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
       }),
       local,
     )
@@ -181,7 +181,7 @@ it('saving a holding reply retains its provisional label and does not mark the i
     new Request(local.APP_ORIGIN + '/api/inbox/' + row.id + '/evaluation', {
       method: 'PUT',
       headers: {
-        cookie: '__Host-managed_session=session-owner',
+        cookie: '__Host-managed_session=session-owner-00000000000000000000000000000',
         origin: local.APP_ORIGIN,
         'x-csrf-token': 'csrf-owner',
         'content-type': 'application/json',
@@ -236,7 +236,7 @@ it('answers from a conditional approved source as a partial reply and re-validat
   expect(traffic.sends).toEqual([])
   const result = await worker.fetch(
     new Request(local.APP_ORIGIN + '/api/inbox/' + row.id, {
-      headers: { cookie: '__Host-managed_session=session-owner' },
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
     }),
     local,
   )
@@ -247,7 +247,7 @@ it('answers from a conditional approved source as a partial reply and re-validat
   await env.DB.prepare('UPDATE properties SET config_revision=config_revision+1 WHERE id=?').bind(ids.property).run()
   const stale = await worker.fetch(
     new Request(local.APP_ORIGIN + '/api/inbox/' + row.id, {
-      headers: { cookie: '__Host-managed_session=session-owner' },
+      headers: { cookie: '__Host-managed_session=session-owner-00000000000000000000000000000' },
     }),
     local,
   )
