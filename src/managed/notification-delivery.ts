@@ -6,7 +6,7 @@ import {
   hasInquiryReportFor,
 } from './line-delivery-reports'
 import { CHECKOUT_LAUNDRY_REVIEW, questionsOnlyLine, type GuestLineNeed } from './guest-line-policy'
-import { allowsHostLine, suppressLineInquiry } from './notification-policy'
+import { allowsHostLine, conversationLimitHeld, suppressLineInquiry } from './notification-policy'
 import { z } from 'zod'
 import { db, inbox, connection, auditStatement } from './db'
 import {
@@ -232,7 +232,7 @@ export async function notificationStatements(
   content: Content,
   intakeNeed?: GuestLineNeed,
 ): Promise<D1PreparedStatement[]> {
-  if (hostNotificationText(content) || suppressLineInquiry(item)) return []
+  if (hostNotificationText(content) || suppressLineInquiry(item) || conversationLimitHeld(item)) return []
   const settings = await notificationSettings(env, c.tenant_id)
   if (!settings?.enabled) return []
   const account = await availableDestination(() => tenantLineAccount(env, c.tenant_id))

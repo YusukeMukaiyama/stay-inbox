@@ -147,3 +147,21 @@ export function reserveJudgmentCall(
     'jev',
   )
 }
+
+// One conversation may use AI judgment for this many new messages a day (UTC day, like the other
+// daily limits). Beyond it a message is kept for a person to check without AI, so one guest cannot
+// spend the organization's daily intake, AI, draft or monthly LINE allowance.
+export const CONVERSATION_DAILY_JUDGMENTS = 10
+export const CONVERSATION_DAILY_LIMIT_REASON = 'conversation_daily_limit'
+// The Airbnb conversation when the notification proves it, otherwise the Gmail thread of this mailbox.
+export async function conversationLimitKey(
+  conversation: string | null,
+  connectionId: string,
+  gmailThreadId: string,
+): Promise<string> {
+  return conversation ?? hash(JSON.stringify(['gmail-thread-v1', connectionId, gmailThreadId]))
+}
+// True while the conversation is within today's allowance; counts this message.
+export function reserveConversationJudgment(env: ManagedEnv, tenant: string, key: string): Promise<boolean> {
+  return quota(env, tenant, `conversation:${key}`, CONVERSATION_DAILY_JUDGMENTS)
+}

@@ -1,4 +1,4 @@
-import { notificationMonth, recipientLineAad } from '../src/managed/notification-settings'
+import { notificationMonth, recipientAad, recipientLineAad } from '../src/managed/notification-settings'
 import { env } from 'cloudflare:workers'
 import { reset, runInDurableObject, evictDurableObject } from 'cloudflare:test'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
@@ -20,7 +20,8 @@ import {
   type Classification,
 } from './fixtures'
 import { hash, open, seal, inboxAad } from '../src/managed/crypto'
-import { reserveLive } from '../src/managed/live-review'
+import { CONVERSATION_DAILY_JUDGMENTS, CONVERSATION_DAILY_LIMIT_REASON, reserveLive } from '../src/managed/live-review'
+import { airbnbConversation } from '../src/managed/host-reply-matching'
 import type { ManagedEnv, Inbox, Content } from '../src/managed/types'
 import { jevRetry, JEV_MESSAGE_CALL_LIMIT } from '../src/managed/jev'
 import { parseAirbnbEmail } from '../src/parser'
@@ -150,6 +151,80 @@ it('receives new labelled mail, judges with Jev, saves an approved draft and sen
   expect(JSON.stringify((await env.DB.prepare('SELECT * FROM audit_events').all()).results)).not.toMatch(
     /private-password|synthetic-line-token|GuestName|PRIVATE_PROVIDER_ERROR/,
   )
+})
+// The synthetic notification's Airbnb conversation (thread 999, listing 123).
+const conversationUsage = async () => {
+  const key = await airbnbConversation({
+    authenticated: true,
+    airbnbThreadUrl: 'https://www.airbnb.com/hosting/thread/999',
+    listingId: '123',
+  } as Content)
+  return { bucket: new Date().toISOString().slice(0, 10), metric: 'conversation:' + key }
+}
+async function fillConversationAllowance() {
+  const { bucket, metric } = await conversationUsage()
+  await env.DB.prepare('INSERT INTO usage(tenant_id,bucket,metric,value) VALUES(?,?,?,?)')
+    .bind(ids.tenant, bucket, metric, CONVERSATION_DAILY_JUDGMENTS)
+    .run()
+}
+it('counts each new message of a conversation against its daily allowance', async () => {
+  providers()
+  expect(await sync()).toEqual({ ok: true })
+  const { bucket, metric } = await conversationUsage()
+  expect(
+    await env.DB.prepare('SELECT value FROM usage WHERE tenant_id=? AND bucket=? AND metric=?')
+      .bind(ids.tenant, bucket, metric)
+      .first(),
+  ).toEqual({ value: 1 })
+})
+it('holds a conversation over its daily allowance for review without AI or LINE, and tells the operator once', async () => {
+  const operator = crypto.randomUUID(),
+    email = 'operator@example.test'
+  local = {
+    ...local,
+    NOTIFICATION_EMAIL: { send: vi.fn(async () => ({ messageId: 'synthetic-mail' })) },
+    NOTIFICATION_EMAIL_FROM: 'notify@example.test',
+    NOTIFICATION_EMAIL_RECIPIENTS: JSON.stringify([email]),
+  }
+  await env.DB.prepare(
+    `INSERT INTO notification_recipients(id,tenant_id,profile_cipher,email_hash,email_enabled,line_enabled,operator)
+    VALUES(?,?,?,?,1,0,1)`,
+  )
+    .bind(
+      operator,
+      ids.tenant,
+      await seal(local, recipientAad(ids.tenant, operator), { name: 'Operator', email }),
+      await hash(email),
+    )
+    .run()
+  await fillConversationAllowance()
+  const p = providers()
+  expect(await sync()).toEqual({ ok: true })
+  const row = (await env.DB.prepare('SELECT * FROM inbox').first<Inbox>())!
+  expect(row).toMatchObject({ status: 'review', reason: CONVERSATION_DAILY_LIMIT_REASON, urgent: 0 })
+  expect((await open(local, inboxAad(row), row.content_cipher!)) as Content).toMatchObject({ draft: '' })
+  expect(p.requests.filter(r => r.url.includes('typesafe'))).toHaveLength(0)
+  expect(p.line).toHaveLength(0)
+  expect(await env.DB.prepare('SELECT COUNT(*) AS n FROM notification_events').first()).toEqual({ n: 0 })
+  expect(await env.DB.prepare('SELECT COUNT(*) AS n FROM line_delivery_reports').first()).toEqual({ n: 0 })
+  expect((await env.DB.prepare('SELECT channel,reason,recipient_id FROM notification_batches').all()).results).toEqual([
+    { channel: 'email', reason: 'quota', recipient_id: operator },
+  ])
+  expect(await env.DB.prepare("SELECT value FROM live_review_budgets WHERE metric='jev'").first()).toBeNull()
+})
+it('still notifies an urgent message in a conversation over its daily allowance', async () => {
+  local.LINE_QUESTIONS_ONLY_ENABLED = 'true'
+  await fillConversationAllowance()
+  const p = providers({ body: 'I lost the key and cannot enter', request: 'no_request' })
+  expect(await sync()).toEqual({ ok: true })
+  expect(await env.DB.prepare('SELECT status,reason,urgent FROM inbox').first()).toEqual({
+    status: 'review',
+    reason: 'danger_tripwire',
+    urgent: 1,
+  })
+  expect(p.requests.filter(r => r.url.includes('typesafe'))).toHaveLength(0)
+  expect(p.line).toHaveLength(1)
+  expect(p.line[0].body).toContain('至急確認')
 })
 it('persists and displays pending FAQ coverage past part 16 after normal intake', async () => {
   const parts = Array.from({ length: 20 }, (_, i) => `What is the Wi-Fi password for device ${i + 1}?`)

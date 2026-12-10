@@ -7,6 +7,7 @@ import { emailReady } from './notification-settings'
 import { FlexNotification } from './line-presentation'
 
 import { guestLineNeed, questionsOnlyLine, type GuestLineNeed } from './guest-line-policy'
+import { conversationLimitHeld } from './notification-policy'
 
 const DAY = 86400000
 const InquiryNeed = z.enum(['urgent', 'intent', 'host_context'])
@@ -146,6 +147,7 @@ export async function inquiryLineReportStatements(
     !enabled(env) ||
     !content.authenticated ||
     (!questionsOnly && item.reason === 'no_request_detected') ||
+    conversationLimitHeld(item) ||
     hostNotificationText(content) ||
     hostRepliedLastText(content) !== null
   )

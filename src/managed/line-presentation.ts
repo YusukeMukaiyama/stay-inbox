@@ -154,6 +154,7 @@ const categories: Record<string, string> = {
   routing_uncertain: '該当するFAQを確定できませんでした。',
   scope_uncertain: '依頼の範囲を確定できませんでした。',
   no_request_detected: '質問が見つかりません。返信が必要か確認してください。',
+  conversation_daily_limit: '同じ会話の今日の新着が上限を超えたため、AIで判定していません。内容を確認してください。',
   faq_unmatched: '対応するFAQが見つかりませんでした。',
   live_mail_unavailable: 'メールを取り込めませんでした。元のGmailで確認してください。',
 }

@@ -2,10 +2,17 @@ import type { Content, Inbox } from './types'
 import { SemanticFaqAssessmentSchema } from './semantic-faq'
 import { deterministicUrgent } from './safety'
 import { StructureSchema, structuredViews } from './notification-structure'
+import { CONVERSATION_DAILY_LIMIT_REASON } from './live-review'
 
 // The existing judgment owns this classification. Uncertain and urgent items remain visible.
 export function suppressLineInquiry(item: Pick<Inbox, 'reason' | 'urgent'>): boolean {
   return item.reason === 'no_request_detected' && !item.urgent
+}
+// A message held over its conversation's daily allowance starts no notification of its own: the
+// operator gets one alert per conversation and day, and the message stays in the app for review.
+// An urgent message is never held (its safety check runs before the allowance).
+export function conversationLimitHeld(item: Pick<Inbox, 'reason' | 'urgent'>): boolean {
+  return item.reason === CONVERSATION_DAILY_LIMIT_REASON && !item.urgent
 }
 
 // The owner explicitly excludes guest photo-only notices. A caption, question,

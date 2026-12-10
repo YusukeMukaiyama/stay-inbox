@@ -100,6 +100,8 @@ export interface Outcome {
 export interface JudgmentScope {
   // Stored mail outside an approved intake window: checked without AI and never drafted.
   reviewOnly: boolean
+  // The review reason recorded for reviewOnly mail; validation_review_only when absent.
+  reviewReason?: string
   recovery: boolean
   live?: LiveScope
   allowSend: boolean
@@ -575,7 +577,7 @@ async function judgeFaq(
   })
   if (notificationContextIncomplete(content)) return { ...review('message_truncated', false), urgent: false }
   if (tripwire) return review(tripwire)
-  if (scope.reviewOnly) return review('validation_review_only', false)
+  if (scope.reviewOnly) return review(scope.reviewReason ?? 'validation_review_only', false)
   if (scope.recovery) return review('history_recovery', false)
   if (completedCheckout || (draftOnlyGuarded(env) && isPhotoOnlyNotice(content))) return review('no_request_detected')
   if (!p) return review('property_confirmation_required', false)

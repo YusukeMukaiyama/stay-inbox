@@ -4,7 +4,7 @@ import { prepareReplyTranslation } from './faq-reply-translation'
 import { allowsHostLine } from './notification-policy'
 import { referenceRepliesEnabled } from './guest-line-policy'
 import { prepareInquiryNotification } from './line-notifications'
-import { matchStoredHostReplies } from './host-reply-matching'
+import { airbnbConversation, matchStoredHostReplies } from './host-reply-matching'
 import { learnStoredHostReply } from './host-faq-learning'
 import { dueHostFaqMessages, hostFaqLearningEnabled, hostFaqRetryObjectName } from './host-faq-learning-jobs'
 import { recordHostFeedback } from './host-feedback'
@@ -48,7 +48,16 @@ import {
 } from './host-replies'
 import { reserveSend, finishSend, type SendClaim } from './send-ledger'
 import { renewMailboxWatch, SCAN_KEY, syncIntakeHistory, syncMailboxHistory, watchNeedsRenewal } from './history'
-import { requireLiveConnection, liveScopeKey, reserveMailRead, type LiveScope } from './live-review'
+import {
+  CONVERSATION_DAILY_JUDGMENTS,
+  CONVERSATION_DAILY_LIMIT_REASON,
+  conversationLimitKey,
+  requireLiveConnection,
+  liveScopeKey,
+  reserveConversationJudgment,
+  reserveMailRead,
+  type LiveScope,
+} from './live-review'
 import {
   autoRenewBetaMailbox,
   autoRenewalNotice,
@@ -392,6 +401,24 @@ export class MailboxCoordinator extends DurableObject<ManagedEnv> {
       console.warn(JSON.stringify({ event: 'intake_renewal_failed' }))
     }
   }
+  // The operator hears once a day per conversation; the held messages stay in the app for review.
+  private async alertConversationLimit(c: Connection, conversation: string): Promise<void> {
+    try {
+      const day = new Date().toISOString().slice(0, 10)
+      if (
+        await operatorAlert(
+          this.env,
+          c.tenant_id,
+          `conversation-limit:${day}:${conversation}`,
+          'quota',
+          `1つの会話の新着が今日の上限（${CONVERSATION_DAILY_JUDGMENTS}通）を超えました。この会話の以降の新着はAIの判定とLINE通知をせず、アプリに「確認が必要」として残します。アプリの一覧で内容を確認してください。`,
+        )
+      )
+        this.wakeNotifications(c.tenant_id)
+    } catch {
+      console.warn(JSON.stringify({ event: 'conversation_limit_alert_failed' }))
+    }
+  }
   private wakeNotifications(tenantId: string): void {
     // A wake is advisory. Work is already in D1 and can be picked up by scheduled recovery.
     this.ctx.waitUntil(requestNotificationWake(this.env, tenantId))
@@ -511,7 +538,8 @@ export class MailboxCoordinator extends DurableObject<ManagedEnv> {
       autoBound = false
     let reason = 'mail_parse_failed',
       status: Inbox['status'] = 'review'
-    let hostDetected = false
+    let hostDetected = false,
+      conversationLimited = false
     try {
       const parsed = await parseNotification(gmail, metadata)
       content = parsed.content
@@ -566,8 +594,15 @@ export class MailboxCoordinator extends DurableObject<ManagedEnv> {
           autoBound = true
         }
       }
+      // A conversation over its daily allowance is checked without AI, before any model call.
+      if (!recovery) {
+        const conversation = await conversationLimitKey(await airbnbConversation(content), c.id, metadata.threadId)
+        conversationLimited = !(await reserveConversationJudgment(this.env, c.tenant_id, conversation))
+        if (conversationLimited) await this.alertConversationLimit(c, conversation)
+      }
       outcome = await judgeMailboxInquiry(this.env, c, content, p, {
-        reviewOnly: false,
+        reviewOnly: conversationLimited,
+        ...(conversationLimited ? { reviewReason: CONVERSATION_DAILY_LIMIT_REASON } : {}),
         recovery,
         live,
         allowSend: !live && !recovery,
@@ -630,6 +665,7 @@ export class MailboxCoordinator extends DurableObject<ManagedEnv> {
     if (
       live &&
       !recovery &&
+      !conversationLimited &&
       referenceRepliesEnabled(this.env) &&
       this.env.AI &&
       draftOnlyGuarded(this.env) &&
@@ -668,7 +704,7 @@ export class MailboxCoordinator extends DurableObject<ManagedEnv> {
       }
     }
     let lineLanguageFailure: { stage: string; reason: string; calls: number } | undefined
-    if (live && !recovery && draftOnlyGuarded(this.env) && !item.urgent && p) {
+    if (live && !recovery && !conversationLimited && draftOnlyGuarded(this.env) && !item.urgent && p) {
       try {
         const admission = await prepareInquiryNotification(this.env, item, content)
         if (allowsHostLine(admission.decision)) {

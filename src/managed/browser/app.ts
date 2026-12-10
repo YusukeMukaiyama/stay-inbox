@@ -380,6 +380,7 @@ const reasons: Record<string, string> = {
   human_draft_saved: '下書きを保存済み・送信していません',
   human_marked_handled: '対応済み（人が確認）・送信していません',
   validation_review_only: '検証用の取り込み・人の確認待ち',
+  conversation_daily_limit: '同じ会話の今日の新着が上限を超えたため、AIで判定していません。内容を確認してください。',
   validation_mail_unavailable: '検証用メールの取得に失敗',
   facts_unconfirmed: '物件情報の確認が必要',
   template_values_missing: '回答に必要な物件情報が不足',
