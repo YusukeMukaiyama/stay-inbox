@@ -1,0 +1,16 @@
+{
+  "$schema":"node_modules/wrangler/config-schema.json",
+  "name":"airbnb-auto-reply-operations-staging",
+  "main":"src/operations/index.ts",
+  "compatibility_date":"2026-10-07",
+  "compatibility_flags":["nodejs_compat"],
+  "workers_dev":false,
+  "preview_urls":false,
+  "services":[{"binding":"CONTROL","service":"airbnb-auto-reply-managed-staging","entrypoint":"Operations"}],
+  "durable_objects":{"bindings":[{"name":"ALERTS","class_name":"OpsMonitor"}]},
+  "migrations":[{"tag":"ops-v1","new_sqlite_classes":["OpsMonitor"]}],
+  "triggers":{"crons":["*/5 * * * *"]},
+  "vars":{"MONITOR_ENABLED":"false","ROTATION_ENABLED":"false"},
+  "observability":{"enabled":true,"logs":{"enabled":true,"invocation_logs":false,"head_sampling_rate":1},"traces":{"enabled":false}},
+  "limits":{"cpu_ms":1000}
+}
