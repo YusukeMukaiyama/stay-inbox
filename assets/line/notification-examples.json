@@ -1,0 +1,1088 @@
+[
+  {
+    "type": "flex",
+    "altText": "ゲスト向けの返信を確認｜竹｜チェックインは何時からか知りたい",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "ゲスト向けの返信を確認",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "竹",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#9A5A12"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "What time can we check in?",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "日本語訳",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "チェックインは何時からですか？",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "物件情報に基づく参考文・日本語",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "チェックインは午後4時からです。入室コードは到着日にお知らせします。",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "text",
+            "text": "物件情報に基づく参考文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "Check-in is from 4:00 PM. The door code will be sent on the day of your arrival.",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "text",
+            "text": "Airbnbでゲストの言語を確認し、参考文をもとに返信を整えてください。",
+            "wrap": true,
+            "size": "xs",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "確認済みの物件情報に基づく返信案です。",
+            "wrap": true,
+            "size": "xs",
+            "color": "#5E677D"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#9A5A12",
+            "action": {
+              "type": "uri",
+              "label": "返信の言語と文面を確認",
+              "uri": "https://app.example.test/?inbox=66666666-6666-4666-8666-666666666666&openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "返信前に確認が必要です｜梅｜午前中に荷物を置き、そのまま部屋に滞在できるか知りたい。｜荷物を置ける時刻",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "返信前に確認が必要です",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "梅",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#9A5A12"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "返信前に確認すること（2点）",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "1. 荷物を置ける時刻\n2. 清掃中の滞在・退出と鍵の返却",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#FAF0DF"
+          },
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "Can we leave our luggage in the morning and stay in the room?",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "日本語訳",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "午前中に荷物を置き、そのまま部屋に滞在できますか？",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "未確認の内容を含む案です。確認事項に沿って参考文を仕上げてください。",
+            "wrap": true,
+            "size": "xs",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "参考返信文・日本語（確認前）",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "11時30分から荷物を置けます。清掃中は滞在できません。荷物を置いた後は退出し、施錠して鍵を戻してください。",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "text",
+            "text": "参考返信文・英語",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "You may leave your luggage from 11:30. You cannot stay during cleaning. After leaving your luggage, please go out, lock the door and return the key.",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#9A5A12",
+            "action": {
+              "type": "uri",
+              "label": "確認して返信を仕上げる",
+              "uri": "https://app.example.test/?inbox=66666666-6666-4666-8666-666666666666&openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "判定保留｜竹｜荷物の配送を受け取ってもらえるか知りたい",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "判定保留",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "竹",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#9A5A12"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "Can you receive a luggage delivery for us?",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "日本語訳",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "荷物の配送を受け取ってもらえますか？",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "返信案は準備できていません。Airbnbで元の会話を開き、未回答の質問への対応を確認してください。",
+            "wrap": true,
+            "size": "sm",
+            "color": "#5E677D"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#9A5A12",
+            "action": {
+              "type": "uri",
+              "label": "問い合わせを確認",
+              "uri": "https://app.example.test/?inbox=66666666-6666-4666-8666-666666666666&openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "要確認の返信案です｜竹｜Wi-Fiのパスワードを知りたい｜空港までの送迎を頼めるか知りたい：回答・対応可否を確認",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "要確認の返信案です",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "竹",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#9A5A12"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "確認すること",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "・空港までの送迎を頼めるか知りたい：回答・対応可否を確認",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#FAF0DF"
+          },
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "What is the Wi-Fi password? Can you arrange an airport pickup?",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "日本語訳",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "Wi-Fiのパスワードは何ですか？空港への迎えを手配できますか？",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "FAQで分かっていること・日本語",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "Wi-Fi名：Sample-Guest / パスワード：sample-demo",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "text",
+            "text": "FAQで分かっていること",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#9A5A12"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "Wi-Fi: Sample-Guest / Password: sample-demo",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#9A5A12",
+            "action": {
+              "type": "uri",
+              "label": "残りの質問を確認",
+              "uri": "https://app.example.test/?inbox=66666666-6666-4666-8666-666666666666&openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "確認が必要です｜竹｜予備のゴミ袋がどこにあるか知りたい",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "確認が必要です",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "竹",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#9A5A12"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#9A5A12"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "Where are the spare rubbish bags?",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "日本語訳",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "予備のゴミ袋はどこにありますか？",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "この質問に答える確認済みFAQがありません。回答・対応可否を判断してください。",
+            "wrap": true,
+            "size": "sm",
+            "color": "#5E677D"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#9A5A12",
+            "action": {
+              "type": "uri",
+              "label": "問い合わせを確認",
+              "uri": "https://app.example.test/?inbox=66666666-6666-4666-8666-666666666666&openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "至急確認してください｜竹｜チェックインについての問い合わせ",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "至急確認してください",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "竹",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#B4372A"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#B4372A"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "Airbnbで元の会話を今すぐ開き、状況を確認してください。",
+            "wrap": true,
+            "size": "sm",
+            "weight": "bold",
+            "color": "#B4372A"
+          },
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "鍵が開かず入室できません。",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#B4372A",
+            "action": {
+              "type": "uri",
+              "label": "すぐに内容を確認",
+              "uri": "https://app.example.test/?inbox=66666666-6666-4666-8666-666666666666&openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "FAQに基づく返信案｜竹",
+    "contents": {
+      "type": "bubble",
+      "size": "mega",
+      "header": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "contents": [
+              {
+                "type": "text",
+                "text": "FAQに基づく返信案",
+                "wrap": true,
+                "size": "md",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "flex": 2
+              },
+              {
+                "type": "text",
+                "text": "竹",
+                "wrap": true,
+                "size": "xl",
+                "weight": "bold",
+                "color": "#FFFFFF",
+                "align": "end",
+                "flex": 1
+              }
+            ],
+            "spacing": "md",
+            "backgroundColor": "#233A6B"
+          },
+          {
+            "type": "text",
+            "text": "10/15 01:06 受信",
+            "wrap": true,
+            "size": "xs",
+            "color": "#FFFFFF"
+          }
+        ],
+        "spacing": "xs",
+        "paddingAll": "16px",
+        "backgroundColor": "#233A6B"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "ゲストの原文",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#5E677D"
+          },
+          {
+            "type": "text",
+            "text": "チェックインは何時からですか？",
+            "wrap": true,
+            "size": "sm",
+            "color": "#1B2235"
+          },
+          {
+            "type": "text",
+            "text": "返信案",
+            "wrap": true,
+            "size": "xs",
+            "weight": "bold",
+            "color": "#233A6B"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "チェックインは午後4時からです。入室コードは到着日にお知らせします。",
+                "wrap": true,
+                "size": "sm",
+                "color": "#1B2235"
+              }
+            ],
+            "paddingAll": "12px",
+            "cornerRadius": "8px",
+            "backgroundColor": "#F5F0E6"
+          },
+          {
+            "type": "text",
+            "text": "確認済みの物件情報に基づく返信案です。",
+            "wrap": true,
+            "size": "xs",
+            "color": "#5E677D"
+          },
+          {
+            "type": "separator",
+            "margin": "md",
+            "color": "#E5DED0"
+          },
+          {
+            "type": "text",
+            "text": "ゲストへのメールは送信していません。返信はAirbnbで行ってください。",
+            "wrap": true,
+            "size": "xxs",
+            "color": "#5E677D"
+          }
+        ],
+        "spacing": "md",
+        "paddingAll": "16px"
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "style": "primary",
+            "height": "sm",
+            "color": "#233A6B",
+            "action": {
+              "type": "clipboard",
+              "label": "返信案をコピー",
+              "clipboardText": "チェックインは午後4時からです。入室コードは到着日にお知らせします。"
+            }
+          },
+          {
+            "type": "button",
+            "style": "link",
+            "height": "sm",
+            "action": {
+              "type": "uri",
+              "label": "Airbnbで会話を開く",
+              "uri": "https://www.airbnb.jp/hosting/thread/1234567890?openExternalBrowser=1"
+            }
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "12px"
+      }
+    }
+  }
+]
