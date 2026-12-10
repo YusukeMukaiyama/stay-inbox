@@ -5,6 +5,7 @@ import worker from '../src/managed/index'
 import { MailboxCoordinator } from '../src/managed/mailbox'
 import { hash, open, seal, inboxAad } from '../src/managed/crypto'
 import { ids, seed, seedInbox, betaEnv } from './fixtures'
+import { openPendingOAuth } from '../src/managed/auth'
 import { saveUatSheetGrant, stopUatSheet, syncUatSheet, uatSheetStatus } from '../src/managed/uat-sheets'
 import type { Auth, ManagedEnv } from '../src/managed/types'
 
@@ -89,11 +90,8 @@ it('offers a separate per-file write consent only to the UAT operator owner, wit
   expect(r.status).toBe(200)
   const u = new URL(((await r.json()) as { authorizationUrl: string }).authorizationUrl)
   expect(u.searchParams.get('scope')).toBe('openid email https://www.googleapis.com/auth/drive.file')
-  expect(await env.DB.prepare('SELECT kind,purpose,uat_sheet FROM oauth_states').first()).toEqual({
-    kind: 'gmail',
-    purpose: 'sheets',
-    uat_sheet: 1,
-  })
+  const browser = r.headers.get('set-cookie')!.match(/__Host-managed_oauth=([^;]+)/)![1]
+  expect(await openPendingOAuth(runtime, browser)).toMatchObject({ kind: 'gmail', purpose: 'sheets', uat_sheet: 1 })
   expect(
     (await request('/api/uat-sheet/connect', 'POST', {}, { ...runtime, OPERATOR_USER_HASHES: undefined })).status,
   ).toBe(403)

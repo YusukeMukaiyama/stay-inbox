@@ -20,7 +20,7 @@ const Event = z.object({
 // message text, pairing token or recipient. Pairing makes no outgoing LINE call.
 export async function lineLinkWebhook(request: Request, env: ManagedEnv, tenantId?: string): Promise<Response> {
   // Admission comes before any storage read or decryption for an unauthenticated request.
-  await admitIngress(request, env, 'push')
+  await admitIngress(request, env, 'line')
   let destination: string | undefined
   if (tenantId) {
     const account = await tenantLineAccount(env, tenantId)

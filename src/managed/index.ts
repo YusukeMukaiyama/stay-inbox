@@ -62,7 +62,7 @@ function authErrorPage(code: string, status: number): Response {
   })
 }
 export async function gmailWebhook(request: Request, env: ManagedEnv): Promise<Response> {
-  await admitIngress(request, env, 'push')
+  await admitIngress(request, env, 'gmail')
   if (!env.PUBSUB_AUDIENCE || !env.PUBSUB_SERVICE_ACCOUNT || !env.PUBSUB_SUBSCRIPTION)
     fail('pubsub_not_configured', 503)
   const token = bearerToken(request)
@@ -166,6 +166,11 @@ async function runMaintenance(env: ManagedEnv): Promise<void> {
       db(env)
         .prepare(
           'DELETE FROM oauth_states WHERE state_hash IN (SELECT state_hash FROM oauth_states WHERE expires_at<? ORDER BY expires_at LIMIT 1000)',
+        )
+        .bind(now),
+      db(env)
+        .prepare(
+          'DELETE FROM oauth_redeemed_states WHERE state_hash IN (SELECT state_hash FROM oauth_redeemed_states WHERE expires_at<? ORDER BY expires_at LIMIT 1000)',
         )
         .bind(now),
       db(env)

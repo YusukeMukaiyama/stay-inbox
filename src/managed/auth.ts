@@ -1,7 +1,7 @@
 import { createRemoteJWKSet, jwtVerify } from 'jose'
 import { z } from 'zod'
 import { readJsonLimited } from '../http'
-import { randomToken, hash, open, seal } from './crypto'
+import { base64url, randomToken, hash, open, seal, unbase64 } from './crypto'
 import { auditStatement, db, quota, requireRole } from './db'
 import { admitIngress } from './ingress'
 import { claimCustomerInvitations } from './assisted-setup'
@@ -19,6 +19,7 @@ const SESSION = '__Host-managed_session'
 const SESSION_SECONDS = 30 * 86400
 const SESSION_TOKEN = /^[A-Za-z0-9_-]{43}$/
 const BROWSER = '__Host-managed_oauth'
+const OAUTH_SECONDS = 600
 export const GMAIL_SCOPES = [
   'https://www.googleapis.com/auth/gmail.readonly',
   'https://www.googleapis.com/auth/gmail.send',
@@ -34,18 +35,38 @@ export const Tokens = z.object({
   id_token: z.string().optional(),
   scope: z.string().optional(),
 })
-interface OAuthState {
-  state_hash: string
-  browser_hash: string
-  kind: 'login' | 'gmail'
-  tenant_id: string | null
-  user_id: string | null
-  session_hash: string | null
-  purpose: 'sheets' | null
-  uat_sheet: number
-  nonce: string
-  verifier_cipher: string
-  expires_at: number
+// A started sign-in or grant lives only in the browser that started it, sealed with the server
+// keyring. Starting one writes nothing to shared storage, so no number of unauthenticated
+// starts can fill a common table and block another person's sign-in.
+const PendingOAuth = z
+  .object({
+    state_hash: z.string().length(43),
+    kind: z.enum(['login', 'gmail']),
+    tenant_id: z.string().max(64).nullable(),
+    user_id: z.string().max(64).nullable(),
+    session_hash: z.string().length(43).nullable(),
+    purpose: z.literal('sheets').nullable(),
+    uat_sheet: z.union([z.literal(0), z.literal(1)]),
+    nonce: z.string().length(43),
+    verifier: z.string().length(43),
+    expires_at: z.number().int(),
+  })
+  .strict()
+type PendingOAuth = z.infer<typeof PendingOAuth>
+const PENDING_OAUTH_AAD = 'oauth-pending-v1'
+const PENDING_OAUTH_MAX = 2048
+async function sealPendingOAuth(env: ManagedEnv, pending: PendingOAuth): Promise<string> {
+  return base64url(new TextEncoder().encode(await seal(env, PENDING_OAUTH_AAD, pending)))
+}
+// Null for anything this server did not seal, or that has expired.
+export async function openPendingOAuth(env: ManagedEnv, value: string | null): Promise<PendingOAuth | null> {
+  if (!value || value.length > PENDING_OAUTH_MAX || !/^[A-Za-z0-9_-]+$/.test(value)) return null
+  try {
+    const pending = PendingOAuth.parse(await open(env, PENDING_OAUTH_AAD, new TextDecoder().decode(unbase64(value))))
+    return pending.expires_at > Date.now() ? pending : null
+  } catch {
+    return null
+  }
 }
 export function cookie(request: Request, name: string): string | null {
   return (
@@ -132,39 +153,21 @@ export async function beginOAuth(
     if (kind === 'uat-sheet') await requireUatSheetAccess(env, auth)
   }
   await admitIngress(request, env, 'oauth')
-  const now = Date.now()
-  await db(env)
-    .prepare(
-      'DELETE FROM oauth_states WHERE state_hash IN (SELECT state_hash FROM oauth_states WHERE expires_at<? ORDER BY expires_at LIMIT 100)',
-    )
-    .bind(now)
-    .run()
   const state = randomToken(),
-    browser = randomToken(),
     nonce = randomToken(),
-    verifier = randomToken(),
-    stateHash = await hash(state)
-  const inserted = await db(env)
-    .prepare(
-      `INSERT INTO oauth_states(state_hash,browser_hash,kind,tenant_id,user_id,session_hash,nonce,verifier_cipher,expires_at,purpose,uat_sheet)
-    SELECT ?,?,?,?,?,?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM (SELECT 1 FROM oauth_states WHERE expires_at>? LIMIT 2000))<2000`,
-    )
-    .bind(
-      stateHash,
-      await hash(browser),
-      kind === 'sheets' || kind === 'uat-sheet' ? 'gmail' : kind,
-      auth?.tenantId ?? null,
-      auth?.userId ?? null,
-      auth?.sessionHash ?? null,
-      nonce,
-      await seal(env, `oauth:${stateHash}`, verifier),
-      now + 600000,
-      kind === 'sheets' || kind === 'uat-sheet' ? 'sheets' : null,
-      kind === 'uat-sheet' ? 1 : 0,
-      now,
-    )
-    .run()
-  if (inserted.meta.changes !== 1) fail('oauth_capacity_exceeded', 429)
+    verifier = randomToken()
+  const browser = await sealPendingOAuth(env, {
+    state_hash: await hash(state),
+    kind: kind === 'sheets' || kind === 'uat-sheet' ? 'gmail' : kind,
+    tenant_id: auth?.tenantId ?? null,
+    user_id: auth?.userId ?? null,
+    session_hash: auth?.sessionHash ?? null,
+    purpose: kind === 'sheets' || kind === 'uat-sheet' ? 'sheets' : null,
+    uat_sheet: kind === 'uat-sheet' ? 1 : 0,
+    nonce,
+    verifier,
+    expires_at: Date.now() + OAUTH_SECONDS * 1000,
+  })
   const url = new URL('https://accounts.google.com/o/oauth2/v2/auth')
   const scopes = [
     'openid',
@@ -198,7 +201,11 @@ export async function beginOAuth(
   for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value)
   return new Response(null, {
     status: 303,
-    headers: { location: url.toString(), 'set-cookie': setCookie(BROWSER, browser, 600), 'cache-control': 'no-store' },
+    headers: {
+      location: url.toString(),
+      'set-cookie': setCookie(BROWSER, browser, OAUTH_SECONDS),
+      'cache-control': 'no-store',
+    },
   })
 }
 export async function verifyGoogleIdentity(idToken: string, clientId: string, nonce: string) {
@@ -220,11 +227,8 @@ export async function callback(request: Request, env: ManagedEnv): Promise<Respo
   if (!state || state.length > 100 || !browser || !code || code.length > 4096 || url.searchParams.has('error'))
     fail('oauth_callback_rejected', 400)
   const stateHash = await hash(state)
-  const row = await db(env)
-    .prepare('DELETE FROM oauth_states WHERE state_hash=? AND browser_hash=? AND expires_at>? RETURNING *')
-    .bind(stateHash, await hash(browser), Date.now())
-    .first<OAuthState>()
-  if (!row) fail('oauth_state_rejected', 401)
+  const row = await openPendingOAuth(env, browser)
+  if (!row || row.state_hash !== stateHash) fail('oauth_state_rejected', 401)
   let auth: Auth | undefined
   if (row.kind === 'gmail') {
     auth = await authenticate(request, env)
@@ -232,7 +236,6 @@ export async function callback(request: Request, env: ManagedEnv): Promise<Respo
     if (row.session_hash !== auth.sessionHash || row.user_id !== auth.userId || row.tenant_id !== auth.tenantId)
       fail('oauth_session_mismatch', 403)
   }
-  const verifier = z.string().parse(await open(env, `oauth:${stateHash}`, row.verifier_cipher))
   const response = await fetch('https://oauth2.googleapis.com/token', {
     method: 'POST',
     redirect: 'manual',
@@ -242,12 +245,19 @@ export async function callback(request: Request, env: ManagedEnv): Promise<Respo
       client_id: env.GOOGLE_CLIENT_ID,
       client_secret: env.GOOGLE_CLIENT_SECRET ?? '',
       code,
-      code_verifier: verifier,
+      code_verifier: row.verifier,
       grant_type: 'authorization_code',
       redirect_uri: `${env.APP_ORIGIN}/auth/callback`,
     }),
   })
   if (!response.ok) fail('oauth_exchange_failed', 503)
+  // Each state is redeemed once. Only a code Google accepted reaches this write, so an
+  // unauthenticated caller cannot add rows without completing a real Google sign-in.
+  const redeemed = await db(env)
+    .prepare('INSERT INTO oauth_redeemed_states(state_hash,expires_at) VALUES(?,?) ON CONFLICT DO NOTHING')
+    .bind(stateHash, row.expires_at)
+    .run()
+  if (redeemed.meta.changes !== 1) fail('oauth_state_rejected', 401)
   const tokens = Tokens.parse(await readJsonLimited(response, 24000))
   if (!tokens.id_token) fail('oidc_token_missing', 401)
   const identity = await verifyGoogleIdentity(tokens.id_token, env.GOOGLE_CLIENT_ID, row.nonce)

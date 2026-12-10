@@ -62,7 +62,6 @@ export const ERROR_MESSAGES: Record<string, string> = {
   oauth_state_rejected: 'ログインの有効期限が切れたか、別のタブで操作されました。もう一度ログインしてください。',
   oauth_session_mismatch: 'ログイン状態が変わったため中止しました。画面を再読み込みして、もう一度操作してください。',
   oauth_exchange_failed: 'Googleとの通信に失敗しました。少し時間をおいて、もう一度お試しください。',
-  oauth_capacity_exceeded: 'ただいまログインが混み合っています。少し時間をおいて、もう一度お試しください。',
   oidc_identity_rejected:
     'Googleアカウントを確認できませんでした。メールアドレスが確認済みのGoogleアカウントで、もう一度ログインしてください。',
   oidc_token_missing: 'Googleでの認証が完了しませんでした。もう一度ログインしてください。',

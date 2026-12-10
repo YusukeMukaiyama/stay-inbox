@@ -472,20 +472,52 @@ describe('anonymous ingress admission', () => {
     await worker.fetch(new Request(cfg.APP_ORIGIN + '/auth/login'), local)
     expect(limit.mock.calls[1]).toEqual(limit.mock.calls[2])
   })
-  it('enforces the OAuth state capacity atomically across concurrent starts', async () => {
+  it('keys IPv6 by /64 so one prefix flooding sign-in cannot stop another person starting it', async () => {
+    const real = { ...cfg, AUTH_INGRESS: env.AUTH_INGRESS, INGRESS_GLOBAL: env.INGRESS_GLOBAL },
+      site = Math.floor(Math.random() * 0xffff),
+      subnet = Math.floor(Math.random() * 0xfffe),
+      prefix = `2001:db8:${site.toString(16)}:${subnet.toString(16)}`,
+      login = (ip: string) =>
+        worker.fetch(new Request(cfg.APP_ORIGIN + '/auth/login', { headers: { 'cf-connecting-ip': ip } }), real)
+    // A full table from the former shared-state design no longer matters either.
     await env.DB.prepare(
-      `WITH RECURSIVE n(x) AS (SELECT 0 UNION ALL SELECT x+1 FROM n WHERE x<1989)
+      `WITH RECURSIVE n(x) AS (SELECT 0 UNION ALL SELECT x+1 FROM n WHERE x<1999)
       INSERT INTO oauth_states(state_hash,browser_hash,kind,nonce,verifier_cipher,expires_at)
       SELECT 'seed-'||x,'browser','login','nonce','synthetic',? FROM n`,
     )
       .bind(Date.now() + 600000)
       .run()
-    const responses = await Promise.all(
-      Array.from({ length: 15 }, () => worker.fetch(new Request(cfg.APP_ORIGIN + '/auth/login'), cfg)),
-    )
-    expect(responses.filter(r => r.status === 303)).toHaveLength(10)
-    expect(responses.filter(r => r.status === 429)).toHaveLength(5)
+    const flood: number[] = []
+    for (let i = 0; i < 40; i++) flood.push((await login(`${prefix}:${i.toString(16)}:1:2:3`)).status)
+    expect(flood.filter(s => s === 303).length).toBeLessThanOrEqual(20)
+    expect(flood.slice(-5)).toEqual([429, 429, 429, 429, 429])
+    // Another /64 under the same /48, and an IPv4 client, still start sign-in.
+    expect((await login(`2001:db8:${site.toString(16)}:${(subnet + 1).toString(16)}::1`)).status).toBe(303)
+    expect((await login(`198.51.100.${Math.floor(Math.random() * 250)}`)).status).toBe(303)
     expect(await env.DB.prepare('SELECT COUNT(*) AS n FROM oauth_states').first()).toEqual({ n: 2000 })
+  })
+  it('gives sign-in, Gmail push and LINE webhooks separate aggregate buckets', async () => {
+    const keys: string[] = []
+    const local = {
+      ...cfg,
+      INGRESS_GLOBAL: {
+        limit: async ({ key }: { key: string }) => {
+          keys.push(key)
+          return { success: key !== 'gmail' }
+        },
+      },
+    }
+    expect(
+      (await worker.fetch(new Request(cfg.APP_ORIGIN + '/webhooks/gmail', { method: 'POST' }), local)).status,
+    ).toBe(429)
+    // The LINE webhook passes its own aggregate admission and only then looks for the organization.
+    const line = await worker.fetch(
+      new Request(cfg.APP_ORIGIN + '/webhooks/line/' + crypto.randomUUID(), { method: 'POST' }),
+      local,
+    )
+    expect(line.status).toBe(503)
+    expect((await worker.fetch(new Request(cfg.APP_ORIGIN + '/auth/login'), local)).status).toBe(303)
+    expect(keys).toEqual(['gmail', 'line', 'oauth'])
   })
   it('exercises the actual local Cloudflare rate binding', async () => {
     const key = 'nfr-' + crypto.randomUUID(),

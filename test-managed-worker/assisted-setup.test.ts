@@ -2,6 +2,7 @@ import { env } from 'cloudflare:workers'
 import { reset } from 'cloudflare:test'
 import { beforeEach, afterEach, it, expect, vi } from 'vitest'
 import { cfg, seed, ids, req } from './fixtures'
+import { openPendingOAuth } from '../src/managed/auth'
 import worker from '../src/managed/index'
 import { hash, seal } from '../src/managed/crypto'
 import { claimCustomerInvitations, requireSetupConfirmation } from '../src/managed/assisted-setup'
@@ -234,10 +235,8 @@ it('stores Sheets OAuth separately and requests no Gmail permissions', async () 
   const { authorizationUrl } = (await r.json()) as { authorizationUrl: string }
   const url = new URL(authorizationUrl)
   expect(url.searchParams.get('scope')).toBe('openid email https://www.googleapis.com/auth/spreadsheets.readonly')
-  expect(await env.DB.prepare('SELECT purpose,user_id FROM oauth_states').first()).toEqual({
-    purpose: 'sheets',
-    user_id: ids.user,
-  })
+  const browser = r.headers.get('set-cookie')!.match(/__Host-managed_oauth=([^;]+)/)![1]
+  expect(await openPendingOAuth(cfg, browser)).toMatchObject({ purpose: 'sheets', user_id: ids.user })
 })
 it('an unchanged Sheet refresh preserves approved configuration revisions', async () => {
   await saveSheetsGrant(cfg, await seedAuth(), 'synthetic-refresh')

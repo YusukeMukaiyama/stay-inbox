@@ -5,7 +5,7 @@ import { generateKeyPair, exportJWK, SignJWT, type CryptoKey } from 'jose'
 import { cfg, ids, seed } from './fixtures'
 import worker from '../src/managed/index'
 import { base64url, hash } from '../src/managed/crypto'
-import { GMAIL_SCOPES } from '../src/managed/auth'
+import { GMAIL_SCOPES, openPendingOAuth } from '../src/managed/auth'
 import type { ManagedEnv } from '../src/managed/types'
 
 let privateKey: CryptoKey, publicJwk: Record<string, unknown>
@@ -59,14 +59,11 @@ async function start(kind: 'login' | 'gmail' = 'gmail', runtime = cfg) {
   const url = new URL(location),
     state = url.searchParams.get('state')!,
     browser = response.headers.get('set-cookie')!.match(/__Host-managed_oauth=([^;]+)/)![1]
-  const saved = await env.DB.prepare('SELECT * FROM oauth_states WHERE state_hash=?')
-    .bind(await hash(state))
-    .first<{ nonce: string }>()
   return {
     url,
     state,
     browser,
-    nonce: saved!.nonce,
+    nonce: url.searchParams.get('nonce')!,
     request: () =>
       new Request(cfg.APP_ORIGIN + '/auth/callback?code=synthetic-code&state=' + state, {
         headers: {
@@ -178,9 +175,7 @@ describe('OAuth code flow and current authorization', () => {
       u = new URL(authorizationUrl),
       state = u.searchParams.get('state')!,
       browser = response.headers.get('set-cookie')!.match(/__Host-managed_oauth=([^;]+)/)![1]
-    const { nonce } = (await env.DB.prepare('SELECT nonce FROM oauth_states WHERE state_hash=?')
-      .bind(await hash(state))
-      .first<{ nonce: string }>()) ?? { nonce: '' }
+    const nonce = u.searchParams.get('nonce')!
     const before = await env.DB.prepare('SELECT token_cipher FROM connections WHERE id=?').bind(ids.connection).first()
     await oidcProvider(
       nonce,
@@ -254,8 +249,38 @@ describe('OAuth code flow and current authorization', () => {
     expect(params.get('code_challenge_method')).toBe('S256')
     expect(params.get('access_type')).toBe('offline')
     expect(params.get('scope')!.split(' ')).toEqual(['openid', 'email', ...GMAIL_SCOPES])
-    expect(s.nonce).toBe(params.get('nonce'))
     expect(params.get('scope')).not.toMatch(/gmail\.(compose|modify)/)
+    // The pending state lives only in the sealed browser cookie; nothing shared is written.
+    const pending = await openPendingOAuth(cfg, s.browser)
+    expect(pending).toMatchObject({
+      state_hash: await hash(s.state),
+      kind: 'gmail',
+      tenant_id: ids.tenant,
+      user_id: ids.user,
+      nonce: s.nonce,
+    })
+    expect(params.get('code_challenge')).toBe(await hash(pending!.verifier))
+    expect(s.browser).not.toContain(s.nonce)
+    expect(await env.DB.prepare('SELECT COUNT(*) AS n FROM oauth_states').first()).toEqual({ n: 0 })
+  })
+  it('rejects a sealed cookie from another start, or one that has expired, before any token exchange', async () => {
+    const first = await start('login'),
+      second = await start('login'),
+      f = vi.fn<typeof fetch>(async () => {
+        throw new Error('must_not_exchange')
+      })
+    vi.stubGlobal('fetch', f)
+    const swapped = new Request(cfg.APP_ORIGIN + '/auth/callback?code=synthetic-code&state=' + first.state, {
+      headers: { cookie: '__Host-managed_oauth=' + second.browser },
+    })
+    expect((await worker.fetch(swapped, cfg)).status).toBe(401)
+    vi.useFakeTimers({ now: Date.now() + 601000, toFake: ['Date'] })
+    try {
+      expect((await worker.fetch(first.request(), cfg)).status).toBe(401)
+    } finally {
+      vi.useRealTimers()
+    }
+    expect(f).not.toHaveBeenCalled()
   })
   it('rejects wrong browser before exchanging any token', async () => {
     const s = await start(),
