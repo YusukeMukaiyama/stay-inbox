@@ -69,10 +69,12 @@ flowchart LR
 
 **入口の守り**
 
-- Googleログインは、PKCE・state・nonceを検証します。利用者は招待制の許可リストで絞ります。
+- Googleログインは、PKCE・state・nonceを検証します。ログイン開始時のこれらの値はDBに書かず、暗号化したCookieに入れます。未認証の要求で記録を埋めて、ほかの人のログインを止められないようにするためです。
+- 利用者は招待制の許可リストで絞ります。組織のメンバーは、本人がGoogleでログインして招待を受けたときだけ加わります。
 - 画面からのAPIは、セッションCookieと、変更系ではOriginとCSRFトークンを照合します。
 - Gmail（Pub/Sub）のWebhookはGoogleのOIDCトークンの署名・発行者・宛先・サービスアカウントを、LINEのWebhookは署名（HMAC-SHA256）を検証します。
-- ログインとWebhookには、IPごとと全体のレート制限をかけています。
+- ログインとWebhookには、送信元ごと（IPv6は/64単位）と全体のレート制限をかけています。全体の枠は、ログイン・Gmail・LINEで分けています。Webhookは、DBや外部への通信より先に受付の検査をします。
+- 1つの会話についてAIで判定するのは、1日10通までです。超えた分はAIを通さず「確認が必要」として残します。1人のゲストが、組織全体の判定回数やLINEの通数を使い切れないようにするためです。
 
 ## 技術スタック
 
@@ -82,7 +84,7 @@ flowchart LR
 - Vitest（`@cloudflare/vitest-plugin` でworkerd上のD1・Durable Objectsを含めて実行）、Playwright、GitHub Actions
 - 開発はClaude CodeとCodexを使ったAI駆動で進めました。
 
-コードの規模は、`src` が約33,500行（自動生成を除く）、テストが約38,300行です。D1のマイグレーションは28本です。
+コードの規模は、`src` が約33,700行（自動生成を除く）、テストが約38,600行です。D1のマイグレーションは29本です。
 
 ## テストとCI
 
@@ -90,8 +92,8 @@ flowchart LR
 
 | 種類 | コマンド | 件数 |
 |---|---|---|
-| 単体テスト | `npm run test:managed` | 1,488 |
-| Worker上の統合テスト（workerd・D1・Durable Objects） | `npm run test:managed:worker` | 990 |
+| 単体テスト | `npm run test:managed` | 1,493 |
+| Worker上の統合テスト（workerd・D1・Durable Objects） | `npm run test:managed:worker` | 996 |
 | ブラウザテスト（Playwright） | `npm run test:managed:browser` | 165 |
 
 - テストはすべて合成データと模擬のfetchで動き、外部API・実メール・実トークンを使いません。外部へ出ようとする通信は失敗させます。
