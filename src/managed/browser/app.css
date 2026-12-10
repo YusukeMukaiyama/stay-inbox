@@ -1,0 +1,198 @@
+[hidden]{display:none!important}
+/* Concept 「静かな帳場」: calm indigo and warm paper; color beyond them marks only review and urgent.
+   The palette mirrors PALETTE in src/managed/design-tokens.ts, which a test keeps equal. */
+:root{
+  color-scheme:light;
+  --ink:#1b2235;--muted:#5e677d;--line:#e5ded0;--line-strong:#cec5b3;
+  --paper:#f6f3ed;--kinari:#f5f0e6;--card:#ffffff;
+  --brand:#233a6b;--brand-hover:#1a2d55;--brand-soft:#e9edf5;
+  --brass:#a97c40;--focus:#3d5a9e;
+  --ok:#2f6b55;--ok-soft:#e4f0ea;
+  --review:#9a5a12;--review-soft:#faf0df;
+  --urgent:#b4372a;--urgent-soft:#fae6e2;
+  --night:#161e34;--mist:#9ea8bf;
+  --radius:14px;
+  --tap:44px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.65 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+a{color:var(--brand)}
+
+/* Buttons: one primary action per area; every target is at least 44px tall. */
+button,a.button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:var(--tap);max-width:100%;padding:10px 18px;border:1px solid transparent;border-radius:10px;background:var(--brand);color:#fff;font-weight:600;line-height:1.35;text-align:center;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button:hover,a.button:hover{background:var(--brand-hover)}
+button.secondary,a.button.secondary{background:var(--brand-soft);color:var(--brand)}
+button.secondary:hover,a.button.secondary:hover{background:#dde3ef}
+button.quiet{background:transparent;color:var(--brand);border-color:var(--line-strong)}
+button.quiet:hover{background:var(--brand-soft)}
+button.danger{background:var(--urgent-soft);color:var(--urgent)}
+button:disabled{opacity:.45;cursor:default}
+button:disabled:hover{background:var(--brand)}
+button.secondary:disabled:hover{background:var(--brand-soft)}
+button.quiet:disabled:hover{background:transparent}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.actions.stack{flex-direction:column;align-items:stretch}
+.actions.stack>*{width:100%}
+
+/* Forms */
+label{display:block;margin:14px 0 6px;font-weight:600;font-size:15px}
+label.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;cursor:pointer}
+input,select,textarea{width:100%;min-height:var(--tap);border:1px solid var(--line-strong);border-radius:9px;padding:10px 12px;background:#fff}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--brand)}
+textarea{min-height:140px;resize:vertical;line-height:1.6}
+textarea.compact{min-height:96px}
+
+/* Shell */
+/* The top bar takes the night ground of the LINE menu, with a small brass mark before the name. */
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 20px;background:var(--night);color:var(--kinari)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:.2px;color:var(--kinari);text-decoration:none;white-space:nowrap}
+.brand::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--brass);transform:rotate(45deg)}
+.tagline{color:var(--mist);font-size:13px}
+.menu-toggle{margin-left:auto;background:#ffffff14;color:var(--kinari);border-color:#ffffff2e;min-height:40px;padding:8px 14px}
+.menu-toggle:hover{background:#ffffff26}
+.shell{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:240px minmax(0,1fr);min-height:80vh}
+.shell>aside[hidden]+.main{grid-column:1/-1}
+aside{padding:22px 16px;border-right:1px solid var(--line)}
+nav{display:flex;flex-direction:column;gap:2px}
+nav button{justify-content:flex-start;width:100%;background:transparent;color:var(--ink);font-weight:500;text-align:left;padding:10px 12px}
+nav button:hover{background:var(--brand-soft)}
+nav button.active{background:var(--brand-soft);color:var(--brand);font-weight:700}
+nav .nav-group{margin:14px 12px 4px;font-size:12px;font-weight:700;color:var(--muted)}
+.sidebar-foot{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.sidebar-foot select{min-height:40px}
+.main{padding:28px 32px 48px;min-width:0;overflow-wrap:anywhere}
+#notice{position:sticky;top:64px;z-index:4;margin:0 0 14px;padding:12px 16px;border-radius:10px;background:var(--review-soft);border:1px solid #ecd5ae;font-weight:600}
+#notice:empty{display:none}
+footer{padding:22px 20px 32px;color:var(--muted);font-size:12px;text-align:center}
+
+/* Typography */
+h1{font-size:24px;line-height:1.35;letter-spacing:-.2px;margin:0 0 6px;font-feature-settings:"palt"}
+h2{font-size:18px;line-height:1.4;margin:0 0 10px;font-feature-settings:"palt"}
+h3{font-size:15px;margin:16px 0 6px}
+h4{font-size:14px;margin:12px 0 4px}
+p{margin:6px 0 14px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}
+.page-head p{margin:0}
+.page-head>button{flex:0 0 auto;white-space:nowrap;min-height:40px;padding:8px 14px}
+code{font-size:12px;overflow-wrap:anywhere}
+
+/* Surfaces */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:14px 0}
+.card.urgent{border-color:#ebc3bc;border-left:5px solid var(--urgent)}
+.card>h2:first-child,.card>h3:first-child{margin-top:0}
+.panel{border-radius:10px;padding:12px 14px;margin:10px 0;background:var(--paper)}
+.panel.warn{background:var(--review-soft);color:#5c3a0e}
+.panel.danger{background:var(--urgent-soft);color:#7a2a20;font-weight:600}
+.panel.ok{background:var(--ok-soft)}
+.panel p:last-child,.panel ul:last-child{margin-bottom:0}
+/* A reply draft sits on kinari, as in the LINE card. */
+.preview{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--kinari);border-radius:9px;padding:14px;max-height:360px;overflow:auto;margin:6px 0 10px}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:600;min-height:var(--tap);display:flex;align-items:center;gap:10px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 4px 0 auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-2px)}
+details[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.focus{border-left:4px solid var(--brand);background:var(--paper);border-radius:8px;padding:10px 14px;margin:0 0 14px}
+.focus-topic{font-weight:600;margin:0 0 6px}
+.focus h3{font-size:14px;margin:8px 0 4px}
+.focus ul,.card ul{margin:4px 0 10px;padding-left:22px}
+.quota-warning{border-left:5px solid var(--urgent);background:var(--review-soft);padding:12px 16px;border-radius:8px;margin:14px 0}
+.quota-warning p:last-child{margin-bottom:0}
+.empty{padding:36px 0;color:var(--muted)}
+
+/* Status pills */
+.badge{display:inline-flex;align-items:center;min-height:24px;padding:2px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:12px;font-weight:700;margin-right:8px;white-space:nowrap}
+.badge.warn{background:var(--review-soft);color:var(--review)}
+.badge.danger{background:var(--urgent-soft);color:var(--urgent)}
+.badge.done{background:#eeebe4;color:var(--muted)}
+
+/* Status banner and summary */
+.banner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-radius:12px;padding:12px 16px;margin:12px 0;background:var(--brand-soft);color:var(--brand);font-weight:600}
+.banner.warn{background:var(--review-soft);color:var(--review)}
+.banner.danger{background:var(--urgent-soft);color:var(--urgent)}
+.banner button{min-height:36px;padding:6px 12px;font-size:14px}
+.status-list,.card .status-list{list-style:none;margin:6px 0 0;padding:0}
+.status-list li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.status-list li:last-child{border-bottom:0}
+.status-list .label{color:var(--muted)}
+.status-list .value{font-weight:700;text-align:right}
+.status-list li>button{flex:0 0 auto;white-space:nowrap;align-self:center}
+.status-list .value.ok{color:var(--ok)}
+.status-list .value.warn{color:var(--review)}
+.status-list .value.danger{color:var(--urgent)}
+
+/* Inbox list */
+.filters{display:flex;gap:8px;overflow-x:auto;margin:6px 0 10px;padding-bottom:2px}
+.filters button{flex:0 0 auto;min-height:38px;padding:6px 14px;border-radius:999px;background:var(--card);color:var(--ink);border-color:var(--line-strong);font-weight:600}
+.filters button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.inquiry-list{display:flex;flex-direction:column;gap:10px;margin:10px 0}
+.inquiry-row{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-weight:400}
+.inquiry-row:hover{background:#fdfcf9;border-color:var(--line-strong)}
+.inquiry-row.urgent{border-left:5px solid var(--urgent)}
+.inquiry-row .row-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.inquiry-row .row-title{display:block;margin:6px 0 2px;font-size:16px;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+.inquiry-row .row-meta{display:block;font-size:13px;color:var(--muted)}
+
+/* Inquiry detail */
+button.back{min-height:40px;padding:6px 12px;background:transparent;color:var(--brand);border-color:transparent;font-weight:600;margin:-6px 0 6px -12px}
+button.back:hover{background:var(--brand-soft)}
+.detail-head h1{margin:6px 0 2px;font-size:22px}
+.reply-steps{margin:8px 0 0;padding-left:22px;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid>*{min-width:0}
+
+/* Tables and misc */
+table{display:block;max-width:100%;overflow-x:auto;width:100%;border-collapse:collapse;font-size:13px}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* Sign-in */
+.login,.auth-state{width:100%;max-width:520px;margin:clamp(24px,7vw,72px) auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.login h1,.auth-state h1{font-size:26px}
+.startup-help{width:100%;max-width:520px;margin:0 auto 24px}
+.login .button{width:100%;margin:10px 0 6px;font-size:17px}
+.login ul{padding-left:20px;color:var(--muted);font-size:14px}
+
+@media (max-width:899px){
+  .topbar{padding:8px 16px}
+  .tagline{display:none}
+  .shell{display:block}
+  aside{position:fixed;inset:56px 0 auto 0;z-index:6;max-height:calc(100vh - 56px);overflow:auto;background:var(--card);border-right:0;border-bottom:1px solid var(--line);box-shadow:0 12px 28px #1b223526;padding:12px 16px 18px}
+  body:not(.menu-open) aside{display:none}
+  .main{padding:18px 16px 40px}
+  #notice{top:62px}
+  .card{padding:16px}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  h1{font-size:22px}
+}
+@media (min-width:900px){
+  .menu-toggle{display:none}
+  /* Stacked reply actions stay a comfortable width on a wide screen. */
+  .actions.stack{max-width:460px}
+}
+
+/* Work and source records have separate, fully visible destinations. */
+.filters{flex-wrap:wrap;overflow:visible}
+.filters button{min-height:var(--tap);white-space:normal}
+.clamp-two,.row-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.conversation-group{min-width:0}
+.conversation-records{padding:8px 16px;border:1px solid var(--line);border-top:0;border-radius:0 0 var(--radius) var(--radius);background:var(--card)}
+.record-link{width:100%;justify-content:flex-start;text-align:left;margin:6px 0}
+.manual-reply{margin:10px 0}
+.detail-head .back{min-height:var(--tap)}
+.actions.stack{max-width:460px}
+@media(max-width:899px){.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filters button{width:100%}.actions.stack{max-width:none}}
+
+.evaluation-form{display:grid;gap:12px}.evaluation-form input:not([type=checkbox]),.evaluation-form select,.evaluation-form button{max-width:460px;width:100%}.evaluation-form label{max-width:100%}
+
+.public-info { max-width: 800px; margin: 0 auto; padding: 32px 20px; overflow-wrap: anywhere; }
+.public-info h1 { line-height: 1.4; }
+.public-info h2 { margin-top: 32px; }
+.public-info p, .public-info li { line-height: 1.85; }
+.public-info nav { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; padding-top: 20px; border-top: 1px solid #d9dce3; }
+.public-info nav a { display: inline; padding: 0; }
