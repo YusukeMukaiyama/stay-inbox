@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "managed-local-test",
+  "main": "test-managed-worker/entry.ts",
+  "compatibility_date": "2026-10-07",
+  "compatibility_flags": ["nodejs_compat"],
+  "services":[{"binding":"CONTROL","service":"managed-local-test","entrypoint":"Operations"}],
+  "ratelimits": [
+    {"name":"AUTH_INGRESS","namespace_id":"9001","simple":{"limit":20,"period":60}},
+    {"name":"PUSH_INGRESS","namespace_id":"9002","simple":{"limit":6000,"period":60}},
+    {"name":"INGRESS_GLOBAL","namespace_id":"9003","simple":{"limit":12000,"period":60}}
+  ],
+  "d1_databases": [{ "binding": "DB", "database_name": "managed-test", "database_id": "00000000-0000-0000-0000-000000000002", "remote": false }],
+  "durable_objects": { "bindings": [{ "name": "MAILBOX", "class_name": "MailboxCoordinator" },{"name":"TEST_MONITOR","class_name":"OpsMonitor"}] },
+  "migrations": [{ "tag": "test-v1", "new_sqlite_classes": ["MailboxCoordinator","OpsMonitor"] }],
+  "queues": { "producers": [{ "binding": "JOBS", "queue": "test-managed-jobs" }] },
+  "vars": {
+    "ACCESS_MODE": "public",
+    "PRIVATE_USER_HASHES": "[]",
+    "DELIVERY_MODE": "send",
+    "LINE_NOTIFICATIONS_ENABLED": "false",
+    "APP_ORIGIN": "https://app.example.test", "GOOGLE_CLIENT_ID": "test-client",
+    "GOOGLE_CLIENT_SECRET": "synthetic-not-a-real-secret",
+    "TOKEN_KEYRING": "{\"v1\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=\"}",
+    "KEY_ROTATION_ENABLED": "false", "ACTIVE_KEY_ID": "v1", "MONITOR_ENABLED":"true", "ROTATION_ENABLED":"false", "OPS_ALERT_URL":"https://alerts.example.com/operator", "TYPESAFE_API_KEY": "synthetic-not-a-real-key",
+    "PUBSUB_TOPIC": "projects/test/topics/gmail", "PUBSUB_AUDIENCE": "https://app.example.test/webhooks/gmail",
+    "PUBSUB_SERVICE_ACCOUNT": "push@test.iam.gserviceaccount.com", "PUBSUB_SUBSCRIPTION": "projects/test/subscriptions/gmail",
+    "GMAIL_ACCESS_MODE": "send",
+    "SEND_ENABLED": "true",
+    "AUTO_SEND_ENABLED": "true",
+    "JEV_MODEL": "jev-1.13.0",
+    "JEV_EVALUATION_ID": "eval-v3-test-fixture", "JEV_EVALUATED_LANGUAGES": "en", "EXCEPTION_DRAFTS_ENABLED": "false"
+  }
+}

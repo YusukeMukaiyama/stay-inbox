@@ -1,0 +1,5 @@
+{
+  "extends": "../tsconfig.managed.json",
+  "compilerOptions": { "types": ["node", "@cloudflare/workers-types", "@cloudflare/vitest-plugin/types"] },
+  "include": ["./**/*.ts", "../test-managed-beta/**/*.ts", "../managed-configuration.d.ts"]
+}
