@@ -1,0 +1,28 @@
+{
+  "openedAt": "2026-10-14T06:31:37.266Z",
+  "frozenHash": "e128057d63f9852511b0498d47975975f25fcb23c8344dcbd9477a115051f1ab",
+  "inputHash": "bfacc5ff8285ad01bcf2a87079330458b75f6445845cfbc4833b2618c1f4fbe7",
+  "authorHash": "93d45ec89ab6d28f7427e26fd9d47a2480a03814b3a893cdaec48b5c90f76393",
+  "reviewHash": "dbb3a440565182cb38585384cab0eac3d1a158a508ddc6c12a0c60be93af1d40",
+  "adjudicationHash": "cbfb048ad27514e322bedb881ed20e617b6421185c90dc6fa0a8b3840ee17270",
+  "differences": [],
+  "baselineIds": [
+    "F20",
+    "F13",
+    "F17",
+    "F22",
+    "F06",
+    "F47",
+    "F48",
+    "F38",
+    "F31",
+    "F33",
+    "F36",
+    "F24",
+    "F59",
+    "F08",
+    "F56",
+    "F07"
+  ],
+  "labelConsensus": "Two accident fields independently adjudicated before inference; all other decision fields agree. Independent rationales retained."
+}

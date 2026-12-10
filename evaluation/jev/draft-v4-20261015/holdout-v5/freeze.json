@@ -1,0 +1,42 @@
+{
+ "createdAt": "2026-10-15T05:10:54.967Z",
+ "datasetSha256": "4979874e66b1906d45f0491cae5365d8c3b0c6cecfb12f26d0b537959469f51f",
+ "labelsSha256": "e16f6d42f52e30ef7feb5d3e8f710ff85f4ad6ad157d269ee9e2c524154c9dfd",
+ "secondLabelsSha256": "5c5aff1025b78d51233c445679ea34228cf83333561d468a9d6f278918089477",
+ "sourceSha256": {
+  "src/parser.ts": "a624b336e5bceefd099952b49a4eedc63e70176833379bb9253010128efacf3e",
+  "src/managed/notification-structure.ts": "501b77115a957b702246ec8973492560de0155f992ecc1d1de46a44432d02539",
+  "src/managed/draft-judgment.ts": "afa163d0419f6fb8e5d4567960d493996be69a097789e99cb399a58088baf8a0",
+  "src/managed/safety.ts": "63b4c9ce644935afdfc64e642437b57d3adea451d30840699c037986785baf91",
+  "src/managed/jev.ts": "7e18ef8dfd7661526b586c211caf4d81360e88f3cb2995f81df4dba0e3d981ff",
+  "src/managed/choice-evidence.ts": "7cd9dc756c74c0bfad54b651b265bfc59bf5a1914184311fbf1b20bbd79d23fc",
+  "src/managed/types.ts": "77e73d9165951b5c2d978fb7f0de0abdcb09bb8a28543514fd99d9a286e3baf1",
+  "scripts/managed/draft-eval.ts": "6fe5ce3163bcca0d9d1e8c379d27e5397c214f89efb74e928917ba94b8821ba3",
+  "scripts/managed/draft-judgment-v4-frozen.ts": "1a0e253d7f40d9ca3bf3f110f601d84833287b7d7d69cae7de2e259900dec1ba",
+  "scripts/managed/eval-draft.ts": "ab5f3c880d1ac9cc1ccc0eda3534ca1db71652656748f95838144ffdc5877a83",
+  "scripts/managed/evaluation-budget.ts": "4d07314ba7c30580bde48f0680bb2d2a0870beac825dc56a9597dce23221e9bc"
+ },
+ "configuration": {
+  "model": "jev-1.13.0",
+  "questionVersion": "managed-jev-draft-v5",
+  "policyVersion": "managed-draft-policy-v5",
+  "structureVersion": "airbnb-lines-v1",
+  "thresholds": {
+   "routing": 0.95,
+   "check": 0.95,
+   "coverageConfidence": 0.85,
+   "coverageProbability": 0.9,
+   "ruleScopeConfidence": 0.8,
+   "ruleScopeProbability": 0.85
+  },
+  "primaryMetric": "ready draft with the labelled FAQ"
+ },
+ "analysis": {
+  "agreement": "Primary metrics use cases where both labelers chose the same FAQ, or both chose review/no_reply. Other cases are reported separately.",
+  "answer": "ready draft (draft_only) with the labelled FAQ, divided by agreed FAQ cases",
+  "falseDraft": "any draft (ready or review) on an agreed non-FAQ case",
+  "reviewDraft": "a review draft with the labelled FAQ is reported separately and is not counted as an answer",
+  "failures": "provider or validation failures stay in every denominator",
+  "runs": "one run, no retry of failed cases"
+ }
+}

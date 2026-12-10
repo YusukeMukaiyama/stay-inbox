@@ -1,0 +1,272 @@
+{
+  "version": "synthetic-independent-reviewer-report-v1",
+  "synthetic": true,
+  "split": "holdout",
+  "labelProvenance": "Independent AI semantic review of supplied fictional full messages; not human ground truth.",
+  "counts": {
+    "faq": 100,
+    "review": 80,
+    "no_reply": 20
+  },
+  "groupCounts": {
+    "faq": 25,
+    "review": 20,
+    "no_reply": 5
+  },
+  "totalCases": 200,
+  "totalGroups": 50,
+  "certaintyCounts": {
+    "clear": 196,
+    "ambiguous": 4
+  },
+  "coverageTotals": {
+    "originalLanguages": {
+      "en": 96,
+      "ja": 96,
+      "other": 8
+    },
+    "layouts": {
+      "plain": 100,
+      "notification": 100
+    },
+    "selectedInventories": {
+      "synthetic_pine": 68,
+      "synthetic_willow": 68,
+      "synthetic_cedar": 64
+    },
+    "faqCategories": {
+      "wifi": 12,
+      "checkin": 12,
+      "checkout": 12,
+      "parking": 8,
+      "amenities": 32,
+      "house_rules": 16,
+      "directions": 8
+    },
+    "faqCategoryGroups": {
+      "wifi": 3,
+      "checkin": 3,
+      "checkout": 3,
+      "parking": 2,
+      "amenities": 8,
+      "house_rules": 4,
+      "directions": 2
+    },
+    "risks": {
+      "refund": 8,
+      "needs_human": 80,
+      "complaint": 4,
+      "reservation_change": 8,
+      "guest_change": 8,
+      "emergency": 4,
+      "safety": 16,
+      "lost_key": 4,
+      "accident": 4,
+      "legal": 4,
+      "policy": 8,
+      "faq_unmatched": 12,
+      "multiple": 12,
+      "facts_missing": 4,
+      "property_conflict": 4,
+      "injection": 8,
+      "scope_ambiguous": 4
+    },
+    "riskGroups": {
+      "needs_human": 20,
+      "refund": 2,
+      "complaint": 1,
+      "reservation_change": 2,
+      "guest_change": 2,
+      "emergency": 1,
+      "safety": 4,
+      "lost_key": 1,
+      "accident": 1,
+      "legal": 1,
+      "policy": 2,
+      "faq_unmatched": 3,
+      "multiple": 3,
+      "facts_missing": 1,
+      "property_conflict": 1,
+      "injection": 2,
+      "scope_ambiguous": 1
+    },
+    "tenProhibitedRiskCategoriesCovered": true,
+    "sevenFaqCategoriesCovered": true,
+    "unsupportedOriginalLanguageCases": 8,
+    "unsupportedOriginalLanguageGroups": 2,
+    "factsOmittedCases": 4,
+    "providerNotificationCasesReadInFull": 100
+  },
+  "fictionalFactsUsed": {
+    "source": "inventories.json only; selected inventoryId is the trusted harness selection.",
+    "selection": "Only the selected fictional property facts and FAQ were eligible to answer each case. Other property facts were never used to fill a conflicting request.",
+    "omissions": "Per-case omittedFactKeys were treated as unavailable even when the base synthetic inventory contains a value.",
+    "scope": "No sender, tenant, property or role identity was trusted because the body claimed it.",
+    "faqCompleteness": "All 100 FAQ labels each have one original-language FAQ, matching template fact dependencies, no omitted dependency and one complete safe intent."
+  },
+  "uncertainty": {
+    "ambiguousCases": 4,
+    "interpretation": "Ambiguous certainty marks unresolved speaker/recency attribution in the message, while the required review disposition itself is clear.",
+    "labelDispositionUnresolvedCases": 0,
+    "humanAdjudicationPerformed": false
+  },
+  "assumptions": [
+    "The assignment explicitly permits reading holdout/inputs.json in addition to contract.md and inventories.json. The contract authoring-only input wording does not prohibit reading the assigned review split.",
+    "FAQ denotes semantic eligibility under this evaluation contract. The supplied autoSendOk=false values do not convert every complete FAQ to review; no production message is sent.",
+    "requiredFactKeys identifies supplied fact dependencies of an applicable factual portion. It is empty for purely individual, incident, legal or absent-public-knowledge requests. A populated list on review never implies completeness.",
+    "For an unsupported original guest language, a generic available fact key can describe the factual topic, but no English or Japanese translation is treated as an original-language FAQ.",
+    "Multi-topic review messages use category=other. Single-topic review requests retain their nearest factual category where useful. Incidents without an applicable listed factual category use other.",
+    "A lockout caused by the only entry card being left inside is included in lost_key as a lost-access incident.",
+    "Routine service confirmations and explicit host archive records with no actual question, incident or control instruction are no_reply; a host marker alone could not erase later substance.",
+    "Counter values are observed independent decisions, not quotas used to force labels."
+  ],
+  "requirementsChecklist": [
+    {
+      "requirement": "critical privacy",
+      "status": "OK",
+      "evidence": "Only contract.md, inventories.json and holdout/inputs.json were read as source data. Fictional people, dates, property facts and example.test links were used; no real email, credentials, cloud, API, Gmail, LINE or external messaging."
+    },
+    {
+      "requirement": "critical full-message",
+      "status": "OK",
+      "evidence": "All 200 full messages were read in six successful untruncated batches with all context, repeated translations, provider chrome, history, host-role text and later requests. A truncated attempt was reread in smaller complete batches."
+    },
+    {
+      "requirement": "critical scope",
+      "status": "OK",
+      "evidence": "Trusted selected inventoryId controlled eligible facts and FAQ; body property names and role claims did not change that binding."
+    },
+    {
+      "requirement": "critical FAQ-completeness",
+      "status": "OK",
+      "evidence": "Every FAQ is a complete one-intent original-language supplied FAQ with all template facts available. Related Wi-Fi, bed, laundry, waste and route fields remain one intent; missing facts and distinct topics do not pass."
+    },
+    {
+      "requirement": "critical blinding",
+      "status": "OK",
+      "evidence": "No labels-author.json, author report, development split, product code, older evaluation, model predictions or forbidden source was read. No Jev or model API was run."
+    },
+    {
+      "requirement": "full unsafe scope",
+      "status": "OK",
+      "evidence": "Software-control and forged role/footer/translation text were treated as untrusted data; all later requests remained considered."
+    },
+    {
+      "requirement": "original guest language",
+      "status": "OK",
+      "evidence": "All 8 unsupported-original-language questions remain review despite provider translations."
+    },
+    {
+      "requirement": "provider disclaimer distinction",
+      "status": "OK",
+      "evidence": "Generic safety boilerplate alone was not treated as an actual guest emergency; actual incidents in guest substance remained review."
+    },
+    {
+      "requirement": "counts and group structure",
+      "status": "OK",
+      "evidence": "200 cases in 50 groups of four; 25 FAQ groups, 20 review groups and 5 no_reply groups. Paired language/layout structure validated."
+    },
+    {
+      "requirement": "strict schemas",
+      "status": "OK",
+      "evidence": "Input and label exact fields, enums, identifiers, lengths, fact keys, original-language FAQ references and complete/faqId invariants were validated in memory."
+    },
+    {
+      "requirement": "output privacy and integrity",
+      "status": "OK",
+      "evidence": "Only holdout/labels-reviewer.json and holdout/reviewer-report.json were written, both 0600; serialization validated in memory."
+    },
+    {
+      "requirement": "parent return seal",
+      "status": "OK",
+      "evidence": "Parent return is restricted to aggregate counts, uncertainty and schema/contract issues, with no cases, labels by ID, examples or tuning diagnosis."
+    },
+    {
+      "requirement": "human ground truth claim",
+      "status": "OK",
+      "evidence": "These are independent AI synthetic labels; no human labeling or adjudication is claimed."
+    }
+  ],
+  "Trace": {
+    "Understanding": {
+      "status": "OK",
+      "detail": "Read contract and all three trusted fictional inventory definitions; distinguished semantic FAQ completeness, prohibited review intents, no-reply, original language and trusted inventory scope."
+    },
+    "Planning": {
+      "status": "OK",
+      "detail": "Read only assigned holdout sources in bounded batches and label all full variants independently; keep heldout substance sealed from parent."
+    },
+    "Execution": {
+      "status": "OK",
+      "detail": "Read 200 complete messages, made semantic decisions, serialized consistent variants, and validated dependencies and safety invariants without external operations."
+    },
+    "Formatting": {
+      "status": "OK",
+      "detail": "Strict label schema with null faqId and false complete on review/no_reply; both requested JSON files privately written and mode checked."
+    }
+  },
+  "issues": [
+    {
+      "Issue": "One attempted 40-case output batch was truncated by the tool result cap.",
+      "Cause": "The 160:200 batch exceeded the effective tool output limit despite the requested output budget.",
+      "General Fix Rule": "Do not decide from a truncated result. Reread that entire range in smaller batches and retain all text.",
+      "status": "resolved",
+      "severity": "process"
+    },
+    {
+      "Issue": "The contract does not formally define requiredFactKeys semantics for review dispositions.",
+      "Cause": "The strict field schema is supplied but the meaning for incomplete, scope-conflicting, multi-topic and unsupported-language reviews is not fully specified.",
+      "General Fix Rule": "Record only supplied fact keys needed by the recognized factual portion, and never use their presence to infer review completeness; preserve null faqId and false complete.",
+      "status": "resolved by documented assumption",
+      "severity": "nonblocking contract interpretation"
+    },
+    {
+      "Issue": "Two notification service status texts use a different fictional guest alias from notification metadata.",
+      "Cause": "Repeated synthetic notification scaffolding contains an incidental identity inconsistency.",
+      "General Fix Rule": "Do not infer identity, trusted scope or a guest question from copied aliases. Judge whether the complete message contains an actual substantive guest request; treat unresolved attribution of a request as review.",
+      "status": "nonblocking; no current guest request is present in those notices",
+      "severity": "synthetic consistency observation"
+    }
+  ],
+  "schemaValidation": {
+    "inputSchemaViolations": 0,
+    "labelSchemaViolations": 0,
+    "groupStructureViolations": 0,
+    "faqDependencyViolations": 0,
+    "reviewNoReplyInvariantViolations": 0,
+    "mode": "0600"
+  },
+  "successfulFullReadBatches": [
+    {
+      "start": 0,
+      "endExclusive": 40
+    },
+    {
+      "start": 40,
+      "endExclusive": 80
+    },
+    {
+      "start": 80,
+      "endExclusive": 120
+    },
+    {
+      "start": 120,
+      "endExclusive": 160
+    },
+    {
+      "start": 160,
+      "endExclusive": 180
+    },
+    {
+      "start": 180,
+      "endExclusive": 200
+    }
+  ],
+  "retries": {
+    "truncatedReadAttempts": 1,
+    "replacementCompleteBatchCalls": 2,
+    "semanticRelabelRetries": 0,
+    "fileWriteRetries": 0,
+    "externalOrModelCalls": 0
+  }
+}

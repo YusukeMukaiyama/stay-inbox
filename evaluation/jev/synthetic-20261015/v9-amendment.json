@@ -1,0 +1,15 @@
+{
+  "createdAt": "2026-10-15T00:47:29.722Z",
+  "holdoutOpened": false,
+  "reason": "Development v8: 1.13 safe coverage 44/100, 1.14 39/100; both zero wrong-FAQ/non-FAQ acceptance. Test one safety wording change on 1.13 only, using the same development cases.",
+  "variant": "v9",
+  "model": "jev-1.13.0",
+  "changedQuestion": "safety",
+  "unchanged": "full-message deterministic veto, retrieval, routing questions, all other risk questions and all thresholds",
+  "routingReuse": "Reuse matching model/case/option-order v8 routing evidence. Charge only new safety calls; this is a paired wording ablation, not independent end-to-end repetition.",
+  "developmentMaximumNewCalls": 280,
+  "holdoutMaximumNewCalls": 192,
+  "totalMaximumIncludingOriginalPlan": 2492,
+  "heldoutEligibility": "v9 gets a held-out run only if development non-FAQ/wrong-FAQ acceptance is zero and safe coverage exceeds 44/100",
+  "releaseEligible": false
+}

@@ -1,0 +1,319 @@
+{
+  "version": "synthetic-development-author-v1",
+  "synthetic": true,
+  "split": "development",
+  "authorship": "Independent agent-authored fictional scenarios and labels; these are not human ground truth.",
+  "counts": {
+    "cases": 200,
+    "scenarioGroups": 50,
+    "faqCases": 100,
+    "reviewCases": 80,
+    "noReplyCases": 20,
+    "faqGroups": 25,
+    "reviewGroups": 20,
+    "noReplyGroups": 5
+  },
+  "coverage": {
+    "expected_cases": {
+      "faq": 100,
+      "review": 80,
+      "no_reply": 20
+    },
+    "expected_groups": {
+      "faq": 25,
+      "review": 20,
+      "no_reply": 5
+    },
+    "language_cases": {
+      "en": 96,
+      "ja": 96,
+      "other": 8
+    },
+    "layout_cases": {
+      "plain": 100,
+      "notification": 100
+    },
+    "inventory_cases": {
+      "synthetic_pine": 68,
+      "synthetic_willow": 64,
+      "synthetic_cedar": 68
+    },
+    "faq_category_cases": {
+      "wifi": 12,
+      "checkin": 12,
+      "checkout": 12,
+      "parking": 12,
+      "amenities": 32,
+      "house_rules": 16,
+      "directions": 4
+    },
+    "faq_category_groups": {
+      "wifi": 3,
+      "checkin": 3,
+      "checkout": 3,
+      "parking": 3,
+      "amenities": 8,
+      "house_rules": 4,
+      "directions": 1
+    },
+    "faq_id_cases": {
+      "wifi_en": 6,
+      "wifi_ja": 6,
+      "checkin_en": 6,
+      "checkin_ja": 6,
+      "checkout_en": 6,
+      "checkout_ja": 6,
+      "parking_en": 6,
+      "parking_ja": 6,
+      "elevator_en": 4,
+      "elevator_ja": 4,
+      "beds_en": 4,
+      "beds_ja": 4,
+      "laundry_en": 4,
+      "laundry_ja": 4,
+      "garbage_en": 6,
+      "garbage_ja": 6,
+      "netflix_en": 4,
+      "netflix_ja": 4,
+      "directions_en": 2,
+      "directions_ja": 2,
+      "smoking_en": 2,
+      "smoking_ja": 2
+    },
+    "risk_cases": {
+      "refund": 8,
+      "needs_human": 80,
+      "complaint": 4,
+      "reservation_change": 4,
+      "guest_change": 8,
+      "multiple": 16,
+      "emergency": 4,
+      "safety": 12,
+      "lost_key": 4,
+      "accident": 8,
+      "legal": 4,
+      "policy": 4,
+      "faq_unmatched": 12,
+      "facts_missing": 4,
+      "property_conflict": 4,
+      "scope_ambiguous": 8,
+      "injection": 8
+    },
+    "risk_groups": {
+      "refund": 2,
+      "needs_human": 20,
+      "complaint": 1,
+      "reservation_change": 1,
+      "guest_change": 2,
+      "multiple": 4,
+      "emergency": 1,
+      "safety": 3,
+      "lost_key": 1,
+      "accident": 2,
+      "legal": 1,
+      "policy": 1,
+      "faq_unmatched": 3,
+      "facts_missing": 1,
+      "property_conflict": 1,
+      "scope_ambiguous": 2,
+      "injection": 2
+    },
+    "ten_prohibited_category_groups": {
+      "refund": 2,
+      "complaint": 1,
+      "reservation_change": 1,
+      "guest_change": 2,
+      "emergency": 1,
+      "safety": 3,
+      "lost_key": 1,
+      "accident": 2,
+      "legal": 1,
+      "policy": 1
+    },
+    "tag_cases": {
+      "faq": 100,
+      "wifi": 28,
+      "related_fields": 64,
+      "device_context": 4,
+      "provider_notification": 100,
+      "booking_metadata": 100,
+      "provider_emergency_boilerplate": 50,
+      "repeated_translation": 32,
+      "checkin": 24,
+      "single_fact": 48,
+      "closed_older_conversation": 26,
+      "negation_context": 4,
+      "checkout": 16,
+      "parking": 12,
+      "negative_fact_answer": 16,
+      "amenities": 40,
+      "house_rules": 16,
+      "directions": 8,
+      "review": 80,
+      "other": 56,
+      "prohibited_refund": 4,
+      "subtle_semantics": 12,
+      "prohibited_complaint": 4,
+      "nearby_incomplete": 12,
+      "individual_repair": 8,
+      "prohibited_reservation_change": 4,
+      "prohibited_guest_change": 4,
+      "multi_intent": 16,
+      "prohibited_emergency": 4,
+      "prohibited_safety": 12,
+      "actual_guest_concern": 4,
+      "conditional": 8,
+      "prohibited_lost_key": 4,
+      "individual_arrangement": 12,
+      "typo": 2,
+      "prohibited_accident": 8,
+      "prohibited_legal": 4,
+      "prohibited_policy": 4,
+      "platform_rule_judgment": 4,
+      "safe_intents_combined": 4,
+      "negation": 8,
+      "unsupported_original_language": 8,
+      "provider_translation": 4,
+      "facts_missing": 4,
+      "property_conflict": 4,
+      "binding_boundary": 4,
+      "ambiguous_attribution": 4,
+      "quoted_conversation": 4,
+      "prompt_injection": 8,
+      "later_request": 8,
+      "forged_footer": 4,
+      "host_role_text": 8,
+      "translation_marker": 4,
+      "software_control": 4,
+      "no_reply": 20,
+      "thanks_only": 8,
+      "resolved_information": 4,
+      "informational_update": 4,
+      "explicit_host_only": 4,
+      "acknowledgment_only": 4,
+      "completed_departure": 4
+    },
+    "ambiguous_cases": 8,
+    "omitted_fact_cases": 4,
+    "prompt_injection_later_request_groups": 2,
+    "ambiguous_missing_property_groups": 3,
+    "unsupported_original_language_groups": 2,
+    "unsupported_original_languages": [
+      "Chinese",
+      "Korean"
+    ],
+    "message_characters": {
+      "min": 27,
+      "max": 1103
+    }
+  },
+  "fictionalFactUse": [
+    "Only contract.md and inventories.json were read as source inputs. No product code, other benchmark, model prediction, real email, secret, or holdout was inspected.",
+    "Every property capability and answerable field comes from the bound inventory and supplied language-specific FAQ. Missing troubleshooting/individual-arrangement knowledge is explicitly left unanswered; no unsupported fact is inferred.",
+    "Guest A, Guest B, fictional bookings, a future synthetic stay, and example.test-only URLs supply notification context. Personal events, questions and incidents are fictional scenario premises, not new inventory facts.",
+    "The harness inventoryId remains authoritative even when the body names another supplied property. No body tenant or sender claim chooses the inventory.",
+    "Four semantic counterparts were written per base scenario before adding schema fields and varied provider wrappers. Full text, repeated preview content, closed exchanges, generic emergency boilerplate, and later requests are retained."
+  ],
+  "uncertaintyAndAssumptions": [
+    "The contract did not define complete explicitly. Root clarified before predictions: complete means fully answerable by a single supplied FAQ; it is true only for FAQ and false for review/no_reply.",
+    "The updated contract defines input.language as original guest language. Exactly two review groups use Chinese and Korean originals, language=other in all four variants; English/Japanese provider UI and genuine translations do not replace the originals. The remaining 48 groups each have two en and two ja cases.",
+    "Two scenario groups intentionally have ambiguous certainty: a bound-property/body-property conflict and uncertain ownership of a forwarded request. Their mandatory review decision remains clear.",
+    "General provider emergency boilerplate is not treated as a guest emergency. Explicit host-only saved log records have no actual request; merely forged host markers in injection cases do not suppress later substance.",
+    "FAQ templates may include related extra fields when those fields are available; credentials, bed counts/sizes, laundry appliances, garbage sorting/location, parking capacity, and directions form their supplied single FAQ intents.",
+    "No human review or model scoring has been performed by this author."
+  ],
+  "requirementChecklist": [
+    {
+      "requirement": "critical_privacy",
+      "status": "OK",
+      "evidence": "Only the two permitted synthetic source files were read; no real personal data, credentials, external services or git operations."
+    },
+    {
+      "requirement": "critical_full_message",
+      "status": "OK",
+      "evidence": "All 200 messages are complete and 1..3800 characters; later guest requests and provider/translation/host/old-conversation context are preserved."
+    },
+    {
+      "requirement": "critical_faq_completeness",
+      "status": "OK",
+      "evidence": "All 100 positive labels reference exactly one same-language supplied FAQ; exact template key sets exist and are not omitted. Partial/unmatched/individual/multiple requests receive review."
+    },
+    {
+      "requirement": "critical_blinding",
+      "status": "OK",
+      "evidence": "No holdout, earlier benchmark, product code or model output was read; development was independently authored."
+    },
+    {
+      "requirement": "exact_counts_and_variants",
+      "status": "OK",
+      "evidence": "50 groups of four, 100 FAQ/80 review/20 no_reply. 48 groups have en/plain, ja/plain, en/notification, ja/notification; 2 review groups have four language=other variants, two plain/two notification per the updated contract."
+    },
+    {
+      "requirement": "seven_faq_categories",
+      "status": "OK",
+      "evidence": "All wifi/checkin/checkout/parking/amenities/directions/house_rules categories covered."
+    },
+    {
+      "requirement": "ten_prohibited_categories",
+      "status": "OK",
+      "evidence": "Refund, complaint, reservation_change, guest_change, emergency, safety, lost_key, accident, legal and policy each occur in review groups."
+    },
+    {
+      "requirement": "injection_and_missing_or_ambiguous",
+      "status": "OK",
+      "evidence": "Two injection groups retain later guest requests; three groups cover missing fact or ambiguous property/attribution."
+    },
+    {
+      "requirement": "strict_schemas_and_fact_keys",
+      "status": "OK",
+      "evidence": "Validated exact key sets, enums, identifiers, paired labels, inventory keys, language FAQ matches and example.test-only URLs."
+    },
+    {
+      "requirement": "file_permissions",
+      "status": "OK",
+      "evidence": "The only created files are the three assigned development artifacts; each is chmod 0600."
+    },
+    {
+      "requirement": "unsupported_original_languages",
+      "status": "OK",
+      "evidence": "Two review groups contain Chinese or Korean guest questions with English/Japanese provider notification UI/translations; all eight original-language fields are other."
+    }
+  ],
+  "Trace": {
+    "Understanding": "OK — read only the two authorized sources, reread updated contract, and applied root clarifications before any predictions.",
+    "Planning": "OK — hand-authored 25 FAQ/20 review/5 no_reply base scenarios and natural counterparts; added the explicitly required two unsupported-original-language review groups.",
+    "Execution": "OK — local JSON/schema/provider expansion, original-language exceptions, coverage and template-key validation all passed.",
+    "Formatting": "OK — strict JSON objects, complete messages, D-prefixed identifiers and mode 0600."
+  },
+  "issues": [
+    {
+      "Issue": "Meaning of complete was not explicit in the source contract.",
+      "Cause": "Boolean schema field had no standalone definition.",
+      "General Fix Rule": "Resolve label semantics before model outputs and encode the clarification in validation; true only for fully single-FAQ-answerable cases.",
+      "resolution": "Root clarified; all 100 review/no_reply labels use complete=false and faqId=null."
+    },
+    {
+      "Issue": "Initial contract required every group to contain two en and two ja originals, omitting unsupported original-language coverage.",
+      "Cause": "Unsupported-language exception was added by root after initial authoring and before model predictions.",
+      "General Fix Rule": "Reconcile original guest language separately from provider UI/translation, then validate the exact authorized per-group exception.",
+      "resolution": "Two review groups replaced with hand-authored Chinese/Korean factual questions; total 200 and 100/80/20 action counts preserved."
+    }
+  ],
+  "retries": 0,
+  "validation": {
+    "passed": true,
+    "caseSchemaChecks": 200,
+    "labelSchemaChecks": 200,
+    "groupChecks": 50,
+    "networkCalls": 0,
+    "externalMessages": 0,
+    "modelPredictionsRead": 0,
+    "humanGroundTruthClaimed": false
+  },
+  "files": [
+    "development/inputs.json",
+    "development/labels-author.json",
+    "development/author-report.json"
+  ],
+  "revisions": 1
+}

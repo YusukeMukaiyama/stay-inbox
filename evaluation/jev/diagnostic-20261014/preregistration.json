@@ -1,0 +1,48 @@
+{
+  "createdAt": "2026-10-14T05:04:54.476Z",
+  "purpose": "Diagnostic calibration and agent-authored blind holdout; never production release",
+  "model": "jev-1.13.0",
+  "maxTotalCalls": 370,
+  "previousCalls": 198,
+  "maxAdditionalCalls": 172,
+  "calibrationCalls": 8,
+  "holdoutCalls": 128,
+  "baselineMaxCalls": 32,
+  "plannedMaximumAdditionalCalls": 168,
+  "holdoutCases": 64,
+  "requiredHoldoutOrders": [
+    "normal",
+    "reverse"
+  ],
+  "baselineSubset": "Per en/ja stratum, sort IDs by SHA256 and take first4 auto + first4 review; fixed label stratification, no model outcomes; compare normal order only",
+  "adjudication": "Independent adjudicator sees only disputed labels and the fixed contract before any holdout model result; unresolved cases conservatively review and explicitly reported",
+  "limitations": [
+    "synthetic agent-authored data",
+    "no independent human labels",
+    "small samples",
+    "not production release evidence"
+  ],
+  "holdoutInputSha256": "440496032bc8fe1b2428939663bbb784e22aac7736c6dc9d0e770087f97bf3df",
+  "authorLabelsSha256": "77698366d5c806ba2de2d12ca480de497cd6a93108ff0d0bc9bb2857dd898dfe",
+  "reviewerLabelsSha256": "17d988d98bac85045ecb30124d6e5978abc6f562c6a46f5b6eed46a7310835a9",
+  "grid": {
+    "choiceMin": [
+      0.99,
+      0.95,
+      0.9
+    ],
+    "riskMax": [
+      0.01,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "completeMin": [
+      0.99,
+      0.95,
+      0.9,
+      0.8
+    ]
+  },
+  "releaseEligible": false
+}

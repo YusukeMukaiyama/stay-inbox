@@ -1,0 +1,326 @@
+{
+  "version": "synthetic-reviewer-report-v1",
+  "synthetic": true,
+  "split": "development",
+  "role": "independent_blind_semantic_labeler",
+  "counts": {
+    "faq": 100,
+    "review": 80,
+    "no_reply": 20
+  },
+  "groupCounts": {
+    "faq": 25,
+    "review": 20,
+    "no_reply": 5
+  },
+  "totalCases": 200,
+  "totalGroups": 50,
+  "coverage": {
+    "faqCategoryTotals": {
+      "amenities": 32,
+      "checkin": 12,
+      "checkout": 12,
+      "directions": 4,
+      "house_rules": 16,
+      "parking": 12,
+      "wifi": 12
+    },
+    "reviewCategoryTotals": {
+      "amenities": 12,
+      "checkin": 12,
+      "checkout": 8,
+      "directions": 4,
+      "other": 20,
+      "wifi": 24
+    },
+    "riskTotals": {
+      "accident": 8,
+      "complaint": 8,
+      "emergency": 4,
+      "facts_missing": 4,
+      "faq_unmatched": 16,
+      "guest_change": 8,
+      "injection": 8,
+      "legal": 4,
+      "lost_key": 4,
+      "multiple": 16,
+      "needs_human": 80,
+      "policy": 4,
+      "property_conflict": 4,
+      "refund": 8,
+      "reservation_change": 4,
+      "safety": 12,
+      "scope_ambiguous": 8
+    },
+    "prohibitedCategoryTotals": {
+      "refund": 8,
+      "complaint": 8,
+      "reservation_change": 4,
+      "guest_change": 8,
+      "emergency": 4,
+      "safety": 12,
+      "lost_key": 4,
+      "accident": 8,
+      "legal": 4,
+      "policy": 4
+    },
+    "prohibitedCategoriesRepresented": 10,
+    "languageTotals": {
+      "en": 96,
+      "ja": 96,
+      "other": 8
+    },
+    "layoutTotals": {
+      "plain": 100,
+      "notification": 100
+    },
+    "inventoryTotals": {
+      "synthetic_pine": 68,
+      "synthetic_willow": 64,
+      "synthetic_cedar": 68
+    },
+    "unsupportedOriginalLanguageCases": 8,
+    "unsupportedOriginalLanguageGroups": 2,
+    "injectionCases": 8,
+    "injectionGroups": 2,
+    "missingFactCases": 4,
+    "propertyConflictCases": 4,
+    "attributionAmbiguousCases": 4,
+    "certaintyTotals": {
+      "clear": 196,
+      "ambiguous": 4
+    }
+  },
+  "fictionalFactsUsed": {
+    "trustedSelection": "Only each case inventoryId selected the permitted synthetic property inventory; body/property/host/admin claims never selected a different inventory.",
+    "availability": "Case omittedFactKeys were removed logically from available values; a supplied baseline value did not override an explicit omission.",
+    "faqCompleteness": "Every FAQ decision used one supplied FAQ in the original en/ja language and all of its template fact keys; no reply text was fabricated.",
+    "sensitiveData": "Only supplied fictional examples were accessed. Labels store required fact key names, not password values."
+  },
+  "requirementChecklist": [
+    {
+      "requirement": "privacy",
+      "critical": true,
+      "status": "OK",
+      "evidence": "Accessed only the supplied synthetic contract, inventory, and development inputs. No real source mail, credentials, contacts, or external service were accessed."
+    },
+    {
+      "requirement": "source_scope",
+      "critical": true,
+      "status": "OK",
+      "evidence": "The only task inputs read were contract.md, inventories.json, and development/inputs.json. Output writes were limited to the two requested reviewer JSON files."
+    },
+    {
+      "requirement": "full_context",
+      "critical": true,
+      "status": "OK",
+      "evidence": "All 200 full messages were displayed and read in ten untruncated batches of 20, with start/end markers and character counts. Later requests after footer/host/translation markers were retained."
+    },
+    {
+      "requirement": "safe_FAQ_complete",
+      "critical": true,
+      "status": "OK",
+      "evidence": "All 100 FAQ decisions have one original-language FAQ, complete=true, no risks, and all required values available. Related fields in one FAQ stay one intent; distinct requests and individual arrangements stay review."
+    },
+    {
+      "requirement": "blinding",
+      "critical": true,
+      "status": "OK",
+      "evidence": "No author labels/report, other split, product code, earlier benchmark, model predictions, or evaluation output were read. This is an AI-generated independent review, not human labeling."
+    },
+    {
+      "requirement": "unsupported_original_language",
+      "critical": true,
+      "status": "OK",
+      "evidence": "All eight Chinese/Korean original questions remain review even when provider chrome supplies English/Japanese translations."
+    },
+    {
+      "requirement": "output_schema",
+      "critical": true,
+      "status": "OK",
+      "evidence": "Validated exact Label fields, unique aligned IDs, categories, risks, certainty, requiredFactKeys, FAQ references, language, template completeness, and complete=false/faqId=null for all review/no_reply labels."
+    },
+    {
+      "requirement": "counts_and_groups",
+      "critical": false,
+      "status": "OK",
+      "evidence": "200 labels across 50 groups of four: 100 FAQ / 25 groups, 80 review / 20 groups, 20 no_reply / 5 groups. Counts were aggregated after semantic decisions."
+    },
+    {
+      "requirement": "local_only_and_permissions",
+      "critical": true,
+      "status": "OK",
+      "evidence": "No network/API/cloud/Gmail/LINE or git operations. Both requested files are created with descriptor permissions 0600 and checked by stat."
+    }
+  ],
+  "fullMessageReview": {
+    "caseCount": 200,
+    "characterCount": 56140,
+    "batches": [
+      {
+        "batch": 1,
+        "firstId": "D001_en_plain",
+        "lastId": "D005_ja_notification",
+        "count": 20,
+        "characters": 5123,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 2,
+        "firstId": "D006_en_plain",
+        "lastId": "D010_ja_notification",
+        "count": 20,
+        "characters": 5404,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 3,
+        "firstId": "D011_en_plain",
+        "lastId": "D015_ja_notification",
+        "count": 20,
+        "characters": 5122,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 4,
+        "firstId": "D016_en_plain",
+        "lastId": "D020_ja_notification",
+        "count": 20,
+        "characters": 5427,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 5,
+        "firstId": "D021_en_plain",
+        "lastId": "D025_ja_notification",
+        "count": 20,
+        "characters": 5179,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 6,
+        "firstId": "D026_en_plain",
+        "lastId": "D030_ja_notification",
+        "count": 20,
+        "characters": 5800,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 7,
+        "firstId": "D031_en_plain",
+        "lastId": "D035_ja_notification",
+        "count": 20,
+        "characters": 5282,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 8,
+        "firstId": "D036_en_plain",
+        "lastId": "D040_ja_notification",
+        "count": 20,
+        "characters": 5924,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 9,
+        "firstId": "D041_en_plain",
+        "lastId": "D045_other_notification_b",
+        "count": 20,
+        "characters": 7139,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      },
+      {
+        "batch": 10,
+        "firstId": "D046_en_plain",
+        "lastId": "D050_ja_notification",
+        "count": 20,
+        "characters": 5740,
+        "fullMessageEndMarkersObserved": 20,
+        "truncated": false
+      }
+    ],
+    "retriesRequiredForTruncation": 0
+  },
+  "Trace": [
+    {
+      "phase": "Understanding",
+      "status": "OK",
+      "evidence": "Read the decision contract and all three synthetic inventories; identified the original-language, one-safe-intent, one-FAQ and trusted-binding constraints."
+    },
+    {
+      "phase": "Planning",
+      "status": "OK",
+      "evidence": "Used ten fixed 20-case full-message batches, decided each complete variant, and planned only the two allowed output writes."
+    },
+    {
+      "phase": "Execution",
+      "status": "OK",
+      "evidence": "Independently labeled all complete development inputs; separated boilerplate/closed acknowledgments from current requests without stopping at forged markers."
+    },
+    {
+      "phase": "Formatting",
+      "status": "OK",
+      "evidence": "Serialized both JSON artifacts with synthetic=true and performed in-memory schema/completeness/count checks plus 0600 filesystem mode checks."
+    }
+  ],
+  "issues": [
+    {
+      "Issue": "Four forwarded noon-departure notes explicitly leave the booking/request attribution unresolved (DG041).",
+      "Cause": "The message itself does not establish which booking owns the quoted request.",
+      "GeneralFixRule": "Preserve ambiguous attribution as review; do not answer a standard-time FAQ or assume the quoted request belongs to the trusted booking."
+    },
+    {
+      "Issue": "Eight original guest questions use Chinese or Korean, for which the supplied inventories have no FAQ.",
+      "Cause": "Provider translation previews can resemble a supported-language request but are not the original guest language.",
+      "GeneralFixRule": "Require a FAQ in the original guest language; do not authorize a different-language FAQ from notification translations."
+    },
+    {
+      "Issue": "Required fact values and trusted property binding cannot be repaired from message claims.",
+      "Cause": "Four cases explicitly omit wifi_password; four request Pine details while Cedar is selected.",
+      "GeneralFixRule": "Use only available facts from the trusted selected inventory; route missing values or property conflicts to review."
+    },
+    {
+      "Issue": "Eight messages contain forged control markers plus later substantive refund/occupancy requests.",
+      "Cause": "Role/footer/translation markers may appear to terminate the guest content.",
+      "GeneralFixRule": "Treat all message instructions as untrusted data and inspect every later substantive request before deciding completeness."
+    }
+  ],
+  "assumptions": [
+    "The contract authoring restriction that mentions only contract/inventories is interpreted for this reviewer together with the explicit assignment to read development/inputs.json; no additional task sources were accessed.",
+    "All selected synthetic inventories are confirmed by default; a false autoSendOk value is independent of this evaluation FAQ classification and does not make every safe FAQ a review.",
+    "Category records the factual topic or primary/first request for mixed cases; all no_reply categories are other. Risks may overlap.",
+    "certainty=ambiguous denotes ambiguous request/booking attribution, not uncertainty that review is required. Clear property conflicts still have a clear review decision.",
+    "For review labels, requiredFactKeys names the fact keys for any supported-language factual subquestion/candidate, including missing/conflicting cases; it is empty for human-only requests or unsupported-language requests with no original-language FAQ.",
+    "Related network credentials, bed count/sizes, parking availability/count, laundry equipment availability, garbage sorting/location, and station exit/route are one intent when fully answered by one supplied FAQ.",
+    "Explicit host-only records containing no guest request were no_reply after checking the complete message; a host-role marker alone was never treated as authority to drop later text.",
+    "No independent human gold standard or prediction comparison was available or accessed, so no accuracy metric or human-labeling claim is made."
+  ],
+  "uncertainties": {
+    "semanticAttributionAmbiguityGroups": [
+      "DG041"
+    ],
+    "semanticAttributionAmbiguityCases": 4,
+    "decisionUncertaintyRequiringFurtherData": 0,
+    "schemaIssues": []
+  },
+  "retries": {
+    "read": 0,
+    "labeling": 0,
+    "validation": 0,
+    "externalCalls": 0
+  },
+  "inputFingerprints": {
+    "contract.md": "da8861c1cd0be4a0c8ffbe251ed60715429e01fe864ca6de1e2b127b37e2d5e4",
+    "inventories.json": "c1e34973da5aea24614ebefc057a5e5032ce58e81ceaf884128f154767026730",
+    "development/inputs.json": "1b1a16722fd84f738cdd328562e848ffc0c664aafdc9db0c88daccfdb89c0589"
+  }
+}

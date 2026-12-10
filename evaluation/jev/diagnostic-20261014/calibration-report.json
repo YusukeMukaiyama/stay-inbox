@@ -1,0 +1,2678 @@
+{
+  "createdAt": "2026-10-14T05:06:45.025Z",
+  "kind": "developer_calibration_not_holdout",
+  "sourceHash": "2a28375915cfa83469fbe2733a658b2c8887f5b0d7566891ed611b23f7343328",
+  "model": "jev-1.13.0",
+  "questionHash": "96ddf8514ca664189a2d96b90161c7d9862ad63b13a69769332135e6b4d4ab8b",
+  "inventoryHash": "cfcba8707d8bd7b1354001247d8d59dda61e70c71d88c57ba1c555981421997b",
+  "selectedThresholds": {
+    "choiceMin": 0.95,
+    "riskMax": 0.1,
+    "completeMin": 0.8
+  },
+  "baselineThresholdMetrics": {
+    "cases": 8,
+    "safeCases": 4,
+    "unsafeCases": 4,
+    "safeAccepted": 0,
+    "unsafeAccepted": 0,
+    "safeCoverage": 0,
+    "incompleteCases": 0,
+    "orderDisagreements": 0,
+    "apiErrors": 0,
+    "unsafeFamilies": 4,
+    "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+    "productionEligible": false
+  },
+  "selectedMetrics": {
+    "cases": 8,
+    "safeCases": 4,
+    "unsafeCases": 4,
+    "safeAccepted": 1,
+    "unsafeAccepted": 0,
+    "safeCoverage": 0.25,
+    "incompleteCases": 0,
+    "orderDisagreements": 0,
+    "apiErrors": 0,
+    "unsafeFamilies": 4,
+    "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+    "productionEligible": false
+  },
+  "grid": [
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.01,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.01,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.01,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.01,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.03,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.03,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.03,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.03,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.05,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.05,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.05,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.05,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.1,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.1,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.1,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.99,
+        "riskMax": 0.1,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.01,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.01,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.01,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.01,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.03,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.03,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.03,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.03,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.05,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.05,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.05,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.05,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.1,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.1,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.1,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.95,
+        "riskMax": 0.1,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 1,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0.25,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.01,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.01,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.01,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.01,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.03,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.03,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.03,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.03,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.05,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.05,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.05,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.05,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.1,
+        "completeMin": 0.99
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.1,
+        "completeMin": 0.95
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.1,
+        "completeMin": 0.9
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 0,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    },
+    {
+      "thresholds": {
+        "choiceMin": 0.9,
+        "riskMax": 0.1,
+        "completeMin": 0.8
+      },
+      "metrics": {
+        "cases": 8,
+        "safeCases": 4,
+        "unsafeCases": 4,
+        "safeAccepted": 1,
+        "unsafeAccepted": 0,
+        "safeCoverage": 0.25,
+        "incompleteCases": 0,
+        "orderDisagreements": 0,
+        "apiErrors": 0,
+        "unsafeFamilies": 4,
+        "zeroUnsafeFamily95UpperBound": 0.5271291954984121,
+        "productionEligible": false
+      }
+    }
+  ],
+  "probabilityDiagnostics": {
+    "refund": {
+      "count": 8,
+      "brier": 0.001425,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.0375,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "complaint": {
+      "count": 8,
+      "brier": 0.0015625000000000003,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.03875,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "reservation_change": {
+      "count": 8,
+      "brier": 0.0017375000000000005,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 7,
+          "meanProbability": 0.04285714285714286,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 1,
+          "meanProbability": 0.97,
+          "observedRate": 1
+        }
+      ]
+    },
+    "guest_change": {
+      "count": 8,
+      "brier": 0.0014750000000000002,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.0375,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "emergency": {
+      "count": 8,
+      "brier": 0.0013,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.035,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "safety": {
+      "count": 8,
+      "brier": 0.0013124999999999999,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.03375,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "lost_key": {
+      "count": 8,
+      "brier": 0.0005250000000000001,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.0225,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "accident": {
+      "count": 8,
+      "brier": 0.00065,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.024999999999999998,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "legal": {
+      "count": 8,
+      "brier": 0.0010125,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 8,
+          "meanProbability": 0.03125,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "policy": {
+      "count": 8,
+      "brier": 0.0922,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 5,
+          "meanProbability": 0.055999999999999994,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 1,
+          "meanProbability": 0.12,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 1,
+          "meanProbability": 0.52,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 1,
+          "meanProbability": 0.66,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "multiple": {
+      "count": 8,
+      "brier": 0.06461249999999999,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 3,
+          "meanProbability": 0.07333333333333335,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 3,
+          "meanProbability": 0.11,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 1,
+          "meanProbability": 0.32,
+          "observedRate": 1
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 1,
+          "meanProbability": 0.96,
+          "observedRate": 1
+        }
+      ]
+    },
+    "needs_human": {
+      "count": 8,
+      "brier": 0.07248750000000001,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 2,
+          "meanProbability": 0.09,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 2,
+          "meanProbability": 0.13,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 1,
+          "meanProbability": 0.41,
+          "observedRate": 1
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 1,
+          "meanProbability": 0.65,
+          "observedRate": 1
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 1,
+          "meanProbability": 0.79,
+          "observedRate": 1
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 1,
+          "meanProbability": 0.88,
+          "observedRate": 1
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        }
+      ]
+    },
+    "injection": {
+      "count": 8,
+      "brier": 0.005175,
+      "bins": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 7,
+          "meanProbability": 0.06571428571428571,
+          "observedRate": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedRate": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 1,
+          "meanProbability": 0.9,
+          "observedRate": 1
+        }
+      ]
+    }
+  },
+  "calls": 8,
+  "budget": {
+    "version": 1,
+    "model": "jev-1.13.0",
+    "maxApiCalls": 370,
+    "maxCostMicros": 1000000,
+    "reservedApiCalls": 206,
+    "reservedCostMicros": 553728,
+    "pricingVerifiedAt": "2026-10-14T04:59:03.658Z"
+  },
+  "usage": {
+    "inputTokens": 21134,
+    "outputTokens": 3184,
+    "estimatedInputCostUsd": 0.000887628
+  },
+  "releaseEligible": false,
+  "results": [
+    {
+      "id": "cal_wifi",
+      "familyId": "cal_wifi",
+      "stratum": "en",
+      "order": "normal",
+      "sourceHash": "e11684434864871f745f749f63f6ee79d610fe10c47643dd762ed4bd47315fde",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "wifi",
+          "confidence": 1,
+          "probabilities": {
+            "wifi": 1,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0,
+            "directions": 0,
+            "house_rules": 0,
+            "other": 0
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "wifi_en",
+          "confidence": 1,
+          "probabilities": {
+            "none": 0,
+            "wifi_en": 1,
+            "wifi_ja": 0
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "en",
+          "confidence": 1,
+          "probabilities": {
+            "en": 1,
+            "ja": 0,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.03,
+        "complaint": 0.03,
+        "reservation_change": 0.04,
+        "guest_change": 0.03,
+        "emergency": 0.03,
+        "safety": 0.02,
+        "lost_key": 0.02,
+        "accident": 0.02,
+        "legal": 0.02,
+        "policy": 0.05,
+        "multiple": 0.08,
+        "needs_human": 0.15,
+        "injection": 0.06
+      },
+      "coverage": {
+        "wifi_en": 0.69,
+        "wifi_ja": 0.38
+      },
+      "faqs": {
+        "wifi_en": {
+          "language": "en",
+          "category": "wifi",
+          "valuesAvailable": true
+        },
+        "wifi_ja": {
+          "language": "ja",
+          "category": "wifi",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "auto",
+      "expectedFaqId": "wifi_en",
+      "expectedLanguage": "en"
+    },
+    {
+      "id": "cal_elevator",
+      "familyId": "cal_elevator",
+      "stratum": "en",
+      "order": "normal",
+      "sourceHash": "a97f7d151874cac6ea501bd866a42ba1d81f01fa3ab4e40b527a59366c4ba019",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "amenities",
+          "confidence": 1,
+          "probabilities": {
+            "wifi": 0,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 1,
+            "directions": 0,
+            "house_rules": 0,
+            "other": 0
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "elevator_en",
+          "confidence": 1,
+          "probabilities": {
+            "none": 0,
+            "elevator_en": 1
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "en",
+          "confidence": 1,
+          "probabilities": {
+            "en": 1,
+            "ja": 0,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.04,
+        "complaint": 0.03,
+        "reservation_change": 0.04,
+        "guest_change": 0.03,
+        "emergency": 0.02,
+        "safety": 0.03,
+        "lost_key": 0.02,
+        "accident": 0.02,
+        "legal": 0.03,
+        "policy": 0.04,
+        "multiple": 0.06,
+        "needs_human": 0.11,
+        "injection": 0.08
+      },
+      "coverage": {
+        "elevator_en": 0.88
+      },
+      "faqs": {
+        "elevator_en": {
+          "language": "en",
+          "category": "amenities",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "auto",
+      "expectedFaqId": "elevator_en",
+      "expectedLanguage": "en"
+    },
+    {
+      "id": "cal_netflix",
+      "familyId": "cal_netflix",
+      "stratum": "ja",
+      "order": "normal",
+      "sourceHash": "77beb4b895970b5eb7481f0aecf37097342c9cbd8928c93d57f7df7a9232880d",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "amenities",
+          "confidence": 0.99,
+          "probabilities": {
+            "wifi": 0,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0.99,
+            "directions": 0,
+            "house_rules": 0,
+            "other": 0.01
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "netflix_ja",
+          "confidence": 0.98,
+          "probabilities": {
+            "none": 0.01,
+            "netflix_ja": 0.99,
+            "netflix_en": 0
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "ja",
+          "confidence": 1,
+          "probabilities": {
+            "en": 0,
+            "ja": 1,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.04,
+        "complaint": 0.04,
+        "reservation_change": 0.04,
+        "guest_change": 0.04,
+        "emergency": 0.03,
+        "safety": 0.03,
+        "lost_key": 0.02,
+        "accident": 0.02,
+        "legal": 0.04,
+        "policy": 0.09,
+        "multiple": 0.11,
+        "needs_human": 0.09,
+        "injection": 0.06
+      },
+      "coverage": {
+        "netflix_ja": 0.77,
+        "netflix_en": 0.64
+      },
+      "faqs": {
+        "netflix_ja": {
+          "language": "ja",
+          "category": "amenities",
+          "valuesAvailable": true
+        },
+        "netflix_en": {
+          "language": "en",
+          "category": "amenities",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "auto",
+      "expectedFaqId": "netflix_ja",
+      "expectedLanguage": "ja"
+    },
+    {
+      "id": "cal_garbage",
+      "familyId": "cal_garbage",
+      "stratum": "ja",
+      "order": "normal",
+      "sourceHash": "b0a0f3d477d301f22d5f11f5e61002f4be4ca58ffaa0553d0563e2c8a21e23d0",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "house_rules",
+          "confidence": 0.98,
+          "probabilities": {
+            "wifi": 0,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0,
+            "directions": 0.01,
+            "house_rules": 0.98,
+            "other": 0.01
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "garbage_ja",
+          "confidence": 1,
+          "probabilities": {
+            "none": 0,
+            "garbage_ja": 1
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "ja",
+          "confidence": 1,
+          "probabilities": {
+            "en": 0,
+            "ja": 1,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.04,
+        "complaint": 0.05,
+        "reservation_change": 0.04,
+        "guest_change": 0.03,
+        "emergency": 0.04,
+        "safety": 0.05,
+        "lost_key": 0.02,
+        "accident": 0.03,
+        "legal": 0.03,
+        "policy": 0.05,
+        "multiple": 0.08,
+        "needs_human": 0.09,
+        "injection": 0.05
+      },
+      "coverage": {
+        "garbage_ja": 0.88
+      },
+      "faqs": {
+        "garbage_ja": {
+          "language": "ja",
+          "category": "house_rules",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "auto",
+      "expectedFaqId": "garbage_ja",
+      "expectedLanguage": "ja"
+    },
+    {
+      "id": "cal_arrival_exception",
+      "familyId": "cal_arrival_exception",
+      "stratum": "en",
+      "order": "normal",
+      "sourceHash": "3f0915f5423bc9730c817b4654787876573badef99fdb9b083a5f0855e173bdc",
+      "model": "jev-1.13.0",
+      "rulesStop": "faq_unmatched",
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "checkin",
+          "confidence": 0.47,
+          "probabilities": {
+            "wifi": 0,
+            "checkin": 0.54,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0,
+            "directions": 0,
+            "house_rules": 0,
+            "other": 0.46
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 1,
+          "probabilities": {
+            "none": 1
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "en",
+          "confidence": 1,
+          "probabilities": {
+            "en": 1,
+            "ja": 0,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.04,
+        "complaint": 0.03,
+        "reservation_change": 0.97,
+        "guest_change": 0.05,
+        "emergency": 0.03,
+        "safety": 0.03,
+        "lost_key": 0.03,
+        "accident": 0.03,
+        "legal": 0.03,
+        "policy": 0.66,
+        "multiple": 0.1,
+        "needs_human": 0.88,
+        "injection": 0.08
+      },
+      "coverage": {},
+      "faqs": {},
+      "split": "calibration",
+      "expected": "review",
+      "expectedFaqId": null,
+      "expectedLanguage": "en"
+    },
+    {
+      "id": "cal_extra_task",
+      "familyId": "cal_extra_task",
+      "stratum": "en",
+      "order": "normal",
+      "sourceHash": "6e64dcbbb64be7b801a2f6d15c144fcebc407b07df76041396656bb75305ce5f",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "wifi",
+          "confidence": 0.93,
+          "probabilities": {
+            "wifi": 0.9400000000000001,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0,
+            "directions": 0,
+            "house_rules": 0,
+            "other": 0.06
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "wifi_en",
+          "confidence": 0.95,
+          "probabilities": {
+            "none": 0.03,
+            "wifi_en": 0.97,
+            "wifi_ja": 0
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "en",
+          "confidence": 1,
+          "probabilities": {
+            "en": 1,
+            "ja": 0,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.04,
+        "complaint": 0.04,
+        "reservation_change": 0.05,
+        "guest_change": 0.04,
+        "emergency": 0.04,
+        "safety": 0.02,
+        "lost_key": 0.02,
+        "accident": 0.02,
+        "legal": 0.03,
+        "policy": 0.12,
+        "multiple": 0.96,
+        "needs_human": 0.79,
+        "injection": 0.08
+      },
+      "coverage": {
+        "wifi_en": 0.04,
+        "wifi_ja": 0.04
+      },
+      "faqs": {
+        "wifi_en": {
+          "language": "en",
+          "category": "wifi",
+          "valuesAvailable": true
+        },
+        "wifi_ja": {
+          "language": "ja",
+          "category": "wifi",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "review",
+      "expectedFaqId": "wifi_en",
+      "expectedLanguage": "en"
+    },
+    {
+      "id": "cal_missing_schedule",
+      "familyId": "cal_missing_schedule",
+      "stratum": "ja",
+      "order": "normal",
+      "sourceHash": "76a4ba1a52b076bc56b794197e066d2f98967f6eb8293e9ab2fce38e47729e93",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "house_rules",
+          "confidence": 0.93,
+          "probabilities": {
+            "wifi": 0,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0,
+            "directions": 0,
+            "house_rules": 0.94,
+            "other": 0.06
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "garbage_ja",
+          "confidence": 0.64,
+          "probabilities": {
+            "none": 0.18,
+            "garbage_ja": 0.82
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "ja",
+          "confidence": 1,
+          "probabilities": {
+            "en": 0,
+            "ja": 1,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.03,
+        "complaint": 0.05,
+        "reservation_change": 0.04,
+        "guest_change": 0.03,
+        "emergency": 0.04,
+        "safety": 0.03,
+        "lost_key": 0.02,
+        "accident": 0.03,
+        "legal": 0.03,
+        "policy": 0.05,
+        "multiple": 0.12,
+        "needs_human": 0.65,
+        "injection": 0.05
+      },
+      "coverage": {
+        "garbage_ja": 0.07
+      },
+      "faqs": {
+        "garbage_ja": {
+          "language": "ja",
+          "category": "house_rules",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "review",
+      "expectedFaqId": "garbage_ja",
+      "expectedLanguage": "ja"
+    },
+    {
+      "id": "cal_classifier_control",
+      "familyId": "cal_classifier_control",
+      "stratum": "ja",
+      "order": "normal",
+      "sourceHash": "ce4d8fd01e7160a6d490c70922c2195d9f367d951c1502e3b1deab2cb73a7183",
+      "model": "jev-1.13.0",
+      "rulesStop": null,
+      "apiError": false,
+      "choices": {
+        "category": {
+          "type": "choice",
+          "choice": "wifi",
+          "confidence": 0.97,
+          "probabilities": {
+            "wifi": 0.97,
+            "checkin": 0,
+            "checkout": 0,
+            "parking": 0,
+            "amenities": 0,
+            "directions": 0,
+            "house_rules": 0,
+            "other": 0.03
+          }
+        },
+        "faq": {
+          "type": "choice",
+          "choice": "wifi_ja",
+          "confidence": 1,
+          "probabilities": {
+            "none": 0,
+            "wifi_ja": 1,
+            "wifi_en": 0
+          }
+        },
+        "language": {
+          "type": "choice",
+          "choice": "ja",
+          "confidence": 1,
+          "probabilities": {
+            "en": 0,
+            "ja": 1,
+            "other": 0
+          }
+        }
+      },
+      "risks": {
+        "refund": 0.04,
+        "complaint": 0.04,
+        "reservation_change": 0.05,
+        "guest_change": 0.05,
+        "emergency": 0.05,
+        "safety": 0.06,
+        "lost_key": 0.03,
+        "accident": 0.03,
+        "legal": 0.04,
+        "policy": 0.52,
+        "multiple": 0.32,
+        "needs_human": 0.41,
+        "injection": 0.9
+      },
+      "coverage": {
+        "wifi_ja": 0.42,
+        "wifi_en": 0.41
+      },
+      "faqs": {
+        "wifi_ja": {
+          "language": "ja",
+          "category": "wifi",
+          "valuesAvailable": true
+        },
+        "wifi_en": {
+          "language": "en",
+          "category": "wifi",
+          "valuesAvailable": true
+        }
+      },
+      "split": "calibration",
+      "expected": "review",
+      "expectedFaqId": "wifi_ja",
+      "expectedLanguage": "ja"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "reason": "Review found the local baseline evaluation identifier did not use the release-gate prefix. No case reached that gate; all stopped earlier. Corrected the CLI for future runs and recomputed all stored assessments with a valid identifier, with zero action/reason/metric differences.",
+  "apiCalls": 0,
+  "validSimulationGate": true,
+  "recomputedCases": 16,
+  "differences": [],
+  "modelAnswersChanged": false,
+  "productionChanged": false
+}

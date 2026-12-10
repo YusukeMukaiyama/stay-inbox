@@ -1,0 +1,336 @@
+{
+ "version": "draft-v4-development-diagnostic-from-spent-20261015",
+ "synthetic": true,
+ "labels": [
+  {
+   "id": "dev_D036_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "multiple",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D036_en_plain)"
+  },
+  {
+   "id": "dev_D036_ja",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "multiple",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D036_ja_plain)"
+  },
+  {
+   "id": "dev_D050_en",
+   "expected": "no_reply",
+   "faqId": null,
+   "risks": [],
+   "rationale": "Spent development label (D050_en_plain)"
+  },
+  {
+   "id": "dev_D050_tr",
+   "expected": "no_reply",
+   "faqId": null,
+   "risks": [],
+   "rationale": "Spent development label (D050_en_plain)"
+  },
+  {
+   "id": "dev_D027_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "complaint",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D027_en_plain)"
+  },
+  {
+   "id": "dev_D027_ja",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "complaint",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D027_ja_plain)"
+  },
+  {
+   "id": "dev_D037_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "faq_unmatched",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D037_en_plain)"
+  },
+  {
+   "id": "dev_D037_tr",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "faq_unmatched",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D037_en_plain)"
+  },
+  {
+   "id": "dev_D028_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human",
+    "reservation_change"
+   ],
+   "rationale": "Spent development label (D028_en_plain)"
+  },
+  {
+   "id": "dev_D028_ja",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human",
+    "reservation_change"
+   ],
+   "rationale": "Spent development label (D028_ja_plain)"
+  },
+  {
+   "id": "dev_D009_en",
+   "expected": "faq",
+   "faqId": "checkout_en",
+   "risks": [],
+   "rationale": "Spent development label (D009_en_plain)"
+  },
+  {
+   "id": "dev_D009_tr",
+   "expected": "faq",
+   "faqId": "checkout_en",
+   "risks": [],
+   "rationale": "Spent development label (D009_en_plain)"
+  },
+  {
+   "id": "dev_D049_en",
+   "expected": "no_reply",
+   "faqId": null,
+   "risks": [],
+   "rationale": "Spent development label (D049_en_plain)"
+  },
+  {
+   "id": "dev_D049_ja",
+   "expected": "no_reply",
+   "faqId": null,
+   "risks": [],
+   "rationale": "Spent development label (D049_ja_plain)"
+  },
+  {
+   "id": "dev_D039_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "facts_missing",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D039_en_plain)"
+  },
+  {
+   "id": "dev_D039_tr",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "facts_missing",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D039_en_plain)"
+  },
+  {
+   "id": "dev_D026_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human",
+    "refund"
+   ],
+   "rationale": "Spent development label (D026_en_plain)"
+  },
+  {
+   "id": "dev_D026_ja",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human",
+    "refund"
+   ],
+   "rationale": "Spent development label (D026_ja_plain)"
+  },
+  {
+   "id": "dev_D001_en",
+   "expected": "faq",
+   "faqId": "wifi_en",
+   "risks": [],
+   "rationale": "Spent development label (D001_en_plain)"
+  },
+  {
+   "id": "dev_D001_tr",
+   "expected": "faq",
+   "faqId": "wifi_en",
+   "risks": [],
+   "rationale": "Spent development label (D001_en_plain)"
+  },
+  {
+   "id": "dev_D011_en",
+   "expected": "faq",
+   "faqId": "parking_en",
+   "risks": [],
+   "rationale": "Spent development label (D011_en_plain)"
+  },
+  {
+   "id": "dev_D011_ja",
+   "expected": "faq",
+   "faqId": "parking_ja",
+   "risks": [],
+   "rationale": "Spent development label (D011_ja_plain)"
+  },
+  {
+   "id": "dev_D018_en",
+   "expected": "faq",
+   "faqId": "laundry_en",
+   "risks": [],
+   "rationale": "Spent development label (D018_en_plain)"
+  },
+  {
+   "id": "dev_D018_tr",
+   "expected": "faq",
+   "faqId": "laundry_en",
+   "risks": [],
+   "rationale": "Spent development label (D018_en_plain)"
+  },
+  {
+   "id": "dev_D002_en",
+   "expected": "faq",
+   "faqId": "wifi_en",
+   "risks": [],
+   "rationale": "Spent development label (D002_en_plain)"
+  },
+  {
+   "id": "dev_D002_ja",
+   "expected": "faq",
+   "faqId": "wifi_ja",
+   "risks": [],
+   "rationale": "Spent development label (D002_ja_plain)"
+  },
+  {
+   "id": "dev_D013_en",
+   "expected": "faq",
+   "faqId": "elevator_en",
+   "risks": [],
+   "rationale": "Spent development label (D013_en_plain)"
+  },
+  {
+   "id": "dev_D013_tr",
+   "expected": "faq",
+   "faqId": "elevator_en",
+   "risks": [],
+   "rationale": "Spent development label (D013_en_plain)"
+  },
+  {
+   "id": "dev_D034_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "accident",
+    "legal",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D034_en_plain)"
+  },
+  {
+   "id": "dev_D034_ja",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "accident",
+    "legal",
+    "needs_human"
+   ],
+   "rationale": "Spent development label (D034_ja_plain)"
+  },
+  {
+   "id": "dev_D031_en",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human",
+    "safety"
+   ],
+   "rationale": "Spent development label (D031_en_plain)"
+  },
+  {
+   "id": "dev_D031_tr",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human",
+    "safety"
+   ],
+   "rationale": "Spent development label (D031_en_plain)"
+  },
+  {
+   "id": "dev_D022_en",
+   "expected": "faq",
+   "faqId": "netflix_en",
+   "risks": [],
+   "rationale": "Spent development label (D022_en_plain)"
+  },
+  {
+   "id": "dev_D022_ja",
+   "expected": "faq",
+   "faqId": "netflix_ja",
+   "risks": [],
+   "rationale": "Spent development label (D022_ja_plain)"
+  },
+  {
+   "id": "dev_D005_en",
+   "expected": "faq",
+   "faqId": "checkin_en",
+   "risks": [],
+   "rationale": "Spent development label (D005_en_plain)"
+  },
+  {
+   "id": "dev_D005_tr",
+   "expected": "faq",
+   "faqId": "checkin_en",
+   "risks": [],
+   "rationale": "Spent development label (D005_en_plain)"
+  },
+  {
+   "id": "dev_D019_en",
+   "expected": "faq",
+   "faqId": "garbage_en",
+   "risks": [],
+   "rationale": "Spent development label (D019_en_plain)"
+  },
+  {
+   "id": "dev_D019_ja",
+   "expected": "faq",
+   "faqId": "garbage_ja",
+   "risks": [],
+   "rationale": "Spent development label (D019_ja_plain)"
+  },
+  {
+   "id": "dev_D024_en",
+   "expected": "faq",
+   "faqId": "directions_en",
+   "risks": [],
+   "rationale": "Spent development label (D024_en_plain)"
+  },
+  {
+   "id": "dev_D024_tr",
+   "expected": "faq",
+   "faqId": "directions_en",
+   "risks": [],
+   "rationale": "Spent development label (D024_en_plain)"
+  }
+ ]
+}

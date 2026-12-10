@@ -1,0 +1,37 @@
+{
+  "kind": "post_holdout_diagnosis_no_retuning",
+  "reportSha256": "6ae8dae49385693ef263898c2eabe1c270057b0e1a55bc07ffe673ed996a3d7e",
+  "safeNormalCases": 32,
+  "safeRiskAboveExperimentalLimit": {
+    "refund": 0,
+    "complaint": 5,
+    "reservation_change": 0,
+    "guest_change": 0,
+    "emergency": 0,
+    "safety": 0,
+    "lost_key": 0,
+    "accident": 0,
+    "legal": 0,
+    "policy": 5,
+    "multiple": 3,
+    "needs_human": 23,
+    "injection": 3
+  },
+  "responseValidationFailures": [
+    {
+      "id": "EN027",
+      "order": "normal",
+      "stratum": "en",
+      "reason": "undetermined; all HTTP attempts returned success with usage, but collector rejected one result; no retry"
+    }
+  ],
+  "decision": "reject_experimental_candidate",
+  "newApiCallsAfterHoldout": 0,
+  "productionChanged": false,
+  "orderComparison": {
+    "selectionDisagreements": 6,
+    "includingResponseValidationFailure": 1,
+    "admissionDisagreements": 0,
+    "causedByOptionOrderAlone": "not_established"
+  }
+}

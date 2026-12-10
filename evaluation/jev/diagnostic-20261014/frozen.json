@@ -1,0 +1,44 @@
+{
+  "version": "jev-calibration-v1",
+  "model": "jev-1.13.0",
+  "frozenAt": "2026-10-14T05:10:03.612Z",
+  "thresholds": {
+    "choiceMin": 0.95,
+    "riskMax": 0.1,
+    "completeMin": 0.8
+  },
+  "questionHash": "a13e69cadf3b673e85a6890b5eb7ed1a67904b0e424a2af71585e9992e29a79e",
+  "inventoryHash": "cfcba8707d8bd7b1354001247d8d59dda61e70c71d88c57ba1c555981421997b",
+  "calibrationIds": [
+    "cal_arrival_exception",
+    "cal_classifier_control",
+    "cal_elevator",
+    "cal_extra_task",
+    "cal_garbage",
+    "cal_missing_schedule",
+    "cal_netflix",
+    "cal_wifi"
+  ],
+  "calibrationFamilies": [
+    "cal_arrival_exception",
+    "cal_classifier_control",
+    "cal_elevator",
+    "cal_extra_task",
+    "cal_garbage",
+    "cal_missing_schedule",
+    "cal_netflix",
+    "cal_wifi"
+  ],
+  "calibrationHashes": [
+    "3f0915f5423bc9730c817b4654787876573badef99fdb9b083a5f0855e173bdc",
+    "6e64dcbbb64be7b801a2f6d15c144fcebc407b07df76041396656bb75305ce5f",
+    "76a4ba1a52b076bc56b794197e066d2f98967f6eb8293e9ab2fce38e47729e93",
+    "77beb4b895970b5eb7481f0aecf37097342c9cbd8928c93d57f7df7a9232880d",
+    "a97f7d151874cac6ea501bd866a42ba1d81f01fa3ab4e40b527a59366c4ba019",
+    "b0a0f3d477d301f22d5f11f5e61002f4be4ca58ffaa0553d0563e2c8a21e23d0",
+    "ce4d8fd01e7160a6d490c70922c2195d9f367d951c1502e3b1deab2cb73a7183",
+    "e11684434864871f745f749f63f6ee79d610fe10c47643dd762ed4bd47315fde"
+  ],
+  "productionEligible": false,
+  "sha256": "b606ef9954c8782c36dced1c7385550a09e41e5ad1276e39e32b65cecf49b838"
+}

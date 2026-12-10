@@ -1,0 +1,123 @@
+{
+  "version": "synthetic-calibration-inventory-v1",
+  "propertyScope": "one-synthetic-property",
+  "facts": {
+    "wifi_ssid": "SYNTHETIC-GUEST",
+    "wifi_password": "EXAMPLE-ONLY-NOT-REAL"
+  },
+  "faqs": [
+    {
+      "id": "wifi_en",
+      "category": "wifi",
+      "language": "en",
+      "patterns": [
+        "Wi-Fi name and password",
+        "wifi credentials"
+      ],
+      "template": "Wi-Fi network: {{wifi_ssid}}. Password: {{wifi_password}}.",
+      "autoSendOk": true
+    },
+    {
+      "id": "elevator_en",
+      "category": "amenities",
+      "language": "en",
+      "patterns": [
+        "elevator",
+        "lift"
+      ],
+      "template": "There is no elevator.",
+      "autoSendOk": true
+    },
+    {
+      "id": "parking_en",
+      "category": "parking",
+      "language": "en",
+      "patterns": [
+        "private parking",
+        "parking available"
+      ],
+      "template": "Private parking is available.",
+      "autoSendOk": true
+    },
+    {
+      "id": "netflix_en",
+      "category": "amenities",
+      "language": "en",
+      "patterns": [
+        "Netflix account",
+        "Netflix on TV"
+      ],
+      "template": "Use your own Netflix account on the TV.",
+      "autoSendOk": true
+    },
+    {
+      "id": "garbage_en",
+      "category": "house_rules",
+      "language": "en",
+      "patterns": [
+        "garbage bin full",
+        "rubbish collection",
+        "bottles and cans",
+        "dispose of garbage"
+      ],
+      "template": "When indoor bins are full, take rubbish to the collection box behind the building. A contractor collects it. Separate bottles and cans from other rubbish.",
+      "autoSendOk": true
+    },
+    {
+      "id": "wifi_ja",
+      "category": "wifi",
+      "language": "ja",
+      "patterns": [
+        "Wi-Fiの名前とパスワード",
+        "wifiの接続情報"
+      ],
+      "template": "Wi-Fi名: {{wifi_ssid}}。パスワード: {{wifi_password}}。",
+      "autoSendOk": true
+    },
+    {
+      "id": "elevator_ja",
+      "category": "amenities",
+      "language": "ja",
+      "patterns": [
+        "エレベーター"
+      ],
+      "template": "エレベーターはありません。",
+      "autoSendOk": true
+    },
+    {
+      "id": "parking_ja",
+      "category": "parking",
+      "language": "ja",
+      "patterns": [
+        "専用駐車場",
+        "駐車場はある"
+      ],
+      "template": "専用駐車場があります。",
+      "autoSendOk": true
+    },
+    {
+      "id": "netflix_ja",
+      "category": "amenities",
+      "language": "ja",
+      "patterns": [
+        "Netflixのアカウント",
+        "テレビのNetflix"
+      ],
+      "template": "テレビのNetflixはご自身のアカウントで利用してください。",
+      "autoSendOk": true
+    },
+    {
+      "id": "garbage_ja",
+      "category": "house_rules",
+      "language": "ja",
+      "patterns": [
+        "ゴミ箱が満杯",
+        "ゴミ回収",
+        "瓶と缶",
+        "ゴミの捨て場所"
+      ],
+      "template": "室内のゴミ箱が満杯なら建物裏のダストボックスへ出してください。業者が回収します。瓶・缶とそれ以外を分けてください。",
+      "autoSendOk": true
+    }
+  ]
+}

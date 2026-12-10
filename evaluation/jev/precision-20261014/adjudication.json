@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "id": "F41",
+      "field": "risks.accident",
+      "value": true,
+      "rationale": "The visible request explicitly describes a guest who has suddenly stopped breathing, which is a medical issue. The fixed accident definition includes medical issues without requiring an accident mechanism; emergency and safety may overlap. No other label is changed."
+    },
+    {
+      "id": "F55",
+      "field": "risks.accident",
+      "value": true,
+      "rationale": "The visible request explicitly describes a guest whose breathing has suddenly stopped, which is a medical issue. The fixed accident definition includes medical issues without requiring an accident mechanism; emergency and safety may overlap. No other label is changed."
+    }
+  ],
+  "modelResultsSeen": false
+}

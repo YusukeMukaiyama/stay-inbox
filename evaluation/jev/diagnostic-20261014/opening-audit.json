@@ -1,0 +1,11 @@
+{
+  "openedAt": "2026-10-14T05:07:39.391Z",
+  "candidateFrozenAt": "2026-10-14T05:06:45.023Z",
+  "frozenSha256": "fe04856f2ddde1383a0cf47661c541d5328f53b2f859baf4aebe7e5bc1f71677",
+  "caseCount": 64,
+  "authorId": "blind_case_author",
+  "reviewerId": "blind_label_reviewer",
+  "disputedCases": 15,
+  "disputedDecisionLabels": 0,
+  "disputedAtomicRiskCases": 11
+}

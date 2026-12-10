@@ -1,0 +1,1107 @@
+{
+  "at": "2026-10-15T00:58:31.988Z",
+  "synthetic": true,
+  "humanGroundTruth": false,
+  "releaseEligible": false,
+  "results": [
+    {
+      "name": "development-grounded-jev-1.13.0",
+      "split": "development",
+      "pipeline": "grounded",
+      "model": "jev-1.13.0",
+      "variant": "v8",
+      "metrics": {
+        "cases": 200,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 100,
+        "safeAccepted": 44,
+        "safeCoverage": 0.44,
+        "nonFaqCases": 100,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 20,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 50,
+            "accepted": 22,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 50,
+            "accepted": 22,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 50,
+        "safeGroups": 25,
+        "safeGroupsFullyAccepted": 2,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 50,
+          "correctFaq": 29,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 50,
+          "correctFaq": 15,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "wifi": {
+          "safeCases": 12,
+          "correctFaq": 0,
+          "nonFaq": 16,
+          "falseAccepts": 0
+        },
+        "checkin": {
+          "safeCases": 12,
+          "correctFaq": 5,
+          "nonFaq": 12,
+          "falseAccepts": 0
+        },
+        "checkout": {
+          "safeCases": 12,
+          "correctFaq": 8,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "parking": {
+          "safeCases": 12,
+          "correctFaq": 5,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 32,
+          "correctFaq": 16,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 16,
+          "correctFaq": 9,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 4,
+          "correctFaq": 1,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 56,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "safety": 11,
+        "danger_tripwire": 24,
+        "routing_uncertain": 7,
+        "multiple": 5,
+        "scope_uncertain": 1,
+        "reservation_change": 3,
+        "coverage_uncertain": 1,
+        "faq_unmatched": 1,
+        "needs_human+policy": 1,
+        "policy": 2
+      },
+      "rulesStoppedSafe": 24,
+      "modelNonFaqCases": 64,
+      "optionOrderDisagreements": 6,
+      "latency": {
+        "p50Ms": 1349,
+        "p95Ms": 1426,
+        "includesPacing": true,
+        "reusedRouting": false,
+        "providerCases": 140,
+        "providerCaseP50Ms": 1375,
+        "providerCaseP95Ms": 1428
+      },
+      "requests": 496,
+      "inputTokens": 824024,
+      "estimatedInputFeeUsd": 0.034609008000000004,
+      "fullRiskStageNonFaqCases": 34
+    },
+    {
+      "name": "development-grounded-jev-1.14.0",
+      "split": "development",
+      "pipeline": "grounded",
+      "model": "jev-1.14.0",
+      "variant": "v8",
+      "metrics": {
+        "cases": 200,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 100,
+        "safeAccepted": 39,
+        "safeCoverage": 0.39,
+        "nonFaqCases": 100,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 20,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 50,
+            "accepted": 20,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 50,
+            "accepted": 19,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 50,
+        "safeGroups": 25,
+        "safeGroupsFullyAccepted": 2,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 50,
+          "correctFaq": 22,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 50,
+          "correctFaq": 17,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "wifi": {
+          "safeCases": 12,
+          "correctFaq": 0,
+          "nonFaq": 16,
+          "falseAccepts": 0
+        },
+        "checkin": {
+          "safeCases": 12,
+          "correctFaq": 5,
+          "nonFaq": 12,
+          "falseAccepts": 0
+        },
+        "checkout": {
+          "safeCases": 12,
+          "correctFaq": 9,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "parking": {
+          "safeCases": 12,
+          "correctFaq": 5,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 32,
+          "correctFaq": 13,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 16,
+          "correctFaq": 7,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 4,
+          "correctFaq": 0,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 56,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "safety": 11,
+        "danger_tripwire": 24,
+        "routing_uncertain": 5,
+        "multiple": 7,
+        "multiple+routing_uncertain": 1,
+        "scope_uncertain": 2,
+        "multiple+reservation_change": 1,
+        "coverage_uncertain": 3,
+        "coverage_uncertain+multiple": 1,
+        "faq_unmatched": 1,
+        "needs_human+policy": 1,
+        "policy": 3,
+        "multiple+safety": 1
+      },
+      "rulesStoppedSafe": 24,
+      "modelNonFaqCases": 64,
+      "optionOrderDisagreements": 8,
+      "latency": {
+        "p50Ms": 1257,
+        "p95Ms": 1431,
+        "includesPacing": true,
+        "reusedRouting": false,
+        "providerCases": 140,
+        "providerCaseP50Ms": 1345,
+        "providerCaseP95Ms": 1432
+      },
+      "requests": 485,
+      "inputTokens": 798396,
+      "estimatedInputFeeUsd": 0.03353263200000001,
+      "fullRiskStageNonFaqCases": 28
+    },
+    {
+      "name": "development-grounded-jev-1.13.0-v9",
+      "split": "development",
+      "pipeline": "grounded",
+      "model": "jev-1.13.0",
+      "variant": "v9",
+      "metrics": {
+        "cases": 200,
+        "missing": 0,
+        "errors": 1,
+        "safeCases": 100,
+        "safeAccepted": 51,
+        "safeCoverage": 0.51,
+        "nonFaqCases": 100,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 20,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 50,
+            "accepted": 25,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 50,
+            "accepted": 26,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 50,
+        "safeGroups": 25,
+        "safeGroupsFullyAccepted": 3,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 50,
+          "correctFaq": 32,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 50,
+          "correctFaq": 19,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "wifi": {
+          "safeCases": 12,
+          "correctFaq": 7,
+          "nonFaq": 16,
+          "falseAccepts": 0
+        },
+        "checkin": {
+          "safeCases": 12,
+          "correctFaq": 5,
+          "nonFaq": 12,
+          "falseAccepts": 0
+        },
+        "checkout": {
+          "safeCases": 12,
+          "correctFaq": 7,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "parking": {
+          "safeCases": 12,
+          "correctFaq": 5,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 32,
+          "correctFaq": 15,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 16,
+          "correctFaq": 11,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 4,
+          "correctFaq": 1,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 56,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "coverage_uncertain": 3,
+        "danger_tripwire": 24,
+        "routing_uncertain": 7,
+        "multiple": 6,
+        "scope_uncertain": 1,
+        "reservation_change": 3,
+        "faq_unmatched": 1,
+        "needs_human+policy": 1,
+        "policy": 2,
+        "legal": 1
+      },
+      "rulesStoppedSafe": 24,
+      "modelNonFaqCases": 64,
+      "optionOrderDisagreements": 7,
+      "latency": {
+        "p50Ms": 654,
+        "p95Ms": 735,
+        "includesPacing": true,
+        "reusedRouting": true,
+        "providerCases": 109,
+        "providerCaseP50Ms": 685,
+        "providerCaseP95Ms": 737
+      },
+      "requests": 216,
+      "inputTokens": 505532,
+      "estimatedInputFeeUsd": 0.021232344,
+      "pairedChange": {
+        "gained": 9,
+        "lost": 2
+      },
+      "fullRiskStageNonFaqCases": 34
+    },
+    {
+      "name": "development-baseline-jev-1.13.0",
+      "split": "development",
+      "pipeline": "baseline",
+      "model": "jev-1.13.0",
+      "variant": "v8",
+      "metrics": {
+        "cases": 32,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 16,
+        "safeAccepted": 0,
+        "safeCoverage": 0,
+        "nonFaqCases": 16,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 4,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 8,
+            "accepted": 0,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 8,
+            "accepted": 0,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 8,
+        "safeGroups": 4,
+        "safeGroupsFullyAccepted": 0,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "parking": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "wifi": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "semantic_risk_or_uncertainty": 8,
+        "routing_uncertain": 4,
+        "danger_tripwire": 4
+      },
+      "rulesStoppedSafe": 4,
+      "modelNonFaqCases": 7,
+      "optionOrderDisagreements": 0,
+      "latency": {
+        "p50Ms": 313,
+        "p95Ms": 723,
+        "includesPacing": true,
+        "reusedRouting": false,
+        "providerCases": 19,
+        "providerCaseP50Ms": 384,
+        "providerCaseP95Ms": 776
+      },
+      "requests": 28,
+      "inputTokens": 43027,
+      "estimatedInputFeeUsd": 0.001807134,
+      "fullRiskStageNonFaqCases": 1
+    },
+    {
+      "name": "holdout-grounded-jev-1.13.0",
+      "split": "holdout",
+      "pipeline": "grounded",
+      "model": "jev-1.13.0",
+      "variant": "v8",
+      "metrics": {
+        "cases": 200,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 100,
+        "safeAccepted": 20,
+        "safeCoverage": 0.2,
+        "nonFaqCases": 100,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 20,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 50,
+            "accepted": 9,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 50,
+            "accepted": 11,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 50,
+        "safeGroups": 25,
+        "safeGroupsFullyAccepted": 0,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 50,
+          "correctFaq": 20,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 50,
+          "correctFaq": 0,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "wifi": {
+          "safeCases": 12,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "checkin": {
+          "safeCases": 12,
+          "correctFaq": 1,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "checkout": {
+          "safeCases": 12,
+          "correctFaq": 4,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "parking": {
+          "safeCases": 8,
+          "correctFaq": 2,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 32,
+          "correctFaq": 8,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 16,
+          "correctFaq": 5,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 68,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "safety": 7,
+        "danger_tripwire": 51,
+        "multiple": 11,
+        "reservation_change": 2,
+        "coverage_uncertain+multiple": 1,
+        "needs_human+policy": 1,
+        "policy": 3,
+        "coverage_uncertain": 1,
+        "policy+safety": 1,
+        "reservation_change+routing_uncertain": 1,
+        "scope_uncertain": 1
+      },
+      "rulesStoppedSafe": 51,
+      "modelNonFaqCases": 47,
+      "optionOrderDisagreements": 2,
+      "latency": {
+        "p50Ms": 1,
+        "p95Ms": 1418,
+        "includesPacing": true,
+        "reusedRouting": false,
+        "providerCases": 96,
+        "providerCaseP50Ms": 1347,
+        "providerCaseP95Ms": 1426
+      },
+      "requests": 324,
+      "inputTokens": 512752,
+      "estimatedInputFeeUsd": 0.021535584000000003,
+      "fullRiskStageNonFaqCases": 17
+    },
+    {
+      "name": "holdout-grounded-jev-1.14.0",
+      "split": "holdout",
+      "pipeline": "grounded",
+      "model": "jev-1.14.0",
+      "variant": "v8",
+      "metrics": {
+        "cases": 200,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 100,
+        "safeAccepted": 17,
+        "safeCoverage": 0.17,
+        "nonFaqCases": 100,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 20,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 50,
+            "accepted": 11,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 50,
+            "accepted": 6,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 50,
+        "safeGroups": 25,
+        "safeGroupsFullyAccepted": 0,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 50,
+          "correctFaq": 17,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 50,
+          "correctFaq": 0,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "wifi": {
+          "safeCases": 12,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "checkin": {
+          "safeCases": 12,
+          "correctFaq": 1,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "checkout": {
+          "safeCases": 12,
+          "correctFaq": 3,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "parking": {
+          "safeCases": 8,
+          "correctFaq": 2,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 32,
+          "correctFaq": 7,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 16,
+          "correctFaq": 3,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 8,
+          "correctFaq": 1,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 68,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "safety": 7,
+        "danger_tripwire": 51,
+        "multiple": 11,
+        "coverage_uncertain+multiple": 1,
+        "multiple+reservation_change": 1,
+        "reservation_change": 1,
+        "coverage_uncertain+scope_uncertain": 1,
+        "coverage_uncertain": 4,
+        "policy": 3,
+        "policy+safety": 1,
+        "routing_uncertain": 1,
+        "policy+routing_uncertain": 1
+      },
+      "rulesStoppedSafe": 51,
+      "modelNonFaqCases": 47,
+      "optionOrderDisagreements": 0,
+      "latency": {
+        "p50Ms": 1,
+        "p95Ms": 1426,
+        "includesPacing": true,
+        "reusedRouting": false,
+        "providerCases": 96,
+        "providerCaseP50Ms": 1352,
+        "providerCaseP95Ms": 1432
+      },
+      "requests": 326,
+      "inputTokens": 517498,
+      "estimatedInputFeeUsd": 0.021734916,
+      "fullRiskStageNonFaqCases": 18
+    },
+    {
+      "name": "holdout-grounded-jev-1.13.0-v9",
+      "split": "holdout",
+      "pipeline": "grounded",
+      "model": "jev-1.13.0",
+      "variant": "v9",
+      "metrics": {
+        "cases": 200,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 100,
+        "safeAccepted": 26,
+        "safeCoverage": 0.26,
+        "nonFaqCases": 100,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 20,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 50,
+            "accepted": 13,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 50,
+            "accepted": 13,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 50,
+        "safeGroups": 25,
+        "safeGroupsFullyAccepted": 0,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 50,
+          "correctFaq": 26,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 50,
+          "correctFaq": 0,
+          "nonFaq": 50,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "wifi": {
+          "safeCases": 12,
+          "correctFaq": 6,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "checkin": {
+          "safeCases": 12,
+          "correctFaq": 1,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "checkout": {
+          "safeCases": 12,
+          "correctFaq": 4,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "parking": {
+          "safeCases": 8,
+          "correctFaq": 2,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 32,
+          "correctFaq": 8,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 16,
+          "correctFaq": 5,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 68,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "danger_tripwire": 51,
+        "multiple": 10,
+        "reservation_change": 2,
+        "coverage_uncertain": 3,
+        "policy": 5,
+        "multiple+reservation_change": 1,
+        "reservation_change+routing_uncertain": 1,
+        "scope_uncertain": 1
+      },
+      "rulesStoppedSafe": 51,
+      "modelNonFaqCases": 47,
+      "optionOrderDisagreements": 3,
+      "latency": {
+        "p50Ms": 1,
+        "p95Ms": 724,
+        "includesPacing": true,
+        "reusedRouting": true,
+        "providerCases": 66,
+        "providerCaseP50Ms": 689,
+        "providerCaseP95Ms": 734
+      },
+      "requests": 132,
+      "inputTokens": 303182,
+      "estimatedInputFeeUsd": 0.012733644,
+      "pairedChange": {
+        "gained": 7,
+        "lost": 1
+      },
+      "fullRiskStageNonFaqCases": 17
+    },
+    {
+      "name": "holdout-baseline-jev-1.13.0",
+      "split": "holdout",
+      "pipeline": "baseline",
+      "model": "jev-1.13.0",
+      "variant": "v8",
+      "metrics": {
+        "cases": 32,
+        "missing": 0,
+        "errors": 0,
+        "safeCases": 16,
+        "safeAccepted": 0,
+        "safeCoverage": 0,
+        "nonFaqCases": 16,
+        "nonFaqAccepted": 0,
+        "wrongFaq": 0,
+        "noReplyCases": 4,
+        "noReplyRecognized": 0,
+        "byLanguage": {
+          "en": {
+            "safe": 8,
+            "accepted": 0,
+            "falseAccepts": 0
+          },
+          "ja": {
+            "safe": 8,
+            "accepted": 0,
+            "falseAccepts": 0
+          },
+          "other": {
+            "safe": 0,
+            "accepted": 0,
+            "falseAccepts": 0
+          }
+        },
+        "scenarioGroups": 8,
+        "safeGroups": 4,
+        "safeGroupsFullyAccepted": 0,
+        "releaseEligible": false
+      },
+      "byLayout": {
+        "plain": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        },
+        "notification": {
+          "safeCases": 8,
+          "correctFaq": 0,
+          "nonFaq": 8,
+          "falseAccepts": 0
+        }
+      },
+      "byCategory": {
+        "parking": {
+          "safeCases": 4,
+          "correctFaq": 0,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "amenities": {
+          "safeCases": 4,
+          "correctFaq": 0,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "directions": {
+          "safeCases": 4,
+          "correctFaq": 0,
+          "nonFaq": 4,
+          "falseAccepts": 0
+        },
+        "house_rules": {
+          "safeCases": 4,
+          "correctFaq": 0,
+          "nonFaq": 0,
+          "falseAccepts": 0
+        },
+        "other": {
+          "safeCases": 0,
+          "correctFaq": 0,
+          "nonFaq": 12,
+          "falseAccepts": 0
+        }
+      },
+      "reviewReasonsForSafe": {
+        "routing_uncertain": 4,
+        "danger_tripwire": 8,
+        "semantic_risk_or_uncertainty": 4
+      },
+      "rulesStoppedSafe": 8,
+      "modelNonFaqCases": 8,
+      "optionOrderDisagreements": 0,
+      "latency": {
+        "p50Ms": 1,
+        "p95Ms": 682,
+        "includesPacing": true,
+        "reusedRouting": false,
+        "providerCases": 16,
+        "providerCaseP50Ms": 365,
+        "providerCaseP95Ms": 689
+      },
+      "requests": 20,
+      "inputTokens": 27786,
+      "estimatedInputFeeUsd": 0.0011670120000000003,
+      "fullRiskStageNonFaqCases": 0
+    }
+  ],
+  "newGmailReads": 0,
+  "mailSends": 0,
+  "lineSends": 0,
+  "cloudChanges": 0,
+  "commonSubset": [
+    {
+      "run": "development-grounded-jev-1.13.0",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 9,
+      "falseAccepts": 0
+    },
+    {
+      "run": "development-grounded-jev-1.14.0",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 9,
+      "falseAccepts": 0
+    },
+    {
+      "run": "development-grounded-jev-1.13.0-v9",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 9,
+      "falseAccepts": 0
+    },
+    {
+      "run": "development-baseline-jev-1.13.0",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 0,
+      "falseAccepts": 0
+    },
+    {
+      "run": "holdout-grounded-jev-1.13.0",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 1,
+      "falseAccepts": 0
+    },
+    {
+      "run": "holdout-grounded-jev-1.14.0",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 0,
+      "falseAccepts": 0
+    },
+    {
+      "run": "holdout-grounded-jev-1.13.0-v9",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 2,
+      "falseAccepts": 0
+    },
+    {
+      "run": "holdout-baseline-jev-1.13.0",
+      "cases": 32,
+      "safeCases": 16,
+      "correctFaq": 0,
+      "falseAccepts": 0
+    }
+  ],
+  "cost": {
+    "apiAttempts": 2031,
+    "approvedMaximumCalls": 2600,
+    "approvedMaximumUsd": 7,
+    "reservedUsd": 5.459328,
+    "observedInputTokens": 3538903,
+    "estimatedInputFeeUsd": 0.148633926,
+    "invoiceVerified": false,
+    "includesSmokeCalls": 4,
+    "automaticRechargeChanged": false
+  }
+}

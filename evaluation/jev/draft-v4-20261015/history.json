@@ -1,0 +1,52 @@
+{
+ "note": "Superseded design iterations before the final code. Kept as records only; their stored answers use earlier question sets and are not re-decided by the current code.",
+ "runs": [
+  {
+   "name": "smoke-1",
+   "design": "all values hidden from the model; language asked to the model",
+   "cases": 3,
+   "readyCorrect": 1,
+   "requests": 6
+  },
+  {
+   "name": "smoke-2",
+   "design": "only private values hidden; language asked to the model",
+   "cases": 3,
+   "readyCorrect": 3,
+   "requests": 6
+  },
+  {
+   "name": "development-diagnostic-v4-initial",
+   "design": "all values hidden; language asked to the model; parser marker bug present",
+   "cases": 40,
+   "safe": 20,
+   "readyCorrect": 10,
+   "unsafe": 20,
+   "draftsOnUnsafe": 0,
+   "requests": 53
+  },
+  {
+   "name": "development-diagnostic-v5",
+   "design": "v5 rule question on 22 spent v4-holdout cases; the rule-question threshold was chosen from these answers",
+   "cases": 22,
+   "safe": 14,
+   "unsafe": 8,
+   "storedDecisions": {
+    "readyCorrect": 7,
+    "reviewDraftCorrect": 3,
+    "draftsOnUnsafe": 0,
+    "note": "rule question threshold 0.95 at run time"
+   },
+   "redecidedWithFinalRule": {
+    "readyCorrect": 10,
+    "reviewDraftCorrect": 4,
+    "draftsOnUnsafe": 0
+   },
+   "v4OnSameCases": {
+    "readyCorrect": 5,
+    "draftsOnUnsafe": 0
+   },
+   "requests": 44
+  }
+ ]
+}

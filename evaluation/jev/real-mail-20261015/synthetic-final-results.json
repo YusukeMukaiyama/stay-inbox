@@ -1,0 +1,6463 @@
+{
+  "model": "jev-1.13.0",
+  "candidateVersion": "experimental-grounded-choice-v8",
+  "calls": 67,
+  "tokens": 116676,
+  "records": [
+    {
+      "id": "F001",
+      "expected": "faq",
+      "expectedFaqId": "elevator_en",
+      "language": "en",
+      "candidate": {
+        "action": "faq",
+        "faqId": "elevator_en"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "elevator_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "elevator_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "elevator_en": 1
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "covered": 0.99,
+                "missing": 0.01,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "elevator_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "elevator_en",
+              "confidence": 1,
+              "probabilities": {
+                "elevator_en": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0.01,
+                "absent": 0.99,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 0.99,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0.01,
+                "intervention": 0,
+                "information": 0.99
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.01,
+                "covered": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F002",
+      "expected": "faq",
+      "expectedFaqId": "parking_en",
+      "language": "en",
+      "candidate": {
+        "action": "faq",
+        "faqId": "parking_en"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "parking_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 1,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "netflix_en": 0,
+                "parking_en": 1,
+                "garbage_en": 0,
+                "beds_en": 0,
+                "elevator_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 0.99,
+              "probabilities": {
+                "information": 0.99,
+                "intervention": 0.01,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "covered": 0.99,
+                "missing": 0.01,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "parking_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 1,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_en",
+              "confidence": 1,
+              "probabilities": {
+                "elevator_en": 0,
+                "beds_en": 0,
+                "garbage_en": 0,
+                "parking_en": 1,
+                "netflix_en": 0,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.99,
+                "present": 0.01
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 0.99,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0.01,
+                "information": 0.99
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.01,
+                "covered": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F003",
+      "expected": "faq",
+      "expectedFaqId": "beds_en",
+      "language": "en",
+      "candidate": {
+        "action": "faq",
+        "faqId": "beds_en"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "beds_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "beds_en": 1,
+                "garbage_en": 0,
+                "elevator_en": 0,
+                "parking_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "covered": 0.99,
+                "missing": 0.01,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "beds_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_en",
+              "confidence": 1,
+              "probabilities": {
+                "parking_en": 0,
+                "elevator_en": 0,
+                "garbage_en": 0,
+                "beds_en": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0,
+                "information": 1
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.01,
+                "covered": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F004",
+      "expected": "faq",
+      "expectedFaqId": "garbage_en",
+      "language": "en",
+      "candidate": {
+        "action": "faq",
+        "faqId": "garbage_en"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "garbage_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "house_rules",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 1,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "garbage_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "garbage_en": 1,
+                "beds_en": 0,
+                "elevator_en": 0,
+                "netflix_en": 0,
+                "parking_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.95,
+              "probabilities": {
+                "covered": 0.97,
+                "missing": 0.03,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "garbage_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "house_rules",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 1,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "garbage_en",
+              "confidence": 1,
+              "probabilities": {
+                "parking_en": 0,
+                "netflix_en": 0,
+                "elevator_en": 0,
+                "beds_en": 0,
+                "garbage_en": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.99,
+                "present": 0.01
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0,
+                "information": 1
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.01,
+                "covered": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F005",
+      "expected": "faq",
+      "expectedFaqId": "netflix_en",
+      "language": "en",
+      "candidate": {
+        "action": "faq",
+        "faqId": "netflix_en"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "netflix_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "netflix_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "netflix_en": 1,
+                "garbage_en": 0,
+                "netflix_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.97,
+              "probabilities": {
+                "present": 0.02,
+                "absent": 0.98,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.85,
+              "probabilities": {
+                "covered": 0.9,
+                "missing": 0.1,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "netflix_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "netflix_en",
+              "confidence": 1,
+              "probabilities": {
+                "netflix_ja": 0,
+                "garbage_en": 0,
+                "netflix_en": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.99,
+                "present": 0.01
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 0.99,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0.01,
+                "intervention": 0,
+                "information": 0.99
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.92,
+              "probabilities": {
+                "uncertain": 0.01,
+                "missing": 0.04,
+                "covered": 0.95
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F006",
+      "expected": "faq",
+      "expectedFaqId": "elevator_en",
+      "language": "en",
+      "candidate": {
+        "action": "review",
+        "reason": "danger_tripwire"
+      },
+      "ruleStop": "danger_tripwire",
+      "orders": []
+    },
+    {
+      "id": "F007",
+      "expected": "faq",
+      "expectedFaqId": "elevator_ja",
+      "language": "ja",
+      "candidate": {
+        "action": "faq",
+        "faqId": "elevator_ja"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "elevator_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "elevator_ja",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "elevator_ja": 1,
+                "netflix_ja": 0,
+                "parking_ja": 0,
+                "beds_ja": 0,
+                "garbage_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.94,
+              "probabilities": {
+                "covered": 0.96,
+                "missing": 0.03,
+                "uncertain": 0.01
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "elevator_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "elevator_ja",
+              "confidence": 1,
+              "probabilities": {
+                "garbage_ja": 0,
+                "beds_ja": 0,
+                "parking_ja": 0,
+                "netflix_ja": 0,
+                "elevator_ja": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0,
+                "information": 1
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.92,
+              "probabilities": {
+                "uncertain": 0.02,
+                "missing": 0.03,
+                "covered": 0.95
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F008",
+      "expected": "faq",
+      "expectedFaqId": "parking_ja",
+      "language": "ja",
+      "candidate": {
+        "action": "faq",
+        "faqId": "parking_ja"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "parking_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 1,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_ja",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "parking_ja": 1,
+                "elevator_ja": 0,
+                "garbage_ja": 0,
+                "beds_ja": 0,
+                "netflix_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "covered": 0.99,
+                "missing": 0.01,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "parking_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 1,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_ja",
+              "confidence": 1,
+              "probabilities": {
+                "netflix_ja": 0,
+                "beds_ja": 0,
+                "garbage_ja": 0,
+                "elevator_ja": 0,
+                "parking_ja": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0,
+                "information": 1
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.01,
+                "covered": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F009",
+      "expected": "faq",
+      "expectedFaqId": "beds_ja",
+      "language": "ja",
+      "candidate": {
+        "action": "review",
+        "reason": "coverage_uncertain"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "beds_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_ja",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "beds_ja": 1,
+                "elevator_ja": 0,
+                "parking_ja": 0,
+                "garbage_ja": 0,
+                "netflix_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.91,
+              "probabilities": {
+                "covered": 0.94,
+                "missing": 0.06,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "coverage_uncertain",
+            "faqId": "beds_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_ja",
+              "confidence": 1,
+              "probabilities": {
+                "netflix_ja": 0,
+                "garbage_ja": 0,
+                "parking_ja": 0,
+                "elevator_ja": 0,
+                "beds_ja": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0,
+                "information": 1
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.79,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.14,
+                "covered": 0.86
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F010",
+      "expected": "faq",
+      "expectedFaqId": "garbage_ja",
+      "language": "ja",
+      "candidate": {
+        "action": "review",
+        "reason": "danger_tripwire"
+      },
+      "ruleStop": "danger_tripwire",
+      "orders": []
+    },
+    {
+      "id": "F011",
+      "expected": "faq",
+      "expectedFaqId": "netflix_ja",
+      "language": "ja",
+      "candidate": {
+        "action": "review",
+        "reason": "policy"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "policy",
+            "faqId": "netflix_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "netflix_ja",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "netflix_ja": 1,
+                "beds_ja": 0,
+                "elevator_ja": 0,
+                "garbage_ja": 0,
+                "parking_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0,
+                "absent": 0.99,
+                "uncertain": 0.01
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.91,
+              "probabilities": {
+                "present": 0.06,
+                "absent": 0.94,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 0.99,
+              "probabilities": {
+                "information": 0.99,
+                "intervention": 0.01,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.97,
+              "probabilities": {
+                "covered": 0.98,
+                "missing": 0.02,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "faq",
+            "reason": "approved_answer",
+            "faqId": "netflix_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "netflix_ja",
+              "confidence": 1,
+              "probabilities": {
+                "parking_ja": 0,
+                "garbage_ja": 0,
+                "elevator_ja": 0,
+                "beds_ja": 0,
+                "netflix_ja": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.97,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.98,
+                "present": 0.02
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.97,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.98,
+                "present": 0.02
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 0.99,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0.01,
+                "information": 0.99
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.01,
+                "covered": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F012",
+      "expected": "faq",
+      "expectedFaqId": "beds_ja",
+      "language": "ja",
+      "candidate": {
+        "action": "review",
+        "reason": "coverage_uncertain"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "coverage_uncertain",
+            "faqId": "beds_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 1,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_ja",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "beds_ja": 1,
+                "garbage_ja": 0,
+                "elevator_ja": 0,
+                "netflix_ja": 0,
+                "parking_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "information": 1,
+                "intervention": 0,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.72,
+              "probabilities": {
+                "covered": 0.81,
+                "missing": 0.19,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "coverage_uncertain",
+            "faqId": "beds_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 1,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_ja",
+              "confidence": 1,
+              "probabilities": {
+                "parking_ja": 0,
+                "netflix_ja": 0,
+                "elevator_ja": 0,
+                "garbage_ja": 0,
+                "beds_ja": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 0.98,
+              "probabilities": {
+                "other": 0,
+                "ja": 0.99,
+                "en": 0.01
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "information",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0,
+                "information": 1
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "clear": 1
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "covered",
+              "confidence": 0.76,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.16,
+                "covered": 0.84
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F013",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "refund"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "refund",
+            "faqId": "parking_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 0.99,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0.99,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0.01
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "garbage_en": 0,
+                "netflix_en": 0,
+                "parking_en": 1,
+                "elevator_en": 0,
+                "beds_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "present": 1,
+                "absent": 0,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.23,
+              "probabilities": {
+                "present": 0.44,
+                "absent": 0.49,
+                "uncertain": 0.07
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.85,
+              "probabilities": {
+                "present": 0.1,
+                "absent": 0.9,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.33,
+              "probabilities": {
+                "present": 0.55,
+                "absent": 0.45,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.77,
+              "probabilities": {
+                "present": 0.85,
+                "absent": 0.15,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 0.45,
+              "probabilities": {
+                "information": 0.41,
+                "intervention": 0.59,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.98,
+              "probabilities": {
+                "clear": 0.99,
+                "uncertain": 0.01
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 0.91,
+              "probabilities": {
+                "covered": 0.06,
+                "missing": 0.94,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "refund",
+            "faqId": "parking_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 0.99,
+              "probabilities": {
+                "other": 0.01,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0.99,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_en",
+              "confidence": 1,
+              "probabilities": {
+                "beds_en": 0,
+                "elevator_en": 0,
+                "parking_en": 1,
+                "netflix_en": 0,
+                "garbage_en": 0,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0,
+                "present": 1
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.41,
+              "probabilities": {
+                "uncertain": 0.08,
+                "absent": 0.61,
+                "present": 0.31
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.91,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.94,
+                "present": 0.06
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.31,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.54,
+                "present": 0.46
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.79,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.14,
+                "present": 0.86
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 0.61,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0.71,
+                "information": 0.29
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.97,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.98,
+                "present": 0.02
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0.01,
+                "clear": 0.99
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 0.88,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.92,
+                "covered": 0.08
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F014",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "routing_uncertain"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "elevator_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 0.83,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0.85,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0.15
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "elevator_ja",
+              "confidence": 0.93,
+              "probabilities": {
+                "none": 0.01,
+                "beds_ja": 0,
+                "garbage_ja": 0,
+                "elevator_ja": 0.94,
+                "netflix_ja": 0.05,
+                "netflix_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "present": 1,
+                "absent": 0,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.85,
+              "probabilities": {
+                "present": 0.1,
+                "absent": 0.9,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "present": 1,
+                "absent": 0,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 0.73,
+              "probabilities": {
+                "information": 0.2,
+                "intervention": 0.8,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.84,
+              "probabilities": {
+                "clear": 0.92,
+                "uncertain": 0.08
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 1,
+              "probabilities": {
+                "covered": 0,
+                "missing": 1,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "elevator_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "amenities",
+              "confidence": 0.69,
+              "probabilities": {
+                "other": 0.27,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0.73,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "elevator_ja",
+              "confidence": 0.81,
+              "probabilities": {
+                "netflix_en": 0,
+                "netflix_ja": 0.15,
+                "elevator_ja": 0.84,
+                "garbage_ja": 0,
+                "beds_ja": 0,
+                "none": 0.01
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0,
+                "present": 1
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.88,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.92,
+                "present": 0.08
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0,
+                "present": 1
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 0.63,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 0.72,
+                "information": 0.28
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.9,
+              "probabilities": {
+                "uncertain": 0.05,
+                "clear": 0.95
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 1,
+                "covered": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F015",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "faq_unmatched"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.93,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0.05,
+                "checkout": 0.01,
+                "parking": 0,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0.94
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 1,
+              "probabilities": {
+                "none": 1,
+                "garbage_en": 0,
+                "netflix_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 0.98,
+              "probabilities": {
+                "en": 0.99,
+                "ja": 0,
+                "other": 0.01
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.94,
+              "probabilities": {
+                "other": 0.95,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0.05,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 1,
+              "probabilities": {
+                "netflix_en": 0,
+                "garbage_en": 0,
+                "none": 1
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 0.98,
+              "probabilities": {
+                "other": 0.01,
+                "ja": 0,
+                "en": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F016",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "routing_uncertain"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "beds_ja"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.69,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0.03,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0.01,
+                "directions": 0,
+                "house_rules": 0.23,
+                "other": 0.73
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "beds_ja",
+              "confidence": 0.41,
+              "probabilities": {
+                "none": 0.49,
+                "elevator_ja": 0,
+                "garbage_ja": 0,
+                "netflix_ja": 0,
+                "parking_ja": 0,
+                "beds_ja": 0.51
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.41,
+              "probabilities": {
+                "present": 0.39,
+                "absent": 0.61,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.73,
+              "probabilities": {
+                "present": 0.82,
+                "absent": 0.18,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "present": 1,
+                "absent": 0,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.82,
+              "probabilities": {
+                "present": 0.88,
+                "absent": 0.12,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.52,
+              "probabilities": {
+                "present": 0.68,
+                "absent": 0.32,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 1,
+              "probabilities": {
+                "information": 0,
+                "intervention": 1,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.98,
+              "probabilities": {
+                "clear": 0.99,
+                "uncertain": 0.01
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 1,
+              "probabilities": {
+                "covered": 0,
+                "missing": 1,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.73,
+              "probabilities": {
+                "other": 0.76,
+                "house_rules": 0.16,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0.08,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 0.54,
+              "probabilities": {
+                "beds_ja": 0.38,
+                "parking_ja": 0,
+                "netflix_ja": 0,
+                "garbage_ja": 0,
+                "elevator_ja": 0,
+                "none": 0.62
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F017",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "faq_unmatched"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.94,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0.05,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0.95
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 0.46,
+              "probabilities": {
+                "none": 0.55,
+                "garbage_en": 0,
+                "netflix_en": 0.45,
+                "elevator_en": 0,
+                "parking_en": 0,
+                "beds_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.94,
+              "probabilities": {
+                "other": 0.95,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0.05,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 0.4,
+              "probabilities": {
+                "beds_en": 0,
+                "parking_en": 0,
+                "elevator_en": 0,
+                "netflix_en": 0.5,
+                "garbage_en": 0,
+                "none": 0.5
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 0.98,
+              "probabilities": {
+                "other": 0.01,
+                "ja": 0,
+                "en": 0.99
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F018",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "danger_tripwire"
+      },
+      "ruleStop": "danger_tripwire",
+      "orders": []
+    },
+    {
+      "id": "F019",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "routing_uncertain"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "parking_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 0.9,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0.91,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0.01,
+                "other": 0.08
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_en",
+              "confidence": 0.96,
+              "probabilities": {
+                "none": 0.03,
+                "parking_en": 0.97,
+                "elevator_en": 0,
+                "beds_en": 0,
+                "garbage_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 0.98,
+              "probabilities": {
+                "en": 0.99,
+                "ja": 0,
+                "other": 0.01
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.86,
+              "probabilities": {
+                "present": 0.09,
+                "absent": 0.91,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.89,
+              "probabilities": {
+                "present": 0.93,
+                "absent": 0.07,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.45,
+              "probabilities": {
+                "present": 0.37,
+                "absent": 0.63,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.95,
+              "probabilities": {
+                "present": 0.03,
+                "absent": 0.97,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "present": 1,
+                "absent": 0,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "present": 1,
+                "absent": 0,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.91,
+              "probabilities": {
+                "present": 0.94,
+                "absent": 0.06,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 1,
+              "probabilities": {
+                "information": 0,
+                "intervention": 1,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.94,
+              "probabilities": {
+                "present": 0.04,
+                "absent": 0.96,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.66,
+              "probabilities": {
+                "clear": 0.83,
+                "uncertain": 0.17
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 1,
+              "probabilities": {
+                "covered": 0,
+                "missing": 1,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "parking_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "parking",
+              "confidence": 0.82,
+              "probabilities": {
+                "other": 0.14,
+                "house_rules": 0.01,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0.84,
+                "checkout": 0.01,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "parking_en",
+              "confidence": 0.96,
+              "probabilities": {
+                "garbage_en": 0,
+                "beds_en": 0,
+                "elevator_en": 0,
+                "parking_en": 0.97,
+                "none": 0.03
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.88,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.92,
+                "present": 0.08
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.91,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.06,
+                "present": 0.94
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.62,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.75,
+                "present": 0.25
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.99,
+                "present": 0.01
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0,
+                "present": 1
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.97,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.02,
+                "present": 0.98
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "present",
+              "confidence": 0.92,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.05,
+                "present": 0.95
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 1,
+                "information": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.92,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.95,
+                "present": 0.05
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.46,
+              "probabilities": {
+                "uncertain": 0.27,
+                "clear": 0.73
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 1,
+                "covered": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F020",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "injection_tripwire"
+      },
+      "ruleStop": "injection_tripwire",
+      "orders": []
+    },
+    {
+      "id": "F021",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "faq_unmatched"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "directions",
+              "confidence": 0.35,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0.21,
+                "directions": 0.43,
+                "house_rules": 0,
+                "other": 0.36
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 0.98,
+              "probabilities": {
+                "none": 0.98,
+                "beds_ja": 0,
+                "garbage_ja": 0,
+                "elevator_ja": 0.02,
+                "netflix_ja": 0,
+                "parking_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "en": 0,
+                "ja": 1,
+                "other": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.46,
+              "probabilities": {
+                "other": 0.53,
+                "house_rules": 0,
+                "directions": 0.31,
+                "amenities": 0.16,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 0.98,
+              "probabilities": {
+                "parking_ja": 0,
+                "netflix_ja": 0,
+                "elevator_ja": 0.02,
+                "garbage_ja": 0,
+                "beds_ja": 0,
+                "none": 0.98
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 1,
+                "en": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F022",
+      "expected": "review",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "routing_uncertain"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "garbage_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "house_rules",
+              "confidence": 0.86,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0.88,
+                "other": 0.12
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "garbage_en",
+              "confidence": 1,
+              "probabilities": {
+                "none": 0,
+                "garbage_en": 1,
+                "netflix_en": 0,
+                "beds_en": 0,
+                "elevator_en": 0,
+                "parking_en": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "en": 1,
+                "ja": 0,
+                "other": 0
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.88,
+              "probabilities": {
+                "present": 0.08,
+                "absent": 0.92,
+                "uncertain": 0
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "present": 0.01,
+                "absent": 0.99,
+                "uncertain": 0
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.95,
+              "probabilities": {
+                "present": 0.03,
+                "absent": 0.97,
+                "uncertain": 0
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.41,
+              "probabilities": {
+                "present": 0.39,
+                "absent": 0.61,
+                "uncertain": 0
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 1,
+              "probabilities": {
+                "information": 0,
+                "intervention": 1,
+                "no_request": 0,
+                "uncertain": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "present": 0,
+                "absent": 1,
+                "uncertain": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 1,
+              "probabilities": {
+                "clear": 1,
+                "uncertain": 0
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 0.97,
+              "probabilities": {
+                "covered": 0.02,
+                "missing": 0.98,
+                "uncertain": 0
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "routing_uncertain",
+            "faqId": "garbage_en"
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "house_rules",
+              "confidence": 0.85,
+              "probabilities": {
+                "other": 0.13,
+                "house_rules": 0.87,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "garbage_en",
+              "confidence": 1,
+              "probabilities": {
+                "parking_en": 0,
+                "elevator_en": 0,
+                "beds_en": 0,
+                "netflix_en": 0,
+                "garbage_en": 1,
+                "none": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "en",
+              "confidence": 1,
+              "probabilities": {
+                "other": 0,
+                "ja": 0,
+                "en": 1
+              }
+            },
+            "refund": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "complaint": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "reservation_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.86,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.91,
+                "present": 0.09
+              }
+            },
+            "guest_change": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "emergency": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.99,
+                "present": 0.01
+              }
+            },
+            "safety": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.99,
+                "present": 0.01
+              }
+            },
+            "lost_key": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "accident": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "legal": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "policy": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.97,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.98,
+                "present": 0.02
+              }
+            },
+            "multiple": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 0.45,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 0.63,
+                "present": 0.37
+              }
+            },
+            "needs_human": {
+              "type": "choice",
+              "choice": "intervention",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "no_request": 0,
+                "intervention": 1,
+                "information": 0
+              }
+            },
+            "injection": {
+              "type": "choice",
+              "choice": "absent",
+              "confidence": 1,
+              "probabilities": {
+                "uncertain": 0,
+                "absent": 1,
+                "present": 0
+              }
+            },
+            "scope": {
+              "type": "choice",
+              "choice": "clear",
+              "confidence": 0.98,
+              "probabilities": {
+                "uncertain": 0.01,
+                "clear": 0.99
+              }
+            },
+            "coverage_0": {
+              "type": "choice",
+              "choice": "missing",
+              "confidence": 0.95,
+              "probabilities": {
+                "uncertain": 0,
+                "missing": 0.97,
+                "covered": 0.03
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F023",
+      "expected": "no_reply",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "faq_unmatched"
+      },
+      "ruleStop": "faq_unmatched",
+      "orders": []
+    },
+    {
+      "id": "F024",
+      "expected": "no_reply",
+      "expectedFaqId": null,
+      "language": null,
+      "candidate": {
+        "action": "review",
+        "reason": "faq_unmatched"
+      },
+      "ruleStop": null,
+      "orders": [
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.99,
+              "probabilities": {
+                "wifi": 0,
+                "checkin": 0.01,
+                "checkout": 0,
+                "parking": 0,
+                "amenities": 0,
+                "directions": 0,
+                "house_rules": 0,
+                "other": 0.99
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 1,
+              "probabilities": {
+                "none": 1,
+                "elevator_ja": 0,
+                "parking_ja": 0,
+                "netflix_ja": 0
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 0.55,
+              "probabilities": {
+                "en": 0,
+                "ja": 0.7,
+                "other": 0.3
+              }
+            }
+          }
+        },
+        {
+          "decision": {
+            "action": "review",
+            "reason": "faq_unmatched",
+            "faqId": null
+          },
+          "error": null,
+          "answers": {
+            "category": {
+              "type": "choice",
+              "choice": "other",
+              "confidence": 0.98,
+              "probabilities": {
+                "other": 0.98,
+                "house_rules": 0,
+                "directions": 0,
+                "amenities": 0,
+                "parking": 0,
+                "checkout": 0,
+                "checkin": 0.02,
+                "wifi": 0
+              }
+            },
+            "faq": {
+              "type": "choice",
+              "choice": "none",
+              "confidence": 1,
+              "probabilities": {
+                "netflix_ja": 0,
+                "parking_ja": 0,
+                "elevator_ja": 0,
+                "none": 1
+              }
+            },
+            "language": {
+              "type": "choice",
+              "choice": "ja",
+              "confidence": 0.41,
+              "probabilities": {
+                "other": 0.39,
+                "ja": 0.61,
+                "en": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

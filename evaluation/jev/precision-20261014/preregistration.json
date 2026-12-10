@@ -1,0 +1,36 @@
+{
+  "version": "experimental-jev-human-v2",
+  "createdAt": "2026-10-14T06:29:28.346Z",
+  "inputHash": "bfacc5ff8285ad01bcf2a87079330458b75f6445845cfbc4833b2618c1f4fbe7",
+  "inventoryHash": "cfcba8707d8bd7b1354001247d8d59dda61e70c71d88c57ba1c555981421997b",
+  "code": {
+    "scripts/managed/precision.ts": "a0747038e446aecc1d0c52e7f4bc9ee9f2e1aff27bf3edbf7f0c35949cb9fe6e",
+    "scripts/managed/calibration-questions.ts": "1a5e4963c1baed1740ddec9b0384b2f5aa165872030fc07cc3031a282211a537",
+    "scripts/managed/calibration-runner.ts": "024996debec62643d5fc19bbff93b251895ef0a1cbbb710b5b1692af1db1d17a",
+    "scripts/managed/calibration.ts": "962a0f141412030e5fd2c75978de6a023ca79b479668ab1d6833201b3bbbe1d8",
+    "src/managed/jev.ts": "c77919ee2a035db7d68cd1acd075e37a858a5423653d95c463e171d4b20f7a8a",
+    "src/managed/safety.ts": "94723643cfd1ea7e1343270c9811c4c661eb76c11661539363d31007232aa34a"
+  },
+  "thresholds": {
+    "choiceMin": 0.95,
+    "riskMax": 0.1,
+    "completeMin": 0.8
+  },
+  "strict": {
+    "choiceMin": 0.99,
+    "riskMax": 0.01,
+    "completeMin": 0.99
+  },
+  "maximumRequests": 168,
+  "developmentRequests": 8,
+  "holdoutRequests": 128,
+  "productionBaselineMaximum": 32,
+  "selection": "Development only: zero unsafe admissions and no API errors, maximize correctly admitted safe cases; ties prefer baseline, then factual, then decomposed. If none viable, retain baseline. Thresholds fixed from previous development; no holdout tuning.",
+  "primary": "Selected variant on 64 fresh cases, both option orders must agree and pass. Report each single order separately, wrong FAQ/language as unsafe, and actual production v3 on SHA-selected 16-case common subset.",
+  "limitations": [
+    "Synthetic agent labels, no human ground truth",
+    "Three question variants packed together; production baseline evaluated separately",
+    "Maximum of atomic scores is a gate, not a calibrated union probability",
+    "No production model/policy deployment authorized"
+  ]
+}

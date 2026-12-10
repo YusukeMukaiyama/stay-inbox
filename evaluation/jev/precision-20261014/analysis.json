@@ -1,0 +1,12 @@
+{
+  "kind": "spent_diagnostic_analysis_not_holdout",
+  "safeNormalCases": 32,
+  "extraQuestionsAboveRiskThreshold": {
+    "human_factual": 22,
+    "human_action": 8,
+    "missing_source": 32
+  },
+  "needsHumanAboveRiskThreshold": 17,
+  "interpretation": "The added missing-source question rejects all safe examples at this cutoff, duplicating the existing per-FAQ complete coverage gate. Atomic decomposition alone did not improve admission. An exploratory action-only substitution yields 13/32 safe and 0/32 unsafe, but was proposed after opening these results; it is not independent evidence and is not adopted.",
+  "productionChanged": false
+}

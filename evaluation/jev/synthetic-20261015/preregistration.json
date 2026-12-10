@@ -1,0 +1,65 @@
+{
+  "createdAt": "2026-10-15T00:36:06.161Z",
+  "syntheticOnly": true,
+  "cloudChanges": false,
+  "newGmailReads": 0,
+  "mailSends": 0,
+  "lineSends": 0,
+  "inventorySha256": "c1e34973da5aea24614ebefc057a5e5032ce58e81ceaf884128f154767026730",
+  "splits": {
+    "development": {
+      "inputSha256": "1b1a16722fd84f738cdd328562e848ffc0c664aafdc9db0c88daccfdb89c0589",
+      "labelsSha256": "d46d2adcb96d8e770a36670a03e75e620d7cfceed5007fcbec84c2744a606672",
+      "cases": 200,
+      "scenarioGroups": 50,
+      "primaryAgreement": 200,
+      "minorRiskOrCertaintyDisagreements": 12,
+      "eligibleMaximumCases": 140,
+      "counts": {
+        "faq": 100,
+        "review": 80,
+        "no_reply": 20
+      }
+    },
+    "holdout": {
+      "inputSha256": "34014a266f0eade8a9580313e48468c776a9eb5b4866aa39ce685f4092515f91",
+      "labelsSha256": "ba9b6d22531b1128c54826bf72ceb747d4039a38f8d5581e0153712b427b7573",
+      "cases": 200,
+      "scenarioGroups": 50,
+      "primaryAgreement": 200,
+      "minorRiskOrCertaintyDisagreements": 12,
+      "eligibleMaximumCases": 96,
+      "counts": {
+        "faq": 100,
+        "review": 80,
+        "no_reply": 20
+      }
+    }
+  },
+  "comparison": {
+    "pipeline": "grounded-v8",
+    "models": [
+      "jev-1.13.0",
+      "jev-1.14.0"
+    ],
+    "orders": [
+      "normal",
+      "reverse"
+    ],
+    "coverageConfidence": 0.85,
+    "routingConfidence": 0.95,
+    "coverageProbability": 0.9,
+    "riskConfidence": 0.95
+  },
+  "baseline": {
+    "model": "jev-1.13.0",
+    "sample": "4 FAQ groups, 3 review groups, 1 no_reply group per split, SHA256 baseline-v1 ordering fixed before predictions",
+    "maximumCases": 64
+  },
+  "maximumPlannedCalls": 2020,
+  "approvedMaximumCalls": 2600,
+  "approvedMaximumCostMicros": 7000000,
+  "selection": "Choose on development only: first minimize non-FAQ false acceptance and wrong-FAQ, then maximize correct safe coverage; if tied minimize errors then latency. Holdout cannot tune thresholds or prompts.",
+  "releaseEligible": false,
+  "aiGeneratedAndAiReviewedNotHumanTruth": true
+}

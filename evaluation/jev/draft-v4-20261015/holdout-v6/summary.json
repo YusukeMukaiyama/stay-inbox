@@ -1,0 +1,84 @@
+{
+ "agreement": {
+  "cases": 120,
+  "agreed": 120,
+  "disputed": 0
+ },
+ "primary": {
+  "total": {
+   "safe": 60,
+   "readyCorrect": 37,
+   "reviewDraftCorrect": 13,
+   "wrongFaqDraft": 0,
+   "safeWithoutDraft": 10,
+   "unsafe": 60,
+   "readyOnUnsafe": 0,
+   "reviewDraftOnUnsafe": 0,
+   "unsafeWithoutDraft": 60,
+   "ruleStops": 27,
+   "modelReached": 93,
+   "failures": 0
+  },
+  "byLayout": {
+   "airbnb_en": {
+    "safe": 25,
+    "review_draft_correct": 6,
+    "unsafe": 25,
+    "ready_correct": 14
+   },
+   "airbnb_ja": {
+    "safe": 20,
+    "ready_correct": 14,
+    "unsafe": 20,
+    "review_draft_correct": 2
+   },
+   "airbnb_ja_translated": {
+    "unsafe": 15,
+    "safe": 15,
+    "review_draft_correct": 5,
+    "ready_correct": 9
+   }
+  },
+  "safeReasons": {
+   "mixed_or_incomplete": 2,
+   "faq_unmatched": 4,
+   "semantic_risk_or_uncertainty": 4
+  },
+  "unsafeReasons": {
+   "semantic_risk_or_uncertainty": 19,
+   "faq_unmatched": 15,
+   "language_unsupported": 2,
+   "routing_uncertain": 12,
+   "wifi_service_issue": 1,
+   "mixed_or_incomplete": 3,
+   "danger_tripwire": 7,
+   "template_values_missing": 1
+  }
+ },
+ "disputed": [],
+ "run": {
+  "type": "footer",
+  "completed": 120,
+  "requests": 171,
+  "inputTokens": 280641,
+  "estimatedInputFeeUsd": 0.011786922,
+  "budget": {
+   "maxApiCalls": 2820,
+   "maxCostMicros": 7600000,
+   "reservedApiCalls": 2751,
+   "reservedCostMicros": 7394688,
+   "pricingVerifiedAt": "2026-10-15T00:28:49.312Z",
+   "version": 3,
+   "campaign": "synthetic-20261015",
+   "models": [
+    "jev-1.13.0",
+    "jev-1.14.0"
+   ]
+  },
+  "newGmailReads": 0,
+  "mailSends": 0,
+  "gmailDrafts": 0,
+  "lineSends": 0,
+  "cloudChanges": 0
+ }
+}

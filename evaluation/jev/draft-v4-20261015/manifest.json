@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "synthetic": true,
+ "spent": true,
+ "humanGroundTruth": false,
+ "releaseEligible": false,
+ "note": "Fictional data only. The development diagnostic reuses spent 2026-10-15 development inputs and labels and was used to change the design. The holdout was written by a separate author context and labelled blind by a separate reviewer context (same base model), frozen with code, thresholds and analysis before one run. Not human ground truth and not real-mail accuracy. The v5 holdout (90 new cases, same authoring process) was frozen before one run; the v4 comparison applies the frozen v4 rules to the same answers without the added question. The v6 retrieval diagnostic re-runs 13 spent holdout cases whose v6 model input could not be projected from stored answers (5 FAQ cases that v6 newly retrieves and 8 non-FAQ cases offered different FAQs); it was frozen before one run and is a diagnostic, not an unseen evaluation. The v6 holdout (120 new cases, same authoring and blind-review process; written after the v6 code was committed) was frozen with both labels, the code and a written analysis plan before one run.",
+ "files": {
+  "history.json": "9442214d67f545c9ddd68ea3c85621dddc39c077c7550dfc9b5e9036832e6065",
+  "development/dataset.json": "2f9e1926ac8419cbd4ba559bd5281dc6338325bb25d9082d91faeb69100cd7b5",
+  "development/labels.json": "0d23c3f382b2a306f20d738f11fb94247b97d24715d91ee935701a23a6765966",
+  "development/rows.jsonl": "69d1c69d0c64972e05c92751d524e7bbebcb4cda945a71e2acff52f3c89541bb",
+  "development/summary.json": "c0a302fe41f5b22926fc91b6330158fc09e3037b835d02117da4f98464c103aa",
+  "holdout/dataset.json": "a8f4434692aac1c8fb0e6aef7b16b2842f2b0783dbe8cc123d1dc8a3460f7ba9",
+  "holdout/author-labels.json": "caf76099acc938740f9e302f2a4587611d25e9bb4a2819c9fb36a17acf30ec31",
+  "holdout/reviewer-labels.json": "0d8de7bc5fb831db20d407f0a7b09075d7943ec286700895ceee5afc1a28c3e1",
+  "holdout/labeling-policy.md": "479b26b1052a9d6a5d589f8f1642e05becdebf4ccb749f5a4b48d8e288352690",
+  "holdout/inventory-brief.md": "4402a2b05f2d2bd6524d132aa0dc9f528dfbae1ad341764584fe631f79f25755",
+  "holdout/freeze.json": "7f7b82f84bdc88adbc68e52215758bce8e5d6562ffb57ae6e6b137882b7d9021",
+  "holdout/opened.json": "ada63ab6100bdecf7d82ff6bbf0c6efe4f0e6fdae59a0a6ae42624c43d0bbc8e",
+  "holdout/rows.jsonl": "3cd7a0588fc3fa156cf3713fd0227eca117bd5fc6fc7c161b14f9951765b11e0",
+  "holdout/summary.json": "a9a10c20dd573da0dd23ca52ea129a6d98a9997f45e2cc25d46e98706f1446f3",
+  "holdout-v5/dataset.json": "4979874e66b1906d45f0491cae5365d8c3b0c6cecfb12f26d0b537959469f51f",
+  "holdout-v5/author-labels.json": "e16f6d42f52e30ef7feb5d3e8f710ff85f4ad6ad157d269ee9e2c524154c9dfd",
+  "holdout-v5/reviewer-labels.json": "5c5aff1025b78d51233c445679ea34228cf83333561d468a9d6f278918089477",
+  "holdout-v5/freeze.json": "dcef0ddf1b2c36bff036cc8e13c3d3fd62761bc2d2ee1c65050b38409fac1a0b",
+  "holdout-v5/opened.json": "2ffec5d8261503bd466f116bba551d635b3f8469a5dc29d638d74b70265fa3ec",
+  "holdout-v5/rows.jsonl": "09a442eb7d15c1716f7166de22e277f9626ea25de662a9020c142c7b514e163c",
+  "holdout-v5/summary.json": "053ecbb92312c9eb224e83d86b205aa76f08f592a8ecaece894d65e3a92f3821",
+  "diagnostic-v6/dataset.json": "1052f145e4ff6dd8ebd74e30901a67bf59005e56584eb64730a60fc36e3429f4",
+  "diagnostic-v6/author-labels.json": "fb347adb6f26f7354917e3fab1a5bbfbe05bc444a0a60e9604b2bc23b57874fd",
+  "diagnostic-v6/reviewer-labels.json": "3f0420164b7f682e8898537899eb21d8ff04f65f23dc36bbb21da51e92587d9c",
+  "diagnostic-v6/freeze.json": "82a777fc88a176df7bce6d862eb17f7dbf7ca5698526310df83bf75ad7654fa1",
+  "diagnostic-v6/opened.json": "8f92fb6c366fb1323589dbcdfd4cb189e0c9088fd0b82cda3c24f7e1418a315e",
+  "diagnostic-v6/rows.jsonl": "21ac381f86e5d118f097b4304a89543f25b791185e36bc41f088978fe22bed9d",
+  "diagnostic-v6/summary.json": "6976ce677c6c3bdda0f1892b582ce4e516c11e1cb141b377c7f6b73493483bd8",
+  "holdout-v6/dataset.json": "eb11d5b61731fba9f758e8765dfbc1103d113f583d54116f16b9c16a3a0fac61",
+  "holdout-v6/author-labels.json": "d36f4d7c5bd29939c33a926b40fb76deb29b634870a98d16d01b703b485ccedf",
+  "holdout-v6/reviewer-labels.json": "d8e3caf4d3826cff73f0d2aa6a01d7f59a50fc267184e4c88f886699a824df73",
+  "holdout-v6/analysis-plan.md": "dd39e51c2c98aa068b1614ed6bbf81e827dccf52c64981a0251e68a31a3e2387",
+  "holdout-v6/freeze.json": "93ad27c5bec45ee23851cf7ffa32c3dedaaf7c312ebabafa815e2205c5604c34",
+  "holdout-v6/opened.json": "76542976344aaef546394f71d8a33eb1aec712baa765125adf61dfa1602f4266",
+  "holdout-v6/rows.jsonl": "23321ca382aa47f628d650bfbc1fc58c9d57d99a09bc9d6b49e99933cfada208",
+  "holdout-v6/summary.json": "6e601f84016a5dbab10b18623c274955a1e580224932cf4fc3c60c924aaea7ac"
+ },
+ "runs": [
+  {
+   "name": "development-diagnostic-v4-final",
+   "dataset": "development/dataset.json",
+   "labels": "development/labels.json",
+   "rows": "development/rows.jsonl",
+   "summary": "development/summary.json",
+   "judgment": "managed-jev-draft-v4"
+  },
+  {
+   "name": "holdout-v4",
+   "dataset": "holdout/dataset.json",
+   "labels": "holdout/author-labels.json",
+   "secondLabels": "holdout/reviewer-labels.json",
+   "rows": "holdout/rows.jsonl",
+   "summary": "holdout/summary.json",
+   "judgment": "managed-jev-draft-v4"
+  },
+  {
+   "name": "holdout-v5",
+   "judgment": "managed-jev-draft-v5",
+   "comparison": "v4-counterfactual",
+   "dataset": "holdout-v5/dataset.json",
+   "labels": "holdout-v5/author-labels.json",
+   "secondLabels": "holdout-v5/reviewer-labels.json",
+   "rows": "holdout-v5/rows.jsonl",
+   "summary": "holdout-v5/summary.json"
+  },
+  {
+   "name": "diagnostic-v6-retrieval",
+   "judgment": "managed-jev-draft-v6",
+   "dataset": "diagnostic-v6/dataset.json",
+   "labels": "diagnostic-v6/author-labels.json",
+   "secondLabels": "diagnostic-v6/reviewer-labels.json",
+   "rows": "diagnostic-v6/rows.jsonl",
+   "summary": "diagnostic-v6/summary.json"
+  },
+  {
+   "name": "holdout-v6",
+   "judgment": "managed-jev-draft-v6",
+   "dataset": "holdout-v6/dataset.json",
+   "labels": "holdout-v6/author-labels.json",
+   "secondLabels": "holdout-v6/reviewer-labels.json",
+   "rows": "holdout-v6/rows.jsonl",
+   "summary": "holdout-v6/summary.json"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": "experimental-grounded-choice-v8",
+  "hashes": {
+    "scripts/managed/grounded-candidate.ts": "fb520b57ea285ec8a33dff0b589c9570698917e1c2efa5eeec3b1b002f8d8929",
+    "src/managed/jev.ts": "356374fc70cf3781c44f037a827d1fe2bfb62131b0cd32a13c7d13d401028db3",
+    "src/managed/choice-evidence.ts": "7cd9dc756c74c0bfad54b651b265bfc59bf5a1914184311fbf1b20bbd79d23fc",
+    "src/managed/safety.ts": "b3b0717a49c41a2eb5bdd01112c397ab958f84ceac755d56ed4d0fe103ce9659"
+  },
+  "thresholds": {
+    "routing": 0.95,
+    "risk": 0.95,
+    "coverageConfidence": 0.85,
+    "coverageProbability": 0.9
+  },
+  "orders": [
+    "normal",
+    "reverse"
+  ],
+  "fullContext": true,
+  "autoSendAuthorized": false,
+  "createdAt": "2026-10-14T17:15:53.589Z",
+  "selectionBasis": "V6 holdout retired; V7 clarified by cold audit before final24 inspected; final24 untouched",
+  "releaseEligible": false,
+  "productionPolicyChangedAfterEvaluation": "Deterministic urgency was tightened after these frozen runs. The experimental candidate is not used by the Worker.",
+  "dataSha256": "bcd1a26635a40501981a254a1ead3a68f64c6f5f01623e596b55db1e91181ddf",
+  "resultsSha256": "1aa41636a2fefc5267d42a12c9ba976774e1ecc12418f119d6fb1296459a04a5"
+}

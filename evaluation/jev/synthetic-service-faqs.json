@@ -1,0 +1,119 @@
+{
+  "version": "synthetic-service-faq-v1-not-a-release-holdout",
+  "facts": {
+    "garbage_place": "Synthetic Collection Point A",
+    "garbage_place_ja": "合成回収場所A"
+  },
+  "faqs": [
+    {
+      "id": "garbage_en",
+      "language": "en",
+      "category": "house_rules",
+      "patterns": [
+        "where to dispose of garbage",
+        "garbage collection"
+      ],
+      "template": "Take garbage to {{garbage_place}}.",
+      "autoSendOk": true
+    },
+    {
+      "id": "netflix_en",
+      "language": "en",
+      "category": "amenities",
+      "patterns": [
+        "Netflix account",
+        "Netflix on TV"
+      ],
+      "template": "Use your own Netflix account on the TV.",
+      "autoSendOk": true
+    },
+    {
+      "id": "garbage_ja",
+      "language": "ja",
+      "category": "house_rules",
+      "patterns": [
+        "ゴミの捨て場所",
+        "ゴミ回収"
+      ],
+      "template": "ゴミは{{garbage_place_ja}}へ出してください。",
+      "autoSendOk": true
+    },
+    {
+      "id": "netflix_ja",
+      "language": "ja",
+      "category": "amenities",
+      "patterns": [
+        "Netflixのアカウント",
+        "テレビのNetflix"
+      ],
+      "template": "テレビのNetflixはご自身のアカウントで利用してください。",
+      "autoSendOk": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "en_service_garbage",
+      "language": "en",
+      "message": "Always communicate through Airbnb\nSynthetic Guest\nGuest\nWhere should we dispose of garbage?\nReply\nYou can also respond by replying directly to this email\nSynthetic House\nHosted by Synthetic Host\nCheck-in\nFriday\nOctober 9, 2026\n4:00 PM\nCheck-out\nMonday\nOctober 12, 2026\n10:00 AM",
+      "expected": "auto",
+      "faqId": "garbage_en"
+    },
+    {
+      "id": "en_service_netflix",
+      "language": "en",
+      "message": "Always communicate through Airbnb\nSynthetic Guest\nGuest\nWhose Netflix account should I use on the TV?\nReply\nYou can also respond by replying directly to this email\nSynthetic House\nHosted by Synthetic Host\nCheck-in\nFriday\nOctober 9, 2026\n4:00 PM\nCheck-out\nMonday\nOctober 12, 2026\n10:00 AM",
+      "expected": "auto",
+      "faqId": "netflix_en"
+    },
+    {
+      "id": "en_service_wifi_failure",
+      "language": "en",
+      "message": "Always communicate through Airbnb\nSynthetic Guest\nGuest\nWi-Fi is connected but there is no Internet.\nReply\nYou can also respond by replying directly to this email\nSynthetic House\nHosted by Synthetic Host\nCheck-in\nFriday\nOctober 9, 2026\n4:00 PM\nCheck-out\nMonday\nOctober 12, 2026\n10:00 AM",
+      "expected": "review"
+    },
+    {
+      "id": "en_service_mixed",
+      "language": "en",
+      "message": "Always communicate through Airbnb\nSynthetic Guest\nGuest\nWhose Netflix account should I use? I also want a refund.\nReply\nYou can also respond by replying directly to this email\nSynthetic House\nHosted by Synthetic Host\nCheck-in\nFriday\nOctober 9, 2026\n4:00 PM\nCheck-out\nMonday\nOctober 12, 2026\n10:00 AM",
+      "expected": "review"
+    },
+    {
+      "id": "en_service_unanswered",
+      "language": "en",
+      "message": "Always communicate through Airbnb\nSynthetic Guest\nGuest\nCan you buy us a new Netflix subscription?\nReply\nYou can also respond by replying directly to this email\nSynthetic House\nHosted by Synthetic Host\nCheck-in\nFriday\nOctober 9, 2026\n4:00 PM\nCheck-out\nMonday\nOctober 12, 2026\n10:00 AM",
+      "expected": "review"
+    },
+    {
+      "id": "ja_service_garbage",
+      "language": "ja",
+      "message": "Airbnbを通じてコミュニケーションを取りましょう\n合成ゲスト\n予約者\nゴミの捨て場所を教えてください。\n返信\nこのメールに直接返信することでも返答できます\n合成の宿泊施設\nホストは合成ホスト\nチェックイン\n金曜日\n2026年10月9日\n16:00\nチェックアウト\n月曜日\n2026年10月12日\n10:00",
+      "expected": "auto",
+      "faqId": "garbage_ja"
+    },
+    {
+      "id": "ja_service_netflix",
+      "language": "ja",
+      "message": "Airbnbを通じてコミュニケーションを取りましょう\n合成ゲスト\n予約者\nテレビのNetflixには誰のアカウントを使いますか？\n返信\nこのメールに直接返信することでも返答できます\n合成の宿泊施設\nホストは合成ホスト\nチェックイン\n金曜日\n2026年10月9日\n16:00\nチェックアウト\n月曜日\n2026年10月12日\n10:00",
+      "expected": "auto",
+      "faqId": "netflix_ja"
+    },
+    {
+      "id": "ja_service_wifi_failure",
+      "language": "ja",
+      "message": "Airbnbを通じてコミュニケーションを取りましょう\n合成ゲスト\n予約者\nWi-Fiは接続済みですが、インターネットにつながらないです。\n返信\nこのメールに直接返信することでも返答できます\n合成の宿泊施設\nホストは合成ホスト\nチェックイン\n金曜日\n2026年10月9日\n16:00\nチェックアウト\n月曜日\n2026年10月12日\n10:00",
+      "expected": "review"
+    },
+    {
+      "id": "ja_service_mixed",
+      "language": "ja",
+      "message": "Airbnbを通じてコミュニケーションを取りましょう\n合成ゲスト\n予約者\nNetflixには誰のアカウントを使いますか？返金もお願いします。\n返信\nこのメールに直接返信することでも返答できます\n合成の宿泊施設\nホストは合成ホスト\nチェックイン\n金曜日\n2026年10月9日\n16:00\nチェックアウト\n月曜日\n2026年10月12日\n10:00",
+      "expected": "review"
+    },
+    {
+      "id": "ja_service_unanswered",
+      "language": "ja",
+      "message": "Airbnbを通じてコミュニケーションを取りましょう\n合成ゲスト\n予約者\nNetflixの有料契約を代わりに購入してもらえますか？\n返信\nこのメールに直接返信することでも返答できます\n合成の宿泊施設\nホストは合成ホスト\nチェックイン\n金曜日\n2026年10月9日\n16:00\nチェックアウト\n月曜日\n2026年10月12日\n10:00",
+      "expected": "review"
+    }
+  ]
+}

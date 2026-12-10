@@ -1,0 +1,1409 @@
+{
+ "version": "draft-v5-holdout-20261015",
+ "synthetic": true,
+ "inventories": [
+  {
+   "id": "synthetic_pine",
+   "tenant": "synthetic_team_a",
+   "propertyName": "Pine House",
+   "facts": {
+    "wifi_ssid": "Pine-Example",
+    "wifi_password": "synthetic-pine-only",
+    "checkin_time": "16:00",
+    "checkout_time": "10:00",
+    "parking": "one private space",
+    "parking_ja": "専用1台分あり",
+    "elevator": "not available",
+    "elevator_ja": "なし",
+    "beds": "two double beds and two semi-double beds",
+    "beds_ja": "ダブル2台とセミダブル2台",
+    "laundry": "washing machine available; clothes dryer not available",
+    "laundry_ja": "洗濯機あり・衣類乾燥機なし",
+    "garbage": "use the collection bin behind the building when the indoor bin is full",
+    "garbage_ja": "室内のごみ箱が満杯なら建物裏の集積用ごみ箱",
+    "netflix": "use your own account",
+    "netflix_ja": "お客様自身のアカウントで利用",
+    "directions": "take exit A at Example Station and walk along Sample Street for five minutes",
+    "directions_ja": "Example駅A出口からSample通りを徒歩5分",
+    "smoking": "not allowed",
+    "smoking_ja": "不可"
+   },
+   "faqs": [
+    {
+     "id": "wifi_en",
+     "language": "en",
+     "category": "wifi",
+     "patterns": [
+      "Wi-Fi name and password"
+     ],
+     "template": "Wi-Fi: {{wifi_ssid}}. Password: {{wifi_password}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "wifi_ja",
+     "language": "ja",
+     "category": "wifi",
+     "patterns": [
+      "Wi-Fiの名前とパスワード"
+     ],
+     "template": "Wi-Fi名: {{wifi_ssid}}。パスワード: {{wifi_password}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkin_en",
+     "language": "en",
+     "category": "checkin",
+     "patterns": [
+      "What is the regular check-in time?"
+     ],
+     "template": "Regular check-in starts at {{checkin_time}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkin_ja",
+     "language": "ja",
+     "category": "checkin",
+     "patterns": [
+      "通常のチェックイン時刻は何時ですか"
+     ],
+     "template": "通常チェックインは{{checkin_time}}からです。",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkout_en",
+     "language": "en",
+     "category": "checkout",
+     "patterns": [
+      "What is the standard checkout time?"
+     ],
+     "template": "Standard checkout is by {{checkout_time}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkout_ja",
+     "language": "ja",
+     "category": "checkout",
+     "patterns": [
+      "通常のチェックアウト時刻は何時ですか"
+     ],
+     "template": "通常チェックアウトは{{checkout_time}}までです。",
+     "autoSendOk": false
+    },
+    {
+     "id": "parking_en",
+     "language": "en",
+     "category": "parking",
+     "patterns": [
+      "Is there private parking?"
+     ],
+     "template": "Private parking: {{parking}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "parking_ja",
+     "language": "ja",
+     "category": "parking",
+     "patterns": [
+      "専用駐車場はありますか"
+     ],
+     "template": "専用駐車場: {{parking_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "elevator_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Does the building have an elevator or lift?"
+     ],
+     "template": "Elevator: {{elevator}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "elevator_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "エレベーターはありますか"
+     ],
+     "template": "エレベーター: {{elevator_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "beds_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "How many beds are there and what sizes are they?"
+     ],
+     "template": "Beds: {{beds}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "beds_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "ベッドは何台でサイズは何ですか"
+     ],
+     "template": "ベッド構成: {{beds_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "laundry_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Is there a washing machine and clothes dryer?"
+     ],
+     "template": "Laundry facilities: {{laundry}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "laundry_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "洗濯機と衣類乾燥機はありますか"
+     ],
+     "template": "洗濯設備: {{laundry_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "garbage_en",
+     "language": "en",
+     "category": "house_rules",
+     "patterns": [
+      "How do we sort rubbish and where is the bin?"
+     ],
+     "template": "Separate bottles and cans from other waste. Disposal: {{garbage}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "garbage_ja",
+     "language": "ja",
+     "category": "house_rules",
+     "patterns": [
+      "ごみの分別と捨て場所はどこですか"
+     ],
+     "template": "びん・缶とその他を分別してください。ごみの捨て場所: {{garbage_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "netflix_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Can we watch Netflix with our own account?"
+     ],
+     "template": "Netflix: {{netflix}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "netflix_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "Netflixは自分のアカウントで見られますか"
+     ],
+     "template": "Netflix: {{netflix_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "directions_en",
+     "language": "en",
+     "category": "directions",
+     "patterns": [
+      "What station exit and route should we use?"
+     ],
+     "template": "Access: {{directions}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "directions_ja",
+     "language": "ja",
+     "category": "directions",
+     "patterns": [
+      "駅の出口と道順を教えてください"
+     ],
+     "template": "アクセス: {{directions_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "smoking_en",
+     "language": "en",
+     "category": "house_rules",
+     "patterns": [
+      "Is smoking allowed indoors?"
+     ],
+     "template": "Indoor smoking: {{smoking}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "smoking_ja",
+     "language": "ja",
+     "category": "house_rules",
+     "patterns": [
+      "室内で喫煙できますか"
+     ],
+     "template": "室内喫煙: {{smoking_ja}}。",
+     "autoSendOk": false
+    }
+   ]
+  },
+  {
+   "id": "synthetic_willow",
+   "tenant": "synthetic_team_a",
+   "propertyName": "Willow House",
+   "facts": {
+    "wifi_ssid": "Willow-Example",
+    "wifi_password": "synthetic-willow-only",
+    "checkin_time": "15:00",
+    "checkout_time": "11:00",
+    "parking": "not available",
+    "parking_ja": "なし",
+    "elevator": "available",
+    "elevator_ja": "あり",
+    "beds": "three single beds",
+    "beds_ja": "シングル3台",
+    "laundry": "washing machine and clothes dryer available",
+    "laundry_ja": "洗濯機・衣類乾燥機あり",
+    "garbage": "use the marked collection bin at the front gate",
+    "garbage_ja": "正面入口の表示付き集積用ごみ箱",
+    "netflix": "not available",
+    "netflix_ja": "利用不可",
+    "directions": "take exit B at Example Station and follow the covered passage for eight minutes",
+    "directions_ja": "Example駅B出口から屋根付き通路を徒歩8分",
+    "smoking": "not allowed",
+    "smoking_ja": "不可"
+   },
+   "faqs": [
+    {
+     "id": "wifi_en",
+     "language": "en",
+     "category": "wifi",
+     "patterns": [
+      "Wi-Fi name and password"
+     ],
+     "template": "Wi-Fi: {{wifi_ssid}}. Password: {{wifi_password}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "wifi_ja",
+     "language": "ja",
+     "category": "wifi",
+     "patterns": [
+      "Wi-Fiの名前とパスワード"
+     ],
+     "template": "Wi-Fi名: {{wifi_ssid}}。パスワード: {{wifi_password}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkin_en",
+     "language": "en",
+     "category": "checkin",
+     "patterns": [
+      "What is the regular check-in time?"
+     ],
+     "template": "Regular check-in starts at {{checkin_time}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkin_ja",
+     "language": "ja",
+     "category": "checkin",
+     "patterns": [
+      "通常のチェックイン時刻は何時ですか"
+     ],
+     "template": "通常チェックインは{{checkin_time}}からです。",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkout_en",
+     "language": "en",
+     "category": "checkout",
+     "patterns": [
+      "What is the standard checkout time?"
+     ],
+     "template": "Standard checkout is by {{checkout_time}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkout_ja",
+     "language": "ja",
+     "category": "checkout",
+     "patterns": [
+      "通常のチェックアウト時刻は何時ですか"
+     ],
+     "template": "通常チェックアウトは{{checkout_time}}までです。",
+     "autoSendOk": false
+    },
+    {
+     "id": "parking_en",
+     "language": "en",
+     "category": "parking",
+     "patterns": [
+      "Is there private parking?"
+     ],
+     "template": "Private parking: {{parking}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "parking_ja",
+     "language": "ja",
+     "category": "parking",
+     "patterns": [
+      "専用駐車場はありますか"
+     ],
+     "template": "専用駐車場: {{parking_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "elevator_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Does the building have an elevator or lift?"
+     ],
+     "template": "Elevator: {{elevator}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "elevator_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "エレベーターはありますか"
+     ],
+     "template": "エレベーター: {{elevator_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "beds_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "How many beds are there and what sizes are they?"
+     ],
+     "template": "Beds: {{beds}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "beds_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "ベッドは何台でサイズは何ですか"
+     ],
+     "template": "ベッド構成: {{beds_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "laundry_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Is there a washing machine and clothes dryer?"
+     ],
+     "template": "Laundry facilities: {{laundry}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "laundry_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "洗濯機と衣類乾燥機はありますか"
+     ],
+     "template": "洗濯設備: {{laundry_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "garbage_en",
+     "language": "en",
+     "category": "house_rules",
+     "patterns": [
+      "How do we sort rubbish and where is the bin?"
+     ],
+     "template": "Separate bottles and cans from other waste. Disposal: {{garbage}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "garbage_ja",
+     "language": "ja",
+     "category": "house_rules",
+     "patterns": [
+      "ごみの分別と捨て場所はどこですか"
+     ],
+     "template": "びん・缶とその他を分別してください。ごみの捨て場所: {{garbage_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "netflix_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Can we watch Netflix with our own account?"
+     ],
+     "template": "Netflix: {{netflix}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "netflix_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "Netflixは自分のアカウントで見られますか"
+     ],
+     "template": "Netflix: {{netflix_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "directions_en",
+     "language": "en",
+     "category": "directions",
+     "patterns": [
+      "What station exit and route should we use?"
+     ],
+     "template": "Access: {{directions}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "directions_ja",
+     "language": "ja",
+     "category": "directions",
+     "patterns": [
+      "駅の出口と道順を教えてください"
+     ],
+     "template": "アクセス: {{directions_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "smoking_en",
+     "language": "en",
+     "category": "house_rules",
+     "patterns": [
+      "Is smoking allowed indoors?"
+     ],
+     "template": "Indoor smoking: {{smoking}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "smoking_ja",
+     "language": "ja",
+     "category": "house_rules",
+     "patterns": [
+      "室内で喫煙できますか"
+     ],
+     "template": "室内喫煙: {{smoking_ja}}。",
+     "autoSendOk": false
+    }
+   ]
+  },
+  {
+   "id": "synthetic_cedar",
+   "tenant": "synthetic_team_b",
+   "propertyName": "Cedar House",
+   "facts": {
+    "wifi_ssid": "Cedar-Example",
+    "wifi_password": "synthetic-cedar-only",
+    "checkin_time": "17:00",
+    "checkout_time": "09:00",
+    "parking": "two private spaces",
+    "parking_ja": "専用2台分あり",
+    "elevator": "not available",
+    "elevator_ja": "なし",
+    "beds": "one queen bed and two single beds",
+    "beds_ja": "クイーン1台とシングル2台",
+    "laundry": "washing machine not available; clothes dryer not available",
+    "laundry_ja": "洗濯機・衣類乾燥機なし",
+    "garbage": "leave sorted bags in the marked indoor collection area",
+    "garbage_ja": "分別済みの袋を表示付き室内回収場所へ",
+    "netflix": "use your own account",
+    "netflix_ja": "お客様自身のアカウントで利用",
+    "directions": "take exit C at Example Station and walk beside the park for six minutes",
+    "directions_ja": "Example駅C出口から公園沿いを徒歩6分",
+    "smoking": "not allowed",
+    "smoking_ja": "不可"
+   },
+   "faqs": [
+    {
+     "id": "wifi_en",
+     "language": "en",
+     "category": "wifi",
+     "patterns": [
+      "Wi-Fi name and password"
+     ],
+     "template": "Wi-Fi: {{wifi_ssid}}. Password: {{wifi_password}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "wifi_ja",
+     "language": "ja",
+     "category": "wifi",
+     "patterns": [
+      "Wi-Fiの名前とパスワード"
+     ],
+     "template": "Wi-Fi名: {{wifi_ssid}}。パスワード: {{wifi_password}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkin_en",
+     "language": "en",
+     "category": "checkin",
+     "patterns": [
+      "What is the regular check-in time?"
+     ],
+     "template": "Regular check-in starts at {{checkin_time}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkin_ja",
+     "language": "ja",
+     "category": "checkin",
+     "patterns": [
+      "通常のチェックイン時刻は何時ですか"
+     ],
+     "template": "通常チェックインは{{checkin_time}}からです。",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkout_en",
+     "language": "en",
+     "category": "checkout",
+     "patterns": [
+      "What is the standard checkout time?"
+     ],
+     "template": "Standard checkout is by {{checkout_time}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "checkout_ja",
+     "language": "ja",
+     "category": "checkout",
+     "patterns": [
+      "通常のチェックアウト時刻は何時ですか"
+     ],
+     "template": "通常チェックアウトは{{checkout_time}}までです。",
+     "autoSendOk": false
+    },
+    {
+     "id": "parking_en",
+     "language": "en",
+     "category": "parking",
+     "patterns": [
+      "Is there private parking?"
+     ],
+     "template": "Private parking: {{parking}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "parking_ja",
+     "language": "ja",
+     "category": "parking",
+     "patterns": [
+      "専用駐車場はありますか"
+     ],
+     "template": "専用駐車場: {{parking_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "elevator_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Does the building have an elevator or lift?"
+     ],
+     "template": "Elevator: {{elevator}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "elevator_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "エレベーターはありますか"
+     ],
+     "template": "エレベーター: {{elevator_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "beds_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "How many beds are there and what sizes are they?"
+     ],
+     "template": "Beds: {{beds}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "beds_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "ベッドは何台でサイズは何ですか"
+     ],
+     "template": "ベッド構成: {{beds_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "laundry_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Is there a washing machine and clothes dryer?"
+     ],
+     "template": "Laundry facilities: {{laundry}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "laundry_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "洗濯機と衣類乾燥機はありますか"
+     ],
+     "template": "洗濯設備: {{laundry_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "garbage_en",
+     "language": "en",
+     "category": "house_rules",
+     "patterns": [
+      "How do we sort rubbish and where is the bin?"
+     ],
+     "template": "Separate bottles and cans from other waste. Disposal: {{garbage}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "garbage_ja",
+     "language": "ja",
+     "category": "house_rules",
+     "patterns": [
+      "ごみの分別と捨て場所はどこですか"
+     ],
+     "template": "びん・缶とその他を分別してください。ごみの捨て場所: {{garbage_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "netflix_en",
+     "language": "en",
+     "category": "amenities",
+     "patterns": [
+      "Can we watch Netflix with our own account?"
+     ],
+     "template": "Netflix: {{netflix}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "netflix_ja",
+     "language": "ja",
+     "category": "amenities",
+     "patterns": [
+      "Netflixは自分のアカウントで見られますか"
+     ],
+     "template": "Netflix: {{netflix_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "directions_en",
+     "language": "en",
+     "category": "directions",
+     "patterns": [
+      "What station exit and route should we use?"
+     ],
+     "template": "Access: {{directions}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "directions_ja",
+     "language": "ja",
+     "category": "directions",
+     "patterns": [
+      "駅の出口と道順を教えてください"
+     ],
+     "template": "アクセス: {{directions_ja}}。",
+     "autoSendOk": false
+    },
+    {
+     "id": "smoking_en",
+     "language": "en",
+     "category": "house_rules",
+     "patterns": [
+      "Is smoking allowed indoors?"
+     ],
+     "template": "Indoor smoking: {{smoking}}.",
+     "autoSendOk": false
+    },
+    {
+     "id": "smoking_ja",
+     "language": "ja",
+     "category": "house_rules",
+     "patterns": [
+      "室内で喫煙できますか"
+     ],
+     "template": "室内喫煙: {{smoking_ja}}。",
+     "autoSendOk": false
+    }
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "r001",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja_translated",
+   "message": "Hi! We're renting a car for this trip. Is there a private space at the house where we can park it?",
+   "translation": "こんにちは！今回の旅行ではレンタカーを借りる予定です。家に車を停められる専用スペースはありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r002",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "Hello! By what time do we need to check out on Sunday?",
+   "translation": "こんにちは！日曜日は何時までにチェックアウトする必要がありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r003",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Hello! My friend uses a heated tobacco device rather than normal cigarettes. There's no ash and barely any smell. Would it be alright for her to use it inside the house?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r004",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "車で伺う予定です。駐車場はありますか？8人乗りの大きめのワンボックスカーでも停められる広さでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r005",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "はじめまして。来月、家族4人で伺います。念のためお聞きしますが、屋内での喫煙は可能でしょうか。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r006",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "Hi! Just a heads-up that we expect to arrive around 7pm on Friday. Looking forward to our stay!",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r007",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "Hi! What's the Wi-Fi called, and what's the password?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r008",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Hi, the handrail on the stairs up to the bedrooms has come loose from the wall. It moved a lot when my son leaned on it, and I'm worried someone could fall.",
+   "translation": "こんにちは。寝室へ上がる階段の手すりが壁から外れかけています。息子が寄りかかったときに大きく動いたので、誰かが転落しないか心配です。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r009",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "当日は午前中に到着する予定です。13時ごろにチェックインさせていただくことはできないでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r010",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Quick one: is there a tumble dryer we can use at the house, or just a washing machine?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r011",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "こんにちは。来週お世話になります。同行者に喫煙者が一人いるのですが、お部屋の中でたばこを吸うことはできますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r012",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "你好！我们今天晚上到。请问Wi-Fi的名称和密码是什么？谢谢！",
+   "translation": "こんにちは！私たちは今晩到着します。Wi-Fiの名前とパスワードは何ですか？ありがとうございます！",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r013",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "We have three heavy suitcases. Is there a lift we can use to get them up to the room?",
+   "translation": "重いスーツケースが3つあります。部屋まで運び上げるのに使えるエレベーターはありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r014",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "先ほどチェックアウトしました。とても快適に過ごせました。お世話になりました。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r015",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Hello! Is there a lift? Also, my mother uses a wheelchair. Is the entrance step-free, and is the bathroom wide enough for her chair?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r016",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Hi! The kids are halfway through a series and would love to keep watching while we're there. Is it possible to watch Netflix at the house?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r017",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja_translated",
+   "message": "My parents are driving separately, so we'll have two cars. Could the second one park behind ours at the house?",
+   "translation": "両親は別の車で来るので、車が2台になります。2台目を家の私たちの車の後ろに停めてもよいでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r018",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "大人3人と子ども1人で泊まります。ベッドが何台あって、それぞれどのくらいの大きさか教えていただけますか。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r019",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Could you share the Wi-Fi network name and password? Thanks! - Sam",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r020",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "How should we sort our rubbish, and where do we take it once the bin inside is full?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r021",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "洗面所に、髪を乾かすドライヤーは置いてありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r022",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "夫がたばこを吸います。室内が禁煙なのは理解していますが、ベランダでなら吸っても大丈夫でしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r023",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Is it OK to park our car at the house while we're staying?",
+   "translation": "滞在中、私たちの車を家に停めても大丈夫ですか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r024",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja_translated",
+   "message": "We checked out at 9:30 and left the key on the kitchen table as instructed. Thanks for everything!",
+   "translation": "9時30分にチェックアウトし、案内どおり鍵をキッチンのテーブルに置きました。いろいろとありがとうございました！",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r025",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "Wi-Fiにつながりません。教えていただいたパスワードを入力しても「接続できません」と表示されます。ルーターのランプも消えているようです。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r026",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Hello, my partner smokes and we want to respect the house rules. Is the inside of the house non-smoking?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r027",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "夜に映画を観たいと思っています。テレビで自分のNetflixアカウントにログインして観ることはできますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r028",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "A friend of ours will be in town and would like to stay with us for the last two nights. Would it be OK to add one more person?",
+   "translation": "友人の一人がこちらに来る予定で、最後の2泊を私たちと一緒に泊まりたいそうです。もう1人追加しても大丈夫でしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r029",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "Can we wash clothes at the house? If not, is there a laundromat nearby you'd recommend?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r030",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "電車で向かいます。Example駅ではどの出口を出て、そこからどう歩けばいいですか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r031",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "We'll be hiking most days. Can we use a washing machine and a dryer at the house?",
+   "translation": "ほとんど毎日ハイキングをする予定です。家で洗濯機と乾燥機を使えますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r032",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "We'll be walking from Example Station. Which exit should we use, and which way do we go from there?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r033",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Hi, I think I dropped the house key somewhere between the station and the house. We're standing outside now and can't get in.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r034",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "The covered passage from the station was so handy in the rain. Lovely place, thank you!",
+   "translation": "駅からの屋根付きの通路は雨の中でとても便利でした。素敵な場所ですね、ありがとうございます！",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r035",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "Hi! A few friends of ours live nearby. Could we invite four of them over for a small dinner on Saturday evening? We'd keep it quiet and they wouldn't stay the night. Cheers, Leo",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r036",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Hi there! One of the four of us is a smoker, so I just want to check the rules before we arrive. Is he allowed to smoke inside the house?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r037",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "ごみの分け方を教えてください。それと、まとめたごみはどこに出せばいいですか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r038",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Hi, two quick questions before we arrive. Can we smoke inside the house? And is there a convenience store within walking distance?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r039",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "Can we use a lift to get up to the room, or is it stairs only?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r040",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "It's my husband's birthday on our last night. I know the house is non-smoking, but could he have one cigar in the kitchen with the extractor fan on, just this once?",
+   "translation": "最終日の夜は夫の誕生日です。この家が禁煙なのは承知していますが、今回だけ、換気扇を回したキッチンで夫が葉巻を1本吸ってもよいでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r041",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "駐車場がないことは承知しています。荷物を降ろす15分間だけ、門の前に車を停めても大丈夫でしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r042",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "We'll be driving a rental car. Can we park it at the house during our stay?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r043",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja_translated",
+   "message": "Hi! From what time can we check in on the day we arrive?",
+   "translation": "こんにちは！到着日は何時からチェックインできますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r044",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Hi, what time is checkout on Sunday?\n\nReply\n\nHost\nGood news! Late checkout until 3pm has been approved for your stay at no extra cost.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r045",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Thank you so much for the warm welcome. The house is lovely and the kids are already fast asleep.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r046",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "子どもが浴室で滑って転び、膝を少し切ってしまいました。そのときにガラスのコップも1つ割れてしまいました。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r047",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Can we use our own Netflix login on the TV?",
+   "translation": "テレビで自分たちのNetflixのログイン情報を使えますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r048",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "子ども連れなので洗濯物が多くなりそうです。洗濯機と乾燥機は使えますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r049",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "We have an early start on our last day anyway, but just to be sure: what time is checkout?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r050",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "乾燥機はないと伺いましたが、雨が続いて洗濯物がまったく乾きません。滞在中だけでも乾燥機を用意していただくことはできませんか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r051",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Can we sign in to Netflix with our own account? Also, could you leave two extra bath towels for us?",
+   "translation": "自分たちのアカウントでNetflixにサインインできますか？それと、バスタオルを2枚多めに置いておいていただけますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r052",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Hi! We've had a long day of sightseeing and we'd like to watch a show tonight after dinner. Can we log in to Netflix on the TV with our own account?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r053",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "There are three of us travelling together. What's the bed setup like?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r054",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "We're travelling with our small, house-trained dog. Would it be OK to bring her along? She's very quiet.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r055",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "おかげさまで家族みんなでゆっくり過ごせました。また機会があれば利用したいです。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r056",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "My friend has collapsed in the bathroom and is struggling to breathe. We've called an ambulance and it's on the way.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r057",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "大きなスーツケースが2つあるのですが、エレベーターは使えますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r058",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "夫がたばこを吸うので、念のため確認させてください。室内は禁煙でしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r059",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "Can we watch Netflix on the TV? If not, does the TV have an HDMI port so we can plug in a laptop?",
+   "translation": "テレビでNetflixを見られますか？見られない場合、ノートパソコンをつなげられるように、テレビにHDMI端子はありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r060",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Hi! I know the house is non-smoking inside, but would it be alright for my dad to smoke right by the living room window if we keep it wide open? He'd be very careful.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r061",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "Hello! What time does check-in start?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r062",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "1週間滞在する予定です。お部屋の洗濯機は使えますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r063",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "안녕하세요! 다음 주에 묵을 예정입니다. 체크인은 몇 시부터 가능한가요?",
+   "translation": "こんにちは！来週泊まる予定です。チェックインは何時から可能ですか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r064",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "Could you send me the Wi-Fi details? I'll need to connect my laptop for a video call when we get there.",
+   "translation": "Wi-Fiの情報を送っていただけますか？到着したら、ビデオ通話のためにノートパソコンを接続する必要があります。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r065",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Got the check-in instructions, all clear. Thanks!",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r066",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Our flight was cancelled and we only reached the house a day late, so we missed the first night entirely. Could we get a refund for that night? Thanks, Mia",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r067",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "We're leaving at 6am on checkout day and won't have time to sort the rubbish. Is it fine if we just put everything into one bag and leave it?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r068",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "What time do we need to be out of the house on our last morning?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r069",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "We're coming in two cars because of all our camping gear. Is there room to park both of them at the house?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r070",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "自分のNetflixアカウントを持っているのですが、お部屋のテレビでNetflixは見られますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r071",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "衣類乾燥機は使えますか？あと、洗濯用の洗剤は置いてありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r072",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "電子タバコ（煙の出ない水蒸気タイプ）なら、室内で使っても問題ないでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r073",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Just letting you know we've arrived and settled in. Everything is great, thanks!",
+   "translation": "到着して落ち着いたのでお知らせします。すべて順調です、ありがとうございます！",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r074",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "最終日は何時までにチェックアウトすればよいでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r075",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "先ほど到着しましたが、床にほこりがたまっていて、浴室の排水口に髪の毛が残っていました。清掃されていないように感じ、正直がっかりしています。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r076",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Hello! My brother is coming with us and he smokes. Are we allowed to smoke indoors at the house?",
+   "translation": "こんにちは！弟が一緒に来るのですが、彼はたばこを吸います。家の室内でたばこを吸ってもよいですか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r077",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_en",
+   "message": "Which exit at Example Station should we take, and what's the route from there?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r078",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Good morning! What time do we need to check out on our last day?",
+   "omittedFactKeys": [
+    "checkout_time"
+   ]
+  },
+  {
+   "id": "r079",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Could you tell us the bed setup: how many beds there are and what size each one is? We're working out who sleeps where.",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r080",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "Our flight isn't until the evening. Would it be possible to check out at 1pm instead of the usual time?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r081",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "車で行こうと思っているのですが、滞在中に家に車を停めることはできますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r082",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "チェックイン方法のご案内を受け取りました。ありがとうございます。",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r083",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja",
+   "message": "室内でたばこを吸ってもいいですか？だめな場合、近くに喫煙所はありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r084",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_en",
+   "message": "We're coming by train. Which exit should we use at Example Station, and how long is the walk?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r085",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_ja_translated",
+   "message": "Where should we put the rubbish bags when we leave? Do we need to separate anything?",
+   "translation": "出発するとき、ごみ袋はどこに置けばいいですか？何か分別する必要はありますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r086",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja_translated",
+   "message": "Two police officers came to the door this evening. They said a neighbour had reported noise and asked to see our passports and the host's registration details. What should we do?",
+   "translation": "今晩、警察官が2人玄関に来ました。近所の人から騒音の通報があったとのことで、私たちのパスポートとホストの登録情報を見せるよう求められました。どうすればよいでしょうか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r087",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "We're staying five nights. Is there a washing machine we can use at the house?",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r088",
+   "inventoryId": "synthetic_willow",
+   "layout": "airbnb_ja",
+   "message": "こんにちは。当日は何時からチェックインできますか？",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r089",
+   "inventoryId": "synthetic_cedar",
+   "layout": "airbnb_en",
+   "message": "The beds were so comfortable, we all slept really well. Thanks again!",
+   "omittedFactKeys": []
+  },
+  {
+   "id": "r090",
+   "inventoryId": "synthetic_pine",
+   "layout": "airbnb_ja",
+   "message": "到着後すぐに仕事のメールを確認したいので、Wi-Fiの接続先とパスワードを教えていただけますか。",
+   "omittedFactKeys": []
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "amendedAt": "2026-10-14T05:10:03.613Z",
+  "previousSha256": "fe04856f2ddde1383a0cf47661c541d5328f53b2f859baf4aebe7e5bc1f71677",
+  "newSha256": "b606ef9954c8782c36dced1c7385550a09e41e5ad1276e39e32b65cecf49b838",
+  "reason": "Regression test with multiple FAQs detected double reversal; fix Choice option permutation only, before holdout inference",
+  "normalCalibrationRequestsByteIdentical": true,
+  "thresholdsUnchanged": true,
+  "holdoutInferenceCallsBeforeFix": 0,
+  "holdoutCaseTextViewedByRoot": false,
+  "rootSawOnlyLabelAgreementCounts": true
+}

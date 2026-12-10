@@ -1,0 +1,12 @@
+{
+  "at": "2026-10-15T00:50:21.008Z",
+  "run": "development-baseline-jev-1.13.0",
+  "issue": "Header incorrectly recorded experimental thresholds; actual production assess/decideManaged used unchanged 0.99 routing and coverage and <=0.01 Noul risk thresholds.",
+  "predictionsChanged": false,
+  "sourceChanged": "Recorder metadata only, corrected before holdout opening",
+  "actualThresholds": {
+    "routing": 0.99,
+    "riskProbabilityMaximum": 0.01,
+    "coverageProbability": 0.99
+  }
+}

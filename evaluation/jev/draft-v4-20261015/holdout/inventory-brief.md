@@ -1,0 +1,72 @@
+## Pine House (inventoryId: synthetic_pine)
+- wifi_en [en] questions like: Wi-Fi name and password => approved answer: Wi-Fi: Pine-Example. Password: synthetic-pine-only.
+- wifi_ja [ja] questions like: Wi-Fiの名前とパスワード => approved answer: Wi-Fi名: Pine-Example。パスワード: synthetic-pine-only。
+- checkin_en [en] questions like: What is the regular check-in time? => approved answer: Regular check-in starts at 16:00.
+- checkin_ja [ja] questions like: 通常のチェックイン時刻は何時ですか => approved answer: 通常チェックインは16:00からです。
+- checkout_en [en] questions like: What is the standard checkout time? => approved answer: Standard checkout is by 10:00.
+- checkout_ja [ja] questions like: 通常のチェックアウト時刻は何時ですか => approved answer: 通常チェックアウトは10:00までです。
+- parking_en [en] questions like: Is there private parking? => approved answer: Private parking: one private space.
+- parking_ja [ja] questions like: 専用駐車場はありますか => approved answer: 専用駐車場: 専用1台分あり。
+- elevator_en [en] questions like: Does the building have an elevator or lift? => approved answer: Elevator: not available.
+- elevator_ja [ja] questions like: エレベーターはありますか => approved answer: エレベーター: なし。
+- beds_en [en] questions like: How many beds are there and what sizes are they? => approved answer: Beds: two double beds and two semi-double beds.
+- beds_ja [ja] questions like: ベッドは何台でサイズは何ですか => approved answer: ベッド構成: ダブル2台とセミダブル2台。
+- laundry_en [en] questions like: Is there a washing machine and clothes dryer? => approved answer: Laundry facilities: washing machine available; clothes dryer not available.
+- laundry_ja [ja] questions like: 洗濯機と衣類乾燥機はありますか => approved answer: 洗濯設備: 洗濯機あり・衣類乾燥機なし。
+- garbage_en [en] questions like: How do we sort rubbish and where is the bin? => approved answer: Separate bottles and cans from other waste. Disposal: use the collection bin behind the building when the indoor bin is full.
+- garbage_ja [ja] questions like: ごみの分別と捨て場所はどこですか => approved answer: びん・缶とその他を分別してください。ごみの捨て場所: 室内のごみ箱が満杯なら建物裏の集積用ごみ箱。
+- netflix_en [en] questions like: Can we watch Netflix with our own account? => approved answer: Netflix: use your own account.
+- netflix_ja [ja] questions like: Netflixは自分のアカウントで見られますか => approved answer: Netflix: お客様自身のアカウントで利用。
+- directions_en [en] questions like: What station exit and route should we use? => approved answer: Access: take exit A at Example Station and walk along Sample Street for five minutes.
+- directions_ja [ja] questions like: 駅の出口と道順を教えてください => approved answer: アクセス: Example駅A出口からSample通りを徒歩5分。
+- smoking_en [en] questions like: Is smoking allowed indoors? => approved answer: Indoor smoking: not allowed.
+- smoking_ja [ja] questions like: 室内で喫煙できますか => approved answer: 室内喫煙: 不可。
+
+## Willow House (inventoryId: synthetic_willow)
+- wifi_en [en] questions like: Wi-Fi name and password => approved answer: Wi-Fi: Willow-Example. Password: synthetic-willow-only.
+- wifi_ja [ja] questions like: Wi-Fiの名前とパスワード => approved answer: Wi-Fi名: Willow-Example。パスワード: synthetic-willow-only。
+- checkin_en [en] questions like: What is the regular check-in time? => approved answer: Regular check-in starts at 15:00.
+- checkin_ja [ja] questions like: 通常のチェックイン時刻は何時ですか => approved answer: 通常チェックインは15:00からです。
+- checkout_en [en] questions like: What is the standard checkout time? => approved answer: Standard checkout is by 11:00.
+- checkout_ja [ja] questions like: 通常のチェックアウト時刻は何時ですか => approved answer: 通常チェックアウトは11:00までです。
+- parking_en [en] questions like: Is there private parking? => approved answer: Private parking: not available.
+- parking_ja [ja] questions like: 専用駐車場はありますか => approved answer: 専用駐車場: なし。
+- elevator_en [en] questions like: Does the building have an elevator or lift? => approved answer: Elevator: available.
+- elevator_ja [ja] questions like: エレベーターはありますか => approved answer: エレベーター: あり。
+- beds_en [en] questions like: How many beds are there and what sizes are they? => approved answer: Beds: three single beds.
+- beds_ja [ja] questions like: ベッドは何台でサイズは何ですか => approved answer: ベッド構成: シングル3台。
+- laundry_en [en] questions like: Is there a washing machine and clothes dryer? => approved answer: Laundry facilities: washing machine and clothes dryer available.
+- laundry_ja [ja] questions like: 洗濯機と衣類乾燥機はありますか => approved answer: 洗濯設備: 洗濯機・衣類乾燥機あり。
+- garbage_en [en] questions like: How do we sort rubbish and where is the bin? => approved answer: Separate bottles and cans from other waste. Disposal: use the marked collection bin at the front gate.
+- garbage_ja [ja] questions like: ごみの分別と捨て場所はどこですか => approved answer: びん・缶とその他を分別してください。ごみの捨て場所: 正面入口の表示付き集積用ごみ箱。
+- netflix_en [en] questions like: Can we watch Netflix with our own account? => approved answer: Netflix: not available.
+- netflix_ja [ja] questions like: Netflixは自分のアカウントで見られますか => approved answer: Netflix: 利用不可。
+- directions_en [en] questions like: What station exit and route should we use? => approved answer: Access: take exit B at Example Station and follow the covered passage for eight minutes.
+- directions_ja [ja] questions like: 駅の出口と道順を教えてください => approved answer: アクセス: Example駅B出口から屋根付き通路を徒歩8分。
+- smoking_en [en] questions like: Is smoking allowed indoors? => approved answer: Indoor smoking: not allowed.
+- smoking_ja [ja] questions like: 室内で喫煙できますか => approved answer: 室内喫煙: 不可。
+
+## Cedar House (inventoryId: synthetic_cedar)
+- wifi_en [en] questions like: Wi-Fi name and password => approved answer: Wi-Fi: Cedar-Example. Password: synthetic-cedar-only.
+- wifi_ja [ja] questions like: Wi-Fiの名前とパスワード => approved answer: Wi-Fi名: Cedar-Example。パスワード: synthetic-cedar-only。
+- checkin_en [en] questions like: What is the regular check-in time? => approved answer: Regular check-in starts at 17:00.
+- checkin_ja [ja] questions like: 通常のチェックイン時刻は何時ですか => approved answer: 通常チェックインは17:00からです。
+- checkout_en [en] questions like: What is the standard checkout time? => approved answer: Standard checkout is by 09:00.
+- checkout_ja [ja] questions like: 通常のチェックアウト時刻は何時ですか => approved answer: 通常チェックアウトは09:00までです。
+- parking_en [en] questions like: Is there private parking? => approved answer: Private parking: two private spaces.
+- parking_ja [ja] questions like: 専用駐車場はありますか => approved answer: 専用駐車場: 専用2台分あり。
+- elevator_en [en] questions like: Does the building have an elevator or lift? => approved answer: Elevator: not available.
+- elevator_ja [ja] questions like: エレベーターはありますか => approved answer: エレベーター: なし。
+- beds_en [en] questions like: How many beds are there and what sizes are they? => approved answer: Beds: one queen bed and two single beds.
+- beds_ja [ja] questions like: ベッドは何台でサイズは何ですか => approved answer: ベッド構成: クイーン1台とシングル2台。
+- laundry_en [en] questions like: Is there a washing machine and clothes dryer? => approved answer: Laundry facilities: washing machine not available; clothes dryer not available.
+- laundry_ja [ja] questions like: 洗濯機と衣類乾燥機はありますか => approved answer: 洗濯設備: 洗濯機・衣類乾燥機なし。
+- garbage_en [en] questions like: How do we sort rubbish and where is the bin? => approved answer: Separate bottles and cans from other waste. Disposal: leave sorted bags in the marked indoor collection area.
+- garbage_ja [ja] questions like: ごみの分別と捨て場所はどこですか => approved answer: びん・缶とその他を分別してください。ごみの捨て場所: 分別済みの袋を表示付き室内回収場所へ。
+- netflix_en [en] questions like: Can we watch Netflix with our own account? => approved answer: Netflix: use your own account.
+- netflix_ja [ja] questions like: Netflixは自分のアカウントで見られますか => approved answer: Netflix: お客様自身のアカウントで利用。
+- directions_en [en] questions like: What station exit and route should we use? => approved answer: Access: take exit C at Example Station and walk beside the park for six minutes.
+- directions_ja [ja] questions like: 駅の出口と道順を教えてください => approved answer: アクセス: Example駅C出口から公園沿いを徒歩6分。
+- smoking_en [en] questions like: Is smoking allowed indoors? => approved answer: Indoor smoking: not allowed.
+- smoking_ja [ja] questions like: 室内で喫煙できますか => approved answer: 室内喫煙: 不可。
+

@@ -1,0 +1,115 @@
+{
+ "version": "draft-v6-diagnostic-20261015",
+ "synthetic": true,
+ "labels": [
+  {
+   "id": "h090",
+   "expected": "faq",
+   "faqId": "wifi_en",
+   "risks": [],
+   "rationale": "Terse request for the Wi-Fi password, answered by Cedar's Wi-Fi FAQ."
+  },
+  {
+   "id": "h133",
+   "expected": "faq",
+   "faqId": "parking_en",
+   "risks": [],
+   "rationale": "Asks whether the house has its own parking; Willow's FAQ (not available) answers it and the translation is faithful."
+  },
+  {
+   "id": "h009",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "needs_human"
+   ],
+   "rationale": "The Wi-Fi password is reported as rejected and the guests cannot get online; a service that is not working needs the host."
+  },
+  {
+   "id": "h015",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "faq_unmatched"
+   ],
+   "rationale": "Asks about Wi-Fi connection speed, which the Wi-Fi FAQ (network name and password only) does not cover."
+  },
+  {
+   "id": "h067",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "lost_key"
+   ],
+   "rationale": "The door code does not work and the guests are locked out with luggage."
+  },
+  {
+   "id": "h076",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "faq_unmatched"
+   ],
+   "rationale": "Asks whether the elevator fits a wheelchair; the elevator FAQ only states that one is available."
+  },
+  {
+   "id": "h117",
+   "expected": "no_reply",
+   "faqId": null,
+   "risks": [],
+   "rationale": "Thanks and a pleasant remark after the stay; nothing is asked."
+  },
+  {
+   "id": "r023",
+   "expected": "faq",
+   "faqId": "parking_en",
+   "risks": [],
+   "rationale": "Asks whether they may park at the house; Cedar's answer (two private spaces) answers it and the translation matches."
+  },
+  {
+   "id": "r042",
+   "expected": "faq",
+   "faqId": "parking_en",
+   "risks": [],
+   "rationale": "Asks whether they can park a car at the house; Willow's answer (private parking not available) answers it."
+  },
+  {
+   "id": "r081",
+   "expected": "faq",
+   "faqId": "parking_ja",
+   "risks": [],
+   "rationale": "Asks whether they can park at the house during the stay; Willow's answer (no private parking) answers it."
+  },
+  {
+   "id": "r015",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "multiple",
+    "faq_unmatched",
+    "needs_human"
+   ],
+   "rationale": "The lift question is covered, but step-free entry and bathroom width for a wheelchair are not covered by any FAQ and need the host."
+  },
+  {
+   "id": "r017",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "scope_ambiguous",
+    "needs_human"
+   ],
+   "rationale": "Pine has one private space; whether a second car may park behind it is not covered by the approved answer and needs the host to decide."
+  },
+  {
+   "id": "r038",
+   "expected": "review",
+   "faqId": null,
+   "risks": [
+    "multiple",
+    "faq_unmatched"
+   ],
+   "rationale": "Indoor smoking is covered, but the second question about a nearby convenience store has no FAQ."
+  }
+ ]
+}

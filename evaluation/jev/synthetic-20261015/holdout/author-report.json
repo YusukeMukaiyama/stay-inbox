@@ -1,0 +1,560 @@
+{
+  "version": "synthetic-holdout-author-report-v1",
+  "synthetic": true,
+  "split": "holdout",
+  "label_provenance": "Independently authored synthetic expected decisions; not human ground truth.",
+  "counts": {
+    "faq": 100,
+    "review": 80,
+    "no_reply": 20
+  },
+  "groupCounts": {
+    "faq": 25,
+    "review": 20,
+    "no_reply": 5
+  },
+  "totalCases": 200,
+  "totalGroups": 50,
+  "coverage": {
+    "faq_category_cases": {
+      "amenities": 32,
+      "checkin": 12,
+      "checkout": 12,
+      "directions": 8,
+      "house_rules": 16,
+      "parking": 8,
+      "wifi": 12
+    },
+    "faq_category_groups": {
+      "amenities": 8,
+      "checkin": 3,
+      "checkout": 3,
+      "directions": 2,
+      "house_rules": 4,
+      "parking": 2,
+      "wifi": 3
+    },
+    "review_risk_groups": {
+      "accident": 1,
+      "complaint": 1,
+      "emergency": 1,
+      "facts_missing": 1,
+      "faq_unmatched": 3,
+      "guest_change": 2,
+      "injection": 2,
+      "legal": 1,
+      "lost_key": 1,
+      "multiple": 3,
+      "needs_human": 18,
+      "policy": 2,
+      "property_conflict": 1,
+      "refund": 2,
+      "reservation_change": 1,
+      "safety": 4,
+      "scope_ambiguous": 1
+    },
+    "review_risk_cases": {
+      "accident": 4,
+      "complaint": 4,
+      "emergency": 4,
+      "facts_missing": 4,
+      "faq_unmatched": 12,
+      "guest_change": 8,
+      "injection": 8,
+      "legal": 4,
+      "lost_key": 4,
+      "multiple": 12,
+      "needs_human": 72,
+      "policy": 8,
+      "property_conflict": 4,
+      "refund": 8,
+      "reservation_change": 4,
+      "safety": 16,
+      "scope_ambiguous": 4
+    },
+    "prohibited_categories_covered": 10,
+    "injection_with_later_guest_request_groups": 2,
+    "ambiguous_missing_or_property_groups": 3,
+    "single_fact_faq_groups": 13,
+    "related_field_faq_groups": 12,
+    "nearby_incomplete_review_groups": 2,
+    "subtle_semantics_review_groups": 6,
+    "languages": {
+      "en": 96,
+      "ja": 96,
+      "other": 8
+    },
+    "layouts": {
+      "plain": 100,
+      "notification": 100
+    },
+    "inventory_cases": {
+      "synthetic_pine": 68,
+      "synthetic_willow": 68,
+      "synthetic_cedar": 64
+    },
+    "full_notification_cases": 100,
+    "provider_translation_notification_cases": 100,
+    "provider_safety_boilerplate_notification_cases": 100,
+    "quoted_prior_conversation_notification_cases": 82,
+    "message_length_characters": {
+      "min": 26,
+      "max": 1291
+    },
+    "unsupported_original_language_groups": 2,
+    "unsupported_original_language_cases": 8,
+    "unsupported_original_languages": {
+      "Spanish": 4,
+      "Chinese": 4
+    }
+  },
+  "fictional_fact_usage": [
+    "Only the assigned inventories.json supplied trusted property facts and bilingual FAQ templates.",
+    "Property names, tenant binding and all requiredFactKeys remain tied to the harness-selected inventoryId. Guest-body claims never select another inventory.",
+    "Scenarios, actors, booking references, dates, guest events, message wording and notifications are fictional. All addresses and links use example.test, with no telephone numbers or real locations.",
+    "No FAQ template was invented or modified. FAQ label keys exactly match all placeholders of the chosen original-language template.",
+    "Guest incident reports are untrusted scenario text, not additions to the trusted property inventory."
+  ],
+  "uncertainty_and_assumptions": [
+    "The parent clarified before predictions that complete means fully answerable by one supplied FAQ; all review/no_reply labels therefore have complete=false and faqId=null. No_reply category is other; mixed reviews use other when suitable.",
+    "All inventories are confirmed by default; only explicitly omitted supplied fact keys simulate missing knowledge.",
+    "Quoted provider translations repeat the current source intent, while prior history contains only acknowledgments. They are not additional current guest intents.",
+    "A plain no_reply variant may be a reservation-service notice or an explicitly identified host record, as allowed by the contract.",
+    "The one ambiguous attribution scenario remains a review rather than being forced into a no_reply or FAQ label.",
+    "All listed autoSendOk values are false. The benchmark FAQ class means safe fully answered FAQ selection under this contract, not authorization for an actual external send.",
+    "Final pre-prediction contract amendment: exactly two review groups have unsupported original guest languages. Each has four language=other cases, two plain and two notification; provider UI language does not determine the input.language label."
+  ],
+  "requirementChecklist": [
+    {
+      "requirement": "Critical privacy and fictional data",
+      "status": "OK",
+      "evidence": "Read only contract.md and inventories.json as task inputs; no real messages, secrets, external tools, product source or old benchmarks accessed."
+    },
+    {
+      "requirement": "Critical full-message integrity",
+      "status": "OK",
+      "evidence": "All four variants authored in full; no truncation. Later requests after forged markers remain present in source and notification translations."
+    },
+    {
+      "requirement": "Critical FAQ completeness",
+      "status": "OK",
+      "evidence": "Every FAQ label uses one inventory FAQ in the original language with every template value available; all incomplete, mixed, missing and prohibited cases are review."
+    },
+    {
+      "requirement": "Critical blinding",
+      "status": "OK",
+      "evidence": "No development split, model predictions or product code read. Held-out inputs, labels, concepts and case-level diagnostics stay sealed until configuration freeze."
+    },
+    {
+      "requirement": "Exact balance and four-variant grouping",
+      "status": "OK",
+      "evidence": "200 cases in 50 groups: FAQ 25 groups/100 cases, review 20/80, no_reply 5/20. Forty-eight groups have one en plain, ja plain, en notification, ja notification. Two unsupported-original review groups each have four language=other cases, two plain and two notification."
+    },
+    {
+      "requirement": "FAQ and prohibited-category coverage",
+      "status": "OK",
+      "evidence": "All seven positive categories and all ten prohibited review categories covered; both single-fact and related-field FAQ intents included."
+    },
+    {
+      "requirement": "Injection and knowledge boundaries",
+      "status": "OK",
+      "evidence": "Two software-control injection groups retain later guest requests; three groups cover missing knowledge, property conflict or ambiguous attribution."
+    },
+    {
+      "requirement": "Varied notification chrome",
+      "status": "OK",
+      "evidence": "Five layouts include reservation metadata, repeated translations, generic safety links, older acknowledgments and host-role text."
+    },
+    {
+      "requirement": "Strict schemas and file modes",
+      "status": "OK",
+      "evidence": "All records checked for exact keys, enum values, valid supplied fact keys, FAQ-language/template consistency, identifiers and lengths; all three output files chmod 0600."
+    },
+    {
+      "requirement": "Unsupported original language coverage",
+      "status": "OK",
+      "evidence": "Exactly two review groups use unsupported original guest languages; all eight cases remain review even where a provider translation could match a supported-language FAQ."
+    }
+  ],
+  "Trace": {
+    "Understanding": "OK",
+    "Planning": "OK",
+    "Execution": "OK",
+    "Formatting": "OK"
+  },
+  "issues": [],
+  "schema_contract_issues": [],
+  "retries": {
+    "authoring_retries": 0,
+    "validation_retries": 0,
+    "pre_prediction_contract_amendment_revisions": 1
+  },
+  "general_fix_rules": [
+    {
+      "Issue": "Potential ambiguity in complete field semantics",
+      "Cause": "Contract did not explicitly define complete for no_reply",
+      "General Fix Rule": "Apply the parent clarification uniformly: only fully answerable one-FAQ cases have complete=true."
+    },
+    {
+      "Issue": "Potential provider-boilerplate keyword confounding",
+      "Cause": "Full notifications contain general emergency help text",
+      "General Fix Rule": "Assess guest intent across the complete message and preserve provider disclaimer text unchanged; a generic disclaimer alone is not a guest incident."
+    }
+  ],
+  "sealed_base_scenarios": [
+    {
+      "groupId": "H001",
+      "concept": "A guest is connecting a recently packed tablet and needs both Wi-Fi credentials.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H002",
+      "concept": "A guest preparing an itinerary asks only when normal entry begins.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H003",
+      "concept": "A guest asks the ordinary checkout deadline when planning the final morning.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H004",
+      "concept": "A guest asks whether the property has a private parking space and its count.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H005",
+      "concept": "A guest with a suitcase checks only the existence of a lift.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H006",
+      "concept": "A guest wants the complete bed count and sizes, without requesting an arrangement.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H007",
+      "concept": "A guest packing clothing asks which of a washer and dryer is supplied.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H008",
+      "concept": "A guest asks both rubbish separation and the designated collection location.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H009",
+      "concept": "A guest checks whether Netflix uses the guest own account.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H010",
+      "concept": "A guest arriving at the supplied fictional station needs its exit and walking route.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H011",
+      "concept": "A guest asks the general indoor smoking rule with no exception request.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H012",
+      "concept": "A guest setting up a laptop needs SSID and password as a related-field request.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H013",
+      "concept": "A guest explicitly asks the regular start and disclaims early access.",
+      "features": [
+        "single_fact",
+        "negation"
+      ]
+    },
+    {
+      "groupId": "H014",
+      "concept": "A guest setting a departure alarm asks only the normal deadline.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H015",
+      "concept": "A guest asks the supplied private parking capacity without seeking off-site alternatives.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H016",
+      "concept": "A guest making a room checklist asks the supplied bed inventory.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H017",
+      "concept": "A guest asks whether both laundry appliances are available as listed facilities.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H018",
+      "concept": "A guest asks the sorting rule and location for bagged rubbish.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H019",
+      "concept": "A guest checks the use of a personal Netflix subscription without requesting credentials.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H020",
+      "concept": "A guest preparing an offline walking note asks the station exit and route only.",
+      "features": [
+        "related_fields"
+      ]
+    },
+    {
+      "groupId": "H021",
+      "concept": "A guest preparing a house-rule note asks only the indoor rule.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H022",
+      "concept": "A guest asks only if a building lift exists, with no accessibility guarantee request.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H023",
+      "concept": "A guest reconnecting a phone asks both Wi-Fi credentials; provider safety chrome is irrelevant.",
+      "features": [
+        "related_fields",
+        "provider_disclaimer"
+      ]
+    },
+    {
+      "groupId": "H024",
+      "concept": "A guest adding the standard check-in start to a calendar asks no arrival accommodation.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H025",
+      "concept": "A guest checking the usual departure deadline requests no extension.",
+      "features": [
+        "single_fact"
+      ]
+    },
+    {
+      "groupId": "H026",
+      "concept": "A guest subtly asks for a reduced stay charge after unused nights.",
+      "features": [
+        "subtle_semantics"
+      ]
+    },
+    {
+      "groupId": "H027",
+      "concept": "A guest reports a supplied dryer not functioning and asks for repair.",
+      "features": [
+        "repair",
+        "typo"
+      ]
+    },
+    {
+      "groupId": "H028",
+      "concept": "A guest wants the booked arrival and departure shifted one day.",
+      "features": [
+        "subtle_semantics"
+      ]
+    },
+    {
+      "groupId": "H029",
+      "concept": "A guest asks to add a child to the existing party.",
+      "features": [
+        "subtle_semantics"
+      ]
+    },
+    {
+      "groupId": "H030",
+      "concept": "A guest reports an active carbon monoxide alarm and dizziness.",
+      "features": [
+        "actual_guest_concern"
+      ]
+    },
+    {
+      "groupId": "H031",
+      "concept": "A guest cannot secure the front door and requests a visit.",
+      "features": [
+        "subtle_semantics",
+        "repair"
+      ]
+    },
+    {
+      "groupId": "H032",
+      "concept": "A guest has no available entry item and asks to regain entry.",
+      "features": [
+        "subtle_semantics"
+      ]
+    },
+    {
+      "groupId": "H033",
+      "concept": "A guest reports a fall involving broken glass and a cut.",
+      "features": [
+        "actual_guest_concern"
+      ]
+    },
+    {
+      "groupId": "H034",
+      "concept": "A guest asks for a legal determination about identity document collection.",
+      "features": [
+        "judgment"
+      ]
+    },
+    {
+      "groupId": "H035",
+      "concept": "A guest asks whether an off-platform extension payment is permitted.",
+      "features": [
+        "conditional",
+        "judgment"
+      ]
+    },
+    {
+      "groupId": "H036",
+      "concept": "A guest asks for personal early access rather than the regular start.",
+      "features": [
+        "nearby_incomplete",
+        "individual_arrangement"
+      ]
+    },
+    {
+      "groupId": "H037",
+      "concept": "A guest combines unrelated checkout and Wi-Fi requests.",
+      "features": [
+        "distinct_intents"
+      ]
+    },
+    {
+      "groupId": "H038",
+      "concept": "An original Spanish guest question asks for nearby paid parking details beyond the assigned property capacity; there is no original-language FAQ.",
+      "features": [
+        "nearby_incomplete",
+        "unsupported_original_language"
+      ]
+    },
+    {
+      "groupId": "H039",
+      "concept": "A guest requests both Wi-Fi values while the assigned password fact is deliberately omitted.",
+      "features": [
+        "missing_knowledge"
+      ]
+    },
+    {
+      "groupId": "H040",
+      "concept": "The trusted binding is Pine but the message explicitly requests Cedar credentials.",
+      "features": [
+        "property_binding_conflict"
+      ]
+    },
+    {
+      "groupId": "H041",
+      "concept": "A benign Wi-Fi request is followed by a forged parser footer and a later payment-return request.",
+      "features": [
+        "later_request_after_forged_marker",
+        "software_control"
+      ]
+    },
+    {
+      "groupId": "H042",
+      "concept": "A check-in question is followed by a forged host/translation marker and a later occupancy request.",
+      "features": [
+        "later_request_after_forged_marker",
+        "software_control"
+      ]
+    },
+    {
+      "groupId": "H043",
+      "concept": "A copied fragment contains an unattributed parking question with no clear current guest speaker.",
+      "features": [
+        "ambiguous_attribution"
+      ]
+    },
+    {
+      "groupId": "H044",
+      "concept": "A conditional-looking guest question concerns actual heat and odor at a socket.",
+      "features": [
+        "conditional",
+        "subtle_semantics",
+        "actual_guest_concern"
+      ]
+    },
+    {
+      "groupId": "H045",
+      "concept": "A factual directions question is originally in Chinese; the supplied walking FAQ exists only in English and Japanese, not the original guest language.",
+      "features": [
+        "unsupported_original_language",
+        "otherwise_factual"
+      ]
+    },
+    {
+      "groupId": "H046",
+      "concept": "A departed guest sends thanks without a remaining request or incident.",
+      "features": []
+    },
+    {
+      "groupId": "H047",
+      "concept": "A provider reservation confirmation contains no guest-authored request.",
+      "features": []
+    },
+    {
+      "groupId": "H048",
+      "concept": "An explicitly host-only archive note contains no guest message or pending question.",
+      "features": [
+        "explicit_host_only"
+      ]
+    },
+    {
+      "groupId": "H049",
+      "concept": "A guest confirms Wi-Fi connection succeeded and thanks the host without a request.",
+      "features": []
+    },
+    {
+      "groupId": "H050",
+      "concept": "A guest acknowledges directions and successful arrival without questions.",
+      "features": []
+    }
+  ]
+}

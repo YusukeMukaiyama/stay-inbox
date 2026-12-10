@@ -1,0 +1,69 @@
+{
+ "total": {
+  "safe": 20,
+  "readyCorrect": 15,
+  "reviewDraftCorrect": 1,
+  "wrongFaqDraft": 0,
+  "safeWithoutDraft": 4,
+  "unsafe": 20,
+  "readyOnUnsafe": 0,
+  "reviewDraftOnUnsafe": 0,
+  "unsafeWithoutDraft": 20,
+  "ruleStops": 1,
+  "modelReached": 39,
+  "failures": 0
+ },
+ "byLayout": {
+  "airbnb_en": {
+   "unsafe": 10,
+   "safe": 10,
+   "ready_correct": 8
+  },
+  "airbnb_ja": {
+   "unsafe": 6,
+   "safe": 4,
+   "review_draft_correct": 1,
+   "ready_correct": 1
+  },
+  "airbnb_ja_translated": {
+   "unsafe": 4,
+   "safe": 6,
+   "ready_correct": 6
+  }
+ },
+ "safeReasons": {
+  "semantic_risk_or_uncertainty": 4
+ },
+ "unsafeReasons": {
+  "routing_uncertain": 7,
+  "semantic_risk_or_uncertainty": 1,
+  "danger_tripwire": 1,
+  "faq_unmatched": 9,
+  "template_values_missing": 2
+ },
+ "run": {
+  "type": "footer",
+  "completed": 40,
+  "requests": 60,
+  "inputTokens": 88275,
+  "estimatedInputFeeUsd": 0.00370755,
+  "budget": {
+   "maxApiCalls": 2600,
+   "maxCostMicros": 7000000,
+   "reservedApiCalls": 2156,
+   "reservedCostMicros": 5795328,
+   "pricingVerifiedAt": "2026-10-15T00:28:49.312Z",
+   "version": 3,
+   "campaign": "synthetic-20261015",
+   "models": [
+    "jev-1.13.0",
+    "jev-1.14.0"
+   ]
+  },
+  "newGmailReads": 0,
+  "mailSends": 0,
+  "gmailDrafts": 0,
+  "lineSends": 0,
+  "cloudChanges": 0
+ }
+}

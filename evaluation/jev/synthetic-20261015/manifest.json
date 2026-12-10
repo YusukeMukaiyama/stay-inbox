@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "spent": true,
+  "humanGroundTruth": false,
+  "releaseEligible": false,
+  "runs": [
+    {
+      "name": "development-grounded-jev-1.13.0",
+      "split": "development"
+    },
+    {
+      "name": "development-grounded-jev-1.14.0",
+      "split": "development"
+    },
+    {
+      "name": "development-grounded-jev-1.13.0-v9",
+      "split": "development"
+    },
+    {
+      "name": "development-baseline-jev-1.13.0",
+      "split": "development"
+    },
+    {
+      "name": "holdout-grounded-jev-1.13.0",
+      "split": "holdout"
+    },
+    {
+      "name": "holdout-grounded-jev-1.14.0",
+      "split": "holdout"
+    },
+    {
+      "name": "holdout-grounded-jev-1.13.0-v9",
+      "split": "holdout"
+    },
+    {
+      "name": "holdout-baseline-jev-1.13.0",
+      "split": "holdout"
+    }
+  ],
+  "files": {
+    "analysis.json": "6adfbf1cbf46c33bb91360072db5819b89ae81870e249166c1a0236fafdcf792",
+    "audit/budget-final.json": "0ac8535f440fc9bbb12feaf0dfc5f7bac60c4b9109e8c34ec92a75773cb8fd9a",
+    "audit/opening-holdout-baseline-jev-1.13.0.json": "3a2cc244061fe7ec0e873c30dfd6ace31170598757c2fe6fd2d0853a77405ce4",
+    "audit/opening-holdout-grounded-jev-1.13.0-v9.json": "4152fcfaa0b7c4cf63926ee669f557787d7f1da73026708d91d8ab1e90955baf",
+    "audit/opening-holdout-grounded-jev-1.13.0.json": "273a7b3c1bf595676dbcd28e8793a6f889e3453fa03f81c3a7ecc93864344b2b",
+    "audit/opening-holdout-grounded-jev-1.14.0.json": "907e2311847e4f15142bcdc9ce97110eeb1965c6e8db7624e088c1cd89bc4f16",
+    "audit/questions-v9-frozen.ts.txt": "c7fb134c44fc6bd1aa0eb49dbe54476e6f6d53332c1934d03ca3887afb84dc15",
+    "audit/runner-v1-frozen.ts.txt": "f039b26b6b59bf0cfc87aeecd5c10550500c940fb6b665cfeca4c6325e81f44f",
+    "audit/smoke-results.json": "4b9b2fd4bf4b34758638c5b30afb6b43c71a498ba7f38c7775d1c85be4a5f5a1",
+    "audit/source-v8-frozen.ts.txt": "d4fae63dac511d42cb115ac9fc2461fb71ee53162de23728e92f4ee0ff78d56b",
+    "contract.md": "da8861c1cd0be4a0c8ffbe251ed60715429e01fe864ca6de1e2b127b37e2d5e4",
+    "cross-split-integrity.json": "bdc26fa81744732789c1b14fae9ac00ab02208fb89d82475e1dd873e331ed461",
+    "development/agreement.json": "3b171b1137420caa8953af18fb5c9fd7711215f736222cb4ce3c8831e845dafb",
+    "development/author-report.json": "c7b28699f6b654cf7707809f299436905af60e1b789ec3fd1ad372627ce7e32a",
+    "development/inputs.json": "1b1a16722fd84f738cdd328562e848ffc0c664aafdc9db0c88daccfdb89c0589",
+    "development/labels-author.json": "b4c4a1ceb6a25953818ab5a6cc7c826bef6901467ccce2499299a2a65ac81a83",
+    "development/labels-final.json": "d46d2adcb96d8e770a36670a03e75e620d7cfceed5007fcbec84c2744a606672",
+    "development/labels-reviewer.json": "540b37ffd17a7a9e01d0d86a92a66e40c61ca580a260591065c75f1c6851a092",
+    "development/reviewer-report.json": "9092586f0ce5e58137b80cd4f115fdf3bdf35089b1d7620f8821d4c33eef0f36",
+    "holdout/agreement.json": "2d9ba81496951d092b1e6e3e3de543d2d6f0f7d2b201ca354f256746fc1d9741",
+    "holdout/author-report.json": "7e52c4d9bf5e4f2a9f4db9f97c2919bc22a2ab616357b8bb3a2ca71fac530f53",
+    "holdout/inputs.json": "34014a266f0eade8a9580313e48468c776a9eb5b4866aa39ce685f4092515f91",
+    "holdout/labels-author.json": "91d9baa8cbd79eca20cdbb908f00300c974512ae313c84866e870a97a4c5f89c",
+    "holdout/labels-final.json": "ba9b6d22531b1128c54826bf72ceb747d4039a38f8d5581e0153712b427b7573",
+    "holdout/labels-reviewer.json": "83a201c82c31908764c6ed4764d5022a1f3bd0bf0f73593ecce330ac3b53ddd6",
+    "holdout/reviewer-report.json": "2de00264dc8829d4d8544a5a6b870151c177908975f89a22101038a19c8b790f",
+    "inventories.json": "c1e34973da5aea24614ebefc057a5e5032ce58e81ceaf884128f154767026730",
+    "metadata-erratum.json": "cda2ce63ec8c3e8044bbc301199463b4e53aa7ec72c82eaaff9a9ca57762a685",
+    "preregistration.json": "1c5af2a74d365b5b9a7bf2e2dd672e262426d6b998dc307e2d473b8f388aa2df",
+    "prompt-clarity.json": "cdcc75cef4879c4d49ccfe164356fd44ee38a63431e590cdcc974c33f3d59f7f",
+    "runs/development-baseline-jev-1.13.0-summary.json": "a72550ab48ff3fbd38eb7e2d15b4c053dc5811539e08b364caf3dc22b5139ebe",
+    "runs/development-baseline-jev-1.13.0.jsonl": "70f110375cf82f2a381d3feea4eb3225ca9be13ba058936b3c92149d3c5b3be6",
+    "runs/development-grounded-jev-1.13.0-summary.json": "d49b785d390745908f76b239b6429c3da915cedc6ca60e442d84545510be7584",
+    "runs/development-grounded-jev-1.13.0-v9-summary.json": "96e073ff4d69534298609974bffb445fece5a419b18748b8a7bf2dbbfc29109a",
+    "runs/development-grounded-jev-1.13.0-v9.jsonl": "8cd0071ab4a731c19f12df7b2dc9ff5986b406a9968aeb67164135dda98fcf5b",
+    "runs/development-grounded-jev-1.13.0.jsonl": "be4b941a2cd6ff94097ed5175c33668e9544f17518daa3183339f0857e7692f5",
+    "runs/development-grounded-jev-1.14.0-summary.json": "ba063ab413cb182ca56548075bf7b2ac963508a77eb5905c381db0d056896c08",
+    "runs/development-grounded-jev-1.14.0.jsonl": "69259332276a82c7f0234216d8b15dfcb48b5b1cdeb5eee8f43d7210347c27a1",
+    "runs/holdout-baseline-jev-1.13.0-summary.json": "73271e2f056f32f137f98e020713b5ab5437929da175da0c7e94964860dfa22c",
+    "runs/holdout-baseline-jev-1.13.0.jsonl": "bf0bc40125fc246b9890b95d076d22d58831bb63e0e695662c969ab5d966be27",
+    "runs/holdout-grounded-jev-1.13.0-summary.json": "f4fa8d20834bdd7c1a039c119791ef4fcd168219d7d1399b09aba93b0c774d50",
+    "runs/holdout-grounded-jev-1.13.0-v9-summary.json": "17287853f4a0cb17983c531bcb4b204877e5144ecb4bbd88315219bbe700e4f8",
+    "runs/holdout-grounded-jev-1.13.0-v9.jsonl": "1755ceb466e0245c746b3d887ca4e4e6b1bd493971239b704651da2a85fb4a5f",
+    "runs/holdout-grounded-jev-1.13.0.jsonl": "34231cd6ffe1ef1deaaaaf21d64cef306cd19ea917d0f5cda80d4a08bbdf99a9",
+    "runs/holdout-grounded-jev-1.14.0-summary.json": "da9e0dd988a8b9836958f47f3b895f193d0252ca58ffaea0d78ed2b661c198bc",
+    "runs/holdout-grounded-jev-1.14.0.jsonl": "1230681f2383426fd847e3b1a6c276aee6ca54e4e8bbbdaa0baf64337c058758",
+    "selection-freeze.json": "d9d8b0098eed1ace9d70c6a7af517e794ec27d1b3a73cf9929a3d34cab4a2173",
+    "v9-amendment.json": "448c7b5e4a444f7cd41adc33bbbf60d78d52ec1f7e42d64df0ec5240e5252cff"
+  }
+}

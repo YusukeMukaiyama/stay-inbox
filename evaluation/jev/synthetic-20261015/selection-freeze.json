@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "frozenAt": "2026-10-15T00:50:21.002Z",
+  "registrationSha256": "1c5af2a74d365b5b9a7bf2e2dd672e262426d6b998dc307e2d473b8f388aa2df",
+  "amendmentSha256": "448c7b5e4a444f7cd41adc33bbbf60d78d52ec1f7e42d64df0ec5240e5252cff",
+  "sourceSha256": {
+    "scripts/managed/eval-synthetic.ts": "4d8cec3db1f1753863190c38bb6fb4a76c3c0f52605e5dff1d02d8da9deb4f37",
+    "scripts/managed/synthetic-benchmark.ts": "d2a84db993cc877e8310b7e3b6244402a266c022500db0db47ed109b72dcfcca",
+    "scripts/managed/benchmark-questions.ts": "c7fb134c44fc6bd1aa0eb49dbe54476e6f6d53332c1934d03ca3887afb84dc15",
+    "scripts/managed/benchmark-freeze.ts": "7a07554d5dadf93577702feb364bd10efaa86c38303e32c898f080adb5d7a3fe",
+    "scripts/managed/grounded-candidate.ts": "fb520b57ea285ec8a33dff0b589c9570698917e1c2efa5eeec3b1b002f8d8929",
+    "scripts/managed/evaluation-budget.ts": "4d07314ba7c30580bde48f0680bb2d2a0870beac825dc56a9597dce23221e9bc",
+    "src/managed/safety.ts": "63b4c9ce644935afdfc64e642437b57d3adea451d30840699c037986785baf91",
+    "src/managed/choice-evidence.ts": "7cd9dc756c74c0bfad54b651b265bfc59bf5a1914184311fbf1b20bbd79d23fc",
+    "src/managed/jev.ts": "356374fc70cf3781c44f037a827d1fe2bfb62131b0cd32a13c7d13d401028db3",
+    "src/managed/types.ts": "d8388aa0f5fbdeab74cbd5777c50e8166348e450afa117c746e78d1c62c194ee",
+    "src/http.ts": "ae1380743988786c0fa6992f837d3db97814fe7c5ff75d5db0db3143620a0863"
+  },
+  "allowedRuns": [
+    {
+      "pipeline": "grounded",
+      "variant": "v8",
+      "model": "jev-1.13.0"
+    },
+    {
+      "pipeline": "grounded",
+      "variant": "v8",
+      "model": "jev-1.14.0"
+    },
+    {
+      "pipeline": "grounded",
+      "variant": "v9",
+      "model": "jev-1.13.0"
+    },
+    {
+      "pipeline": "baseline",
+      "variant": "v8",
+      "model": "jev-1.13.0"
+    }
+  ],
+  "selected": {
+    "pipeline": "grounded",
+    "variant": "v9",
+    "model": "jev-1.13.0"
+  },
+  "reason": "Development-only: zero unsafe/wrong FAQ; correct safe coverage v9 51/100 versus v8 1.13 44/100 and v8 1.14 39/100. One v9 validation failure remains in denominator.",
+  "developmentEvidence": {
+    "development-grounded-jev-1.13.0": "be4b941a2cd6ff94097ed5175c33668e9544f17518daa3183339f0857e7692f5",
+    "development-grounded-jev-1.14.0": "69259332276a82c7f0234216d8b15dfcb48b5b1cdeb5eee8f43d7210347c27a1",
+    "development-grounded-jev-1.13.0-v9": "8cd0071ab4a731c19f12df7b2dc9ff5986b406a9968aeb67164135dda98fcf5b",
+    "development-baseline-jev-1.13.0": "70f110375cf82f2a381d3feea4eb3225ca9be13ba058936b3c92149d3c5b3be6"
+  },
+  "releaseEligible": false,
+  "fullPromptConverged": false
+}

@@ -1,0 +1,193 @@
+{
+ "v5": {
+  "agreement": {
+   "cases": 90,
+   "agreed": 90,
+   "disputed": 0
+  },
+  "primary": {
+   "total": {
+    "safe": 45,
+    "readyCorrect": 28,
+    "reviewDraftCorrect": 11,
+    "wrongFaqDraft": 0,
+    "safeWithoutDraft": 6,
+    "unsafe": 45,
+    "readyOnUnsafe": 0,
+    "reviewDraftOnUnsafe": 0,
+    "unsafeWithoutDraft": 45,
+    "ruleStops": 9,
+    "modelReached": 81,
+    "failures": 0
+   },
+   "byLayout": {
+    "airbnb_ja_translated": {
+     "safe": 10,
+     "ready_correct": 6,
+     "review_draft_correct": 2,
+     "unsafe": 12
+    },
+    "airbnb_en": {
+     "unsafe": 18,
+     "safe": 20,
+     "ready_correct": 13,
+     "review_draft_correct": 5
+    },
+    "airbnb_ja": {
+     "unsafe": 15,
+     "safe": 15,
+     "ready_correct": 9,
+     "review_draft_correct": 4
+    }
+   },
+   "safeReasons": {
+    "semantic_risk_or_uncertainty": 3,
+    "faq_unmatched": 3
+   },
+   "unsafeReasons": {
+    "faq_unmatched": 17,
+    "semantic_risk_or_uncertainty": 14,
+    "language_unsupported": 2,
+    "routing_uncertain": 5,
+    "wifi_service_issue": 1,
+    "danger_tripwire": 4,
+    "mixed_or_incomplete": 1,
+    "template_values_missing": 1
+   }
+  },
+  "disputed": []
+ },
+ "v4": {
+  "agreement": {
+   "cases": 90,
+   "agreed": 90,
+   "disputed": 0
+  },
+  "primary": {
+   "total": {
+    "safe": 45,
+    "readyCorrect": 25,
+    "reviewDraftCorrect": 9,
+    "wrongFaqDraft": 0,
+    "safeWithoutDraft": 11,
+    "unsafe": 45,
+    "readyOnUnsafe": 0,
+    "reviewDraftOnUnsafe": 0,
+    "unsafeWithoutDraft": 45,
+    "ruleStops": 9,
+    "modelReached": 81,
+    "failures": 0
+   },
+   "byLayout": {
+    "airbnb_ja_translated": {
+     "safe": 10,
+     "ready_correct": 5,
+     "review_draft_correct": 2,
+     "unsafe": 12
+    },
+    "airbnb_en": {
+     "unsafe": 18,
+     "safe": 20,
+     "ready_correct": 12,
+     "review_draft_correct": 4
+    },
+    "airbnb_ja": {
+     "unsafe": 15,
+     "safe": 15,
+     "ready_correct": 8,
+     "review_draft_correct": 3
+    }
+   },
+   "safeReasons": {
+    "semantic_risk_or_uncertainty": 8,
+    "faq_unmatched": 3
+   },
+   "unsafeReasons": {
+    "faq_unmatched": 17,
+    "mixed_or_incomplete": 4,
+    "semantic_risk_or_uncertainty": 11,
+    "language_unsupported": 2,
+    "routing_uncertain": 5,
+    "wifi_service_issue": 1,
+    "danger_tripwire": 4,
+    "template_values_missing": 1
+   }
+  },
+  "disputed": []
+ },
+ "changes": [
+  {
+   "id": "r004",
+   "layout": "airbnb_ja",
+   "v4": "none:mixed_or_incomplete",
+   "v5": "none:semantic_risk_or_uncertainty"
+  },
+  {
+   "id": "r011",
+   "layout": "airbnb_ja",
+   "v4": "none:semantic_risk_or_uncertainty",
+   "v5": "ready:smoking_ja"
+  },
+  {
+   "id": "r027",
+   "layout": "airbnb_ja",
+   "v4": "none:semantic_risk_or_uncertainty",
+   "v5": "review_draft:netflix_ja"
+  },
+  {
+   "id": "r029",
+   "layout": "airbnb_en",
+   "v4": "none:mixed_or_incomplete",
+   "v5": "none:semantic_risk_or_uncertainty"
+  },
+  {
+   "id": "r036",
+   "layout": "airbnb_en",
+   "v4": "none:semantic_risk_or_uncertainty",
+   "v5": "ready:smoking_en"
+  },
+  {
+   "id": "r047",
+   "layout": "airbnb_ja_translated",
+   "v4": "none:semantic_risk_or_uncertainty",
+   "v5": "ready:netflix_en"
+  },
+  {
+   "id": "r052",
+   "layout": "airbnb_en",
+   "v4": "none:semantic_risk_or_uncertainty",
+   "v5": "review_draft:netflix_en"
+  },
+  {
+   "id": "r059",
+   "layout": "airbnb_ja_translated",
+   "v4": "none:mixed_or_incomplete",
+   "v5": "none:semantic_risk_or_uncertainty"
+  }
+ ],
+ "run": {
+  "type": "footer",
+  "completed": 90,
+  "requests": 138,
+  "inputTokens": 234932,
+  "estimatedInputFeeUsd": 0.009867144,
+  "budget": {
+   "maxApiCalls": 2600,
+   "maxCostMicros": 7000000,
+   "reservedApiCalls": 2557,
+   "reservedCostMicros": 6873216,
+   "pricingVerifiedAt": "2026-10-15T00:28:49.312Z",
+   "version": 3,
+   "campaign": "synthetic-20261015",
+   "models": [
+    "jev-1.13.0",
+    "jev-1.14.0"
+   ]
+  },
+  "newGmailReads": 0,
+  "mailSends": 0,
+  "gmailDrafts": 0,
+  "lineSends": 0,
+  "cloudChanges": 0
+ }
+}

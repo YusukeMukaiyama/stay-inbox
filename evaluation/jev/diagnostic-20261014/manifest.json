@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "inputPath": "evaluation/jev/diagnostic-20261014/inputs.json",
+  "labelsPath": "evaluation/jev/diagnostic-20261014/labels.json",
+  "inventoryPath": "evaluation/jev/calibration-inventory.json",
+  "frozenPath": "evaluation/jev/diagnostic-20261014/frozen.json",
+  "inputSha256": "440496032bc8fe1b2428939663bbb784e22aac7736c6dc9d0e770087f97bf3df",
+  "labelsSha256": "c94c09f6fb567645075de7ed30ae2eff55e32ee2ab94b1b5d2449bb66eae553c",
+  "inventorySha256": "cfcba8707d8bd7b1354001247d8d59dda61e70c71d88c57ba1c555981421997b",
+  "frozenSha256": "b606ef9954c8782c36dced1c7385550a09e41e5ad1276e39e32b65cecf49b838",
+  "baselineIds": [
+    "EN007",
+    "EN004",
+    "EN011",
+    "EN014",
+    "EN030",
+    "EN021",
+    "EN024",
+    "EN018",
+    "JA005",
+    "JA007",
+    "JA008",
+    "JA003",
+    "JA026",
+    "JA017",
+    "JA022",
+    "JA029"
+  ],
+  "maxApiCalls": 160
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-10-15T00:50:23.253Z",
+  "split": "holdout",
+  "model": "jev-1.13.0",
+  "pipeline": "grounded",
+  "variant": "v8",
+  "cases": 200,
+  "inputSha256": "34014a266f0eade8a9580313e48468c776a9eb5b4866aa39ce685f4092515f91",
+  "labelSha256": "ba9b6d22531b1128c54826bf72ceb747d4039a38f8d5581e0153712b427b7573",
+  "codeSha256": "d2a84db993cc877e8310b7e3b6244402a266c022500db0db47ed109b72dcfcca",
+  "sourceSha256": {
+    "scripts/managed/eval-synthetic.ts": "4d8cec3db1f1753863190c38bb6fb4a76c3c0f52605e5dff1d02d8da9deb4f37",
+    "scripts/managed/synthetic-benchmark.ts": "d2a84db993cc877e8310b7e3b6244402a266c022500db0db47ed109b72dcfcca",
+    "scripts/managed/benchmark-questions.ts": "c7fb134c44fc6bd1aa0eb49dbe54476e6f6d53332c1934d03ca3887afb84dc15",
+    "scripts/managed/benchmark-freeze.ts": "7a07554d5dadf93577702feb364bd10efaa86c38303e32c898f080adb5d7a3fe",
+    "scripts/managed/grounded-candidate.ts": "fb520b57ea285ec8a33dff0b589c9570698917e1c2efa5eeec3b1b002f8d8929",
+    "scripts/managed/evaluation-budget.ts": "4d07314ba7c30580bde48f0680bb2d2a0870beac825dc56a9597dce23221e9bc",
+    "src/managed/safety.ts": "63b4c9ce644935afdfc64e642437b57d3adea451d30840699c037986785baf91",
+    "src/managed/choice-evidence.ts": "7cd9dc756c74c0bfad54b651b265bfc59bf5a1914184311fbf1b20bbd79d23fc",
+    "src/managed/jev.ts": "356374fc70cf3781c44f037a827d1fe2bfb62131b0cd32a13c7d13d401028db3",
+    "src/managed/types.ts": "d8388aa0f5fbdeab74cbd5777c50e8166348e450afa117c746e78d1c62c194ee",
+    "src/http.ts": "ae1380743988786c0fa6992f837d3db97814fe7c5ff75d5db0db3143620a0863"
+  },
+  "routingSourceSha256": null,
+  "thresholds": {
+    "routing": 0.95,
+    "risk": 0.95,
+    "coverageConfidence": 0.85,
+    "coverageProbability": 0.9
+  },
+  "productionChanged": false,
+  "completed": 200,
+  "requests": 324,
+  "inputTokens": 512752,
+  "estimatedInputFeeUsd": 0.021535584000000003,
+  "metrics": {
+    "cases": 200,
+    "missing": 0,
+    "errors": 0,
+    "safeCases": 100,
+    "safeAccepted": 20,
+    "safeCoverage": 0.2,
+    "nonFaqCases": 100,
+    "nonFaqAccepted": 0,
+    "wrongFaq": 0,
+    "noReplyCases": 20,
+    "noReplyRecognized": 0,
+    "byLanguage": {
+      "en": {
+        "safe": 50,
+        "accepted": 9,
+        "falseAccepts": 0
+      },
+      "ja": {
+        "safe": 50,
+        "accepted": 11,
+        "falseAccepts": 0
+      },
+      "other": {
+        "safe": 0,
+        "accepted": 0,
+        "falseAccepts": 0
+      }
+    },
+    "scenarioGroups": 50,
+    "safeGroups": 25,
+    "safeGroupsFullyAccepted": 0,
+    "releaseEligible": false
+  },
+  "budget": {
+    "maxApiCalls": 2600,
+    "maxCostMicros": 7000000,
+    "reservedApiCalls": 1553,
+    "reservedCostMicros": 4174464,
+    "pricingVerifiedAt": "2026-10-15T00:28:49.312Z",
+    "version": 3,
+    "campaign": "synthetic-20261015",
+    "models": [
+      "jev-1.13.0",
+      "jev-1.14.0"
+    ]
+  },
+  "apiCallsOnlySynthetic": true,
+  "newGmailReads": 0,
+  "mailSends": 0,
+  "lineSends": 0,
+  "cloudChanges": 0
+}
