@@ -2144,7 +2144,7 @@ test('an old audit response cannot appear after navigating back to the inbox', a
   await expect(page.locator('#app')).not.toContainText('faq_published')
 })
 
-for (const action of ['disconnect', 'add member', 'remove member', 'create property'] as const) {
+for (const action of ['disconnect', 'change member role', 'remove member', 'create property'] as const) {
   test(`a delayed ${action} completion preserves the user's newer screen`, async ({ page }) => {
     await apiFixture(page)
     let release!: () => void
@@ -2156,7 +2156,7 @@ for (const action of ['disconnect', 'add member', 'remove member', 'create prope
         ? '/api/connections/synthetic-connection/disconnect'
         : action === 'remove member'
           ? '/api/members/synthetic-reviewer'
-          : action === 'add member'
+          : action === 'change member role'
             ? '/api/members'
             : '/api/properties'
     await page.route('**/api/**', async route => {
@@ -2193,9 +2193,9 @@ for (const action of ['disconnect', 'add member', 'remove member', 'create prope
       page,
       action === 'disconnect' ? 'Gmail接続' : action === 'create property' ? '物件とFAQ' : '組織とメンバー',
     )
-    if (action === 'add member') {
-      await page.getByText('利用者IDで追加（ログイン済みの方）', { exact: true }).click()
-      await page.getByLabel('Googleでログイン済みの利用者ID').fill('synthetic-new-reviewer')
+    if (action === 'change member role') {
+      await page.getByText('メンバーの権限を変更', { exact: true }).click()
+      await page.getByLabel('新しい権限').selectOption('viewer')
     }
     if (action === 'create property') await page.getByLabel('物件名', { exact: true }).fill('追加した合成物件')
     const requested = page.waitForRequest(
@@ -2208,8 +2208,8 @@ for (const action of ['disconnect', 'add member', 'remove member', 'create prope
             ? '接続を解除'
             : action === 'remove member'
               ? '権限を解除'
-              : action === 'add member'
-                ? 'この組織に追加'
+              : action === 'change member role'
+                ? '権限を変更'
                 : '物件を登録',
         exact: true,
       })

@@ -158,7 +158,8 @@ export const ERROR_MESSAGES: Record<string, string> = {
   member_invitation_claimed: 'このアドレスの方はすでに参加しています。権限の変更はメンバー一覧から行ってください。',
   member_invitation_not_found: 'この招待は見つかりません。すでに参加済みか、取り消されています。',
   owner_change_requires_operator: 'ownerの権限変更は運営担当者が行います。',
-  verified_user_required: '一度ログインしたことのあるユーザーだけ追加できます。',
+  member_invitation_required:
+    '新しいメンバーは招待から追加してください。権限の変更は参加済みのメンバーだけにできます。',
   invitation_already_claimed: 'この招待はすでに使われています。',
 }
 

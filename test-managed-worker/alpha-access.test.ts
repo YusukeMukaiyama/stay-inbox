@@ -119,6 +119,33 @@ describe('member invitations', () => {
     )
     await expect(requireAllowedEmail(runtime, 'revoked@example.test', true)).rejects.toThrow('private_access_denied')
   })
+  it('changes the role of a current member only; anyone else joins through an invitation', async () => {
+    // Another person who has signed in to the service, but is not a member of this organization.
+    const outsider = crypto.randomUUID()
+    await env.DB.prepare('INSERT INTO users(id,google_sub,email_cipher,created_at) VALUES(?,?,?,?)')
+      .bind(outsider, 'outsider-sub', 'unused', Date.now())
+      .run()
+    for (const role of ['viewer', 'reviewer', 'owner']) {
+      const r = await call('/api/members', 'POST', { userId: outsider, role })
+      expect(r.status).toBe(404)
+      expect(await r.json()).toEqual({ error: 'member_invitation_required' })
+    }
+    expect(
+      await env.DB.prepare('SELECT COUNT(*) AS n FROM memberships WHERE user_id=?').bind(outsider).first(),
+    ).toEqual({ n: 0 })
+    expect(await env.DB.prepare("SELECT COUNT(*) AS n FROM audit_events WHERE event='member_changed'").first()).toEqual(
+      { n: 0 },
+    )
+    expect((await call('/api/members', 'POST', { userId: ids.viewer, role: 'reviewer' })).status).toBe(200)
+    expect(
+      await env.DB.prepare('SELECT role FROM memberships WHERE tenant_id=? AND user_id=?')
+        .bind(ids.tenant, ids.viewer)
+        .first(),
+    ).toEqual({ role: 'reviewer' })
+    expect(await env.DB.prepare("SELECT COUNT(*) AS n FROM audit_events WHERE event='member_changed'").first()).toEqual(
+      { n: 1 },
+    )
+  })
   it('shows member addresses to owners only', async () => {
     const owner = (await (await call('/api/members')).json()) as MemberDto[]
     expect(owner.find(m => m.user_id === ids.viewer)?.email).toBe('viewer@example.test')

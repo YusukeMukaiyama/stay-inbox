@@ -558,21 +558,21 @@ export async function managedApi(request: Request, env: ManagedEnv): Promise<Res
       .parse(await json(request))
     if (role === 'owner') await requireOperator(env, auth)
     if (userId === auth.userId) fail('cannot_change_own_role', 409)
-    if (!(await db(env).prepare('SELECT id FROM users WHERE id=?').bind(userId).first()))
-      fail('verified_user_required', 404)
+    // Only a current member's role changes here. A new member joins by accepting an invitation
+    // with their own Google sign-in, never by an owner naming another user's ID.
     const current = await db(env)
       .prepare('SELECT role FROM memberships WHERE tenant_id=? AND user_id=?')
       .bind(auth.tenantId, userId)
       .first<{ role: string }>()
-    if (current?.role === 'owner') fail('owner_change_requires_operator', 409)
-    await db(env).batch([
+    if (!current) fail('member_invitation_required', 404)
+    if (current.role === 'owner') fail('owner_change_requires_operator', 409)
+    const [changed] = await db(env).batch([
       db(env)
-        .prepare(
-          'INSERT INTO memberships(tenant_id,user_id,role) VALUES(?,?,?) ON CONFLICT(tenant_id,user_id) DO UPDATE SET role=excluded.role',
-        )
-        .bind(auth.tenantId, userId, role),
+        .prepare("UPDATE memberships SET role=? WHERE tenant_id=? AND user_id=? AND role<>'owner'")
+        .bind(role, auth.tenantId, userId),
       auditStatement(env, { tenantId: auth.tenantId, event: 'member_changed', actorId: auth.userId, result: role }),
     ])
+    if (changed.meta.changes !== 1) fail('member_invitation_required', 404)
     return ok({ changed: true })
   }
   const intakePermissionPath = path.match(/^\/api\/members\/([^/]+)\/gmail-intake$/)

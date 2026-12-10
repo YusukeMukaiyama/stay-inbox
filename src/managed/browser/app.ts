@@ -4595,30 +4595,36 @@ async function showOrganization() {
       }
     }
   }
-  const legacy = el('details', undefined, app, 'card')
-  el('summary', '利用者IDで追加（ログイン済みの方）', legacy)
-  el('p', 'あなたの利用者ID：' + me.userId, legacy, 'muted small')
-  const user = field('Googleでログイン済みの利用者ID', legacy),
-    legacyRole = select(
-      '権限',
-      legacy,
-      [
-        ['viewer', ROLE_LABELS.viewer],
-        ['reviewer', ROLE_LABELS.reviewer],
-        ['owner', ROLE_LABELS.owner],
-      ],
-      'viewer',
+  // Only current members' roles change here. A new member always joins through an invitation.
+  const changeable = members.filter(m => m.user_id !== me.userId && m.role !== 'owner')
+  if (changeable.length) {
+    const roles = el('details', undefined, app, 'card')
+    el('summary', 'メンバーの権限を変更', roles)
+    const member = select(
+        'メンバー',
+        roles,
+        changeable.map(m => [m.user_id, (m.email || 'メンバー') + '（' + ROLE_LABELS[m.role] + '）'] as const),
+      ),
+      role = select(
+        '新しい権限',
+        roles,
+        [
+          ['reviewer', ROLE_LABELS.reviewer],
+          ['viewer', ROLE_LABELS.viewer],
+        ],
+        'reviewer',
+      )
+    btn(
+      '権限を変更',
+      roles,
+      async () => {
+        if (!window.confirm('選んだメンバーの権限を変更します。')) return
+        await api('/api/members', 'POST', { userId: member.value, role: role.value })
+        await refreshView('organization', version)
+      },
+      true,
     )
-  btn(
-    'この組織に追加',
-    legacy,
-    async () => {
-      if (!window.confirm('選んだ権限で、この組織へのアクセスを許可します。')) return
-      await api('/api/members', 'POST', { userId: user.value.trim(), role: legacyRole.value })
-      await refreshView('organization', version)
-    },
-    true,
-  )
+  }
   const deletion = el('details', undefined, app, 'card')
   el('summary', '組織を削除', deletion)
   el(
