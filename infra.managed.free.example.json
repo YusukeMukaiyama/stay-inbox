@@ -1,0 +1,11 @@
+{
+  "profile": "free-workers-dev",
+  "cloudflareAccount": "11111111111111111111111111111111",
+  "googleProject": "managed-pilot-project",
+  "googleProjectNumber": "123456789012",
+  "origin": "https://airbnb-auto-reply-managed-staging.choose-your-subdomain.workers.dev",
+  "googleClientId": "",
+  "databaseId": "00000000-0000-0000-0000-000000000001",
+  "rateNamespaceBase": 21000,
+  "pilot": {"gmailAddress":"operator@example.invalid","after":1790000000,"before":1792592000,"maxMessages":50}
+}

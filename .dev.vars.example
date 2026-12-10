@@ -1,0 +1,15 @@
+# Local development only: `cp .dev.vars.example .dev.vars`, then replace the placeholders.
+# .dev.vars is ignored by Git. Deployed Workers read these values from `wrangler secret put`.
+# Without them the Worker still serves the signed-out UI and /health; OAuth returns 503.
+
+GOOGLE_CLIENT_SECRET="REPLACE_ME"
+# JSON keyring of 32-byte AES keys, base64-encoded. Generate a fresh key: openssl rand -base64 32
+TOKEN_KEYRING='{"v1":"REPLACE_WITH_BASE64_32_BYTES"}'
+TYPESAFE_API_KEY="REPLACE_ME"
+
+# Optional: LINE notifications
+LINE_CHANNEL_SECRET="REPLACE_ME"
+LINE_CHANNEL_ACCESS_TOKEN="REPLACE_ME"
+
+# Optional: operator accounts. JSON array of base64url SHA-256 hashes of lower-case email addresses.
+OPERATOR_USER_HASHES='[]'

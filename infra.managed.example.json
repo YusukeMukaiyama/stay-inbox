@@ -1,0 +1,9 @@
+{
+  "cloudflareAccount":"11111111111111111111111111111111",
+  "googleProject":"replace-with-project",
+  "googleProjectNumber":"111111111111",
+  "origin":"https://staging.example.invalid",
+  "googleClientId":"",
+  "databaseId":"00000000-0000-0000-0000-000000000001",
+  "rateNamespaceBase":21000
+}

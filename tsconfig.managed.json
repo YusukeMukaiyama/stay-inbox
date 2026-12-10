@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "node",
+      "@cloudflare/workers-types"
+    ],
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": [
+    "managed-configuration.d.ts",
+    "src/managed/**/*.ts",
+    "test-managed/**/*.ts",
+    "scripts/managed/**/*.ts"
+  ],
+  "exclude": [
+    "src/managed/browser"
+  ]
+}

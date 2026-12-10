@@ -1,0 +1,27 @@
+node_modules/
+.wrangler/
+dist/
+*.log
+.DS_Store
+
+# Local secrets. Deployed Workers read them from `wrangler secret put`.
+.dev.vars
+.env
+.env.*
+!.env.example
+secrets/
+*service-account*.json
+*credentials*.json
+*oauth*.json
+*token*.json
+
+# Deployment configs with real account and resource IDs stay outside the repository.
+wrangler.*.staging.jsonc
+!wrangler.managed.staging.example.jsonc
+infra.*.json
+!infra.managed.example.json
+!infra.managed.free.example.json
+
+# Test output
+playwright-report/
+test-results/

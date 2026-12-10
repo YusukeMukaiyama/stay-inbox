@@ -1,0 +1,133 @@
+// Template only: replace public identifiers in an ignored copy after operator approval. No secrets.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "airbnb-auto-reply-managed-staging",
+  "main": "src/managed/index.ts",
+  "compatibility_date": "2026-10-07",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "ratelimits": [
+    {
+      "name": "AUTH_INGRESS",
+      "namespace_id": "21001",
+      "simple": {
+        "limit": 20,
+        "period": 60
+      }
+    },
+    {
+      "name": "PUSH_INGRESS",
+      "namespace_id": "21002",
+      "simple": {
+        "limit": 6000,
+        "period": 60
+      }
+    },
+    {
+      "name": "INGRESS_GLOBAL",
+      "namespace_id": "21003",
+      "simple": {
+        "limit": 12000,
+        "period": 60
+      }
+    }
+  ],
+  "workers_dev": false,
+  "observability": {
+    "enabled": true,
+    "redact_query_string": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": false,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": false
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "managed-mail-staging",
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations/managed",
+      "remote": false
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "MAILBOX",
+        "class_name": "MailboxCoordinator"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "managed-v1",
+      "new_sqlite_classes": [
+        "MailboxCoordinator"
+      ]
+    }
+  ],
+  "queues": {
+    "producers": [
+      {
+        "binding": "JOBS",
+        "queue": "managed-gmail-staging"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "managed-gmail-staging",
+        "max_batch_size": 5,
+        "max_batch_timeout": 1,
+        "max_retries": 3,
+        "retry_delay": 60,
+        "dead_letter_queue": "managed-gmail-staging-dlq"
+      },
+      {
+        "queue": "managed-gmail-staging-dlq",
+        "max_batch_size": 5,
+        "max_retries": 3
+      }
+    ]
+  },
+  "triggers": {
+    "crons": [
+      "17 * * * *"
+    ]
+  },
+  "vars": {
+    "ACCESS_MODE": "private",
+    "PRIVATE_USER_HASHES": "[]",
+    "DELIVERY_MODE": "draft_only",
+    "LINE_NOTIFICATIONS_ENABLED": "false",
+    "APP_ORIGIN": "https://staging.example.invalid",
+    "GOOGLE_CLIENT_ID": "",
+    "PUBSUB_TOPIC": "",
+    "PUBSUB_AUDIENCE": "",
+    "PUBSUB_SERVICE_ACCOUNT": "",
+    "PUBSUB_SUBSCRIPTION": "",
+    "SEND_ENABLED": "false",
+    "GMAIL_ACCESS_MODE": "readonly",
+    "AUTO_SEND_ENABLED": "false",
+    "EXCEPTION_DRAFTS_ENABLED": "false",
+    "JEV_MODEL": "jev-1.13.0",
+    "JEV_EVALUATION_ID": "",
+    "JEV_EVALUATED_LANGUAGES": "",
+    "KEY_ROTATION_ENABLED": "false", "ACTIVE_KEY_ID": "v1"
+  },
+  "account_id": "00000000000000000000000000000000",
+  "routes": [
+    {
+      "pattern": "staging.example.invalid",
+      "custom_domain": true
+    }
+  ],
+  "preview_urls": false,
+  "limits": {
+    "cpu_ms": 1000
+  }
+}
