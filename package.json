@@ -37,7 +37,7 @@
     "eval:independent": "node --import tsx scripts/managed/eval-independent.ts"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.10.3",
+    "@cloudflare/vitest-plugin": "1.10.4",
     "@cloudflare/workers-types": "5.20261203.1",
     "@expo-google-fonts/noto-sans-jp": "0.4.4",
     "@playwright/test": "1.65.2",
@@ -51,7 +51,7 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2",
-    "wrangler": "4.171.0"
+    "wrangler": "4.171.1"
   },
   "overrides": {
     "sharp": "0.35.6",
